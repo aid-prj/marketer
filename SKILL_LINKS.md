@@ -1,0 +1,668 @@
+# 手順書（スキル）の住所の一覧
+
+AID-Marketerが案内するスキルの全文の住所です。番号の行の住所を開くと、そのスキルの中身がそのまま読めます。AID-Marketer本体は https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md です。
+
+## ステップ1 まず診る（市場・競合・自分の商売）
+
+- FW-DIA-001: Five Forces (Porter)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-001/SKILL.md
+- FW-DIA-005: VRIO
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-005/SKILL.md
+- FW-DIA-009: McKinsey 7S
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-009/SKILL.md
+- FW-DIA-010: Marketing Reality Check
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-010/SKILL.md
+- FW-DIA-011: TOWS Matrix
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-011/SKILL.md
+- FW-DIA-012: Industry Life Cycle Analysis
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-012/SKILL.md
+- FW-DIA-014: 5C Analysis (Customer-Competitor-Company-Channel-Context)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-014/SKILL.md
+- FW-DIA-015: Resource-Based View (RBV / VRIN)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-015/SKILL.md
+- FW-DIA-016: Scenario Planning
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-016/SKILL.md
+- FW-DIA-022: Sources-position-performance advantage audit
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-022/SKILL.md
+- FW-DIA-023: Market-sensing and customer-linking capability audit
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-023/SKILL.md
+- FW-DIA-024: P4 LITTLE-DATA INTAKE
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DIA-024/SKILL.md
+- FW-MB-001: Marketing Myopia (Levitt)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MB-001/SKILL.md
+- FW-MB-006: Jobs-Based Competition
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MB-006/SKILL.md
+- FW-MB-009: Substitution in Use
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MB-009/SKILL.md
+- FW-MB-011: Duplication of Purchase
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MB-011/SKILL.md
+- FW-MB-015: Disruptive Innovation (low-end and new-market footholds)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MB-015/SKILL.md
+- FW-MB-019: Seizing the White Space (business-model innovation as market redefinition)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MB-019/SKILL.md
+- FW-SC-006: Five Forces as Strategy (Porter)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-006/SKILL.md
+- FW-SC-024: How Brands Grow laws (mental & physical availability, penetration over loyalty, double jeopardy, duplication of purchase)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-024/SKILL.md
+- MT-005: Diagnose from the constraint closest to sales (7 levels)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-005/SKILL.md
+
+## ステップ2 戦略を決める
+
+- FW-DM-008: Rumelt's Kernel of Strategy
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-008/SKILL.md
+- FW-SC-001: FICC Strategy Quadrant
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-001/SKILL.md
+- FW-SC-002: Playing to Win
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-002/SKILL.md
+- FW-SC-004: Morioka 4S
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-004/SKILL.md
+- FW-SC-005: Porter: What Is Strategy? (trade-offs)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-005/SKILL.md
+- FW-SC-008: Blue Ocean Strategy and ERRC
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-008/SKILL.md
+- FW-SC-009: Generic Strategies
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-009/SKILL.md
+- FW-SC-012: P&G Who, What, and How
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-012/SKILL.md
+- FW-SC-017: Katana - Mathematical Marketing
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-017/SKILL.md
+- FW-SC-018: Competitive Strategy as a Story
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-018/SKILL.md
+- FW-SC-019: Probability Thinking in Strategy
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-019/SKILL.md
+- FW-SC-020: Strategic Decision Check
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-020/SKILL.md
+- FW-SC-022: 7Ps (extended marketing mix for services)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-022/SKILL.md
+- FW-SC-023: Bowman's Strategy Clock
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-023/SKILL.md
+- FW-SC-025: Value Net / Co-opetition (PARTS)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-025/SKILL.md
+- FW-SC-026: Dynamic capabilities
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-026/SKILL.md
+- FW-SC-029: Strategic Intent
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-029/SKILL.md
+- FW-SC-030: Miles and Snow typology
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-030/SKILL.md
+- FW-SC-031: Hypercompetition (new 7S)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-031/SKILL.md
+- FW-SC-032: Five Ps for Strategy
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-032/SKILL.md
+- FW-SC-033: Adjacency / Profit from the Core
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-033/SKILL.md
+- WF-02: 02 Strategy
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/WF-02/SKILL.md
+
+## ステップ3 お客さんを知る
+
+- FW-TI-001: Jobs to Be Done (Christensen)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-001/SKILL.md
+- FW-TI-002: Outcome-Driven Innovation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-002/SKILL.md
+- FW-TI-003: Switch Interview and Four Forces
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-003/SKILL.md
+- FW-TI-004: Category Entry Points
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-004/SKILL.md
+- FW-TI-006: Benefit Segmentation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-006/SKILL.md
+- FW-TI-008: Personas
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-008/SKILL.md
+- FW-TI-009: Value Proposition Canvas
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-009/SKILL.md
+- FW-TI-010: Ethnography
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-010/SKILL.md
+- FW-TI-011: M-Force 9 Segments and N1 Analysis
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-011/SKILL.md
+- FW-TI-017: Means-End Chain & Laddering
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-017/SKILL.md
+- FW-TI-018: RFM Segmentation / Analysis (Recency, Frequency, Monetary)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-018/SKILL.md
+- FW-TI-019: Diffusion of Innovations / Technology Adoption Life Cycle / Crossing the Chasm
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-019/SKILL.md
+- FW-TI-020: Empathy Map
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-020/SKILL.md
+- FW-TI-022: Lead-user research / Lead User Method
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-022/SKILL.md
+- FW-TI-025: Netnography
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-025/SKILL.md
+- FW-TI-026: Cultural Branding (identity myths, cultural codes)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-026/SKILL.md
+- FW-TI-028: The Mom Test (customer interview discipline)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-TI-028/SKILL.md
+
+## ステップ4 選ばれる理由とブランド
+
+- FW-BR-001: Brand Holotype (Otobe)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-001/SKILL.md
+- FW-BR-003: Keller CBBE
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-003/SKILL.md
+- FW-BR-004: Aaker
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-004/SKILL.md
+- FW-BR-005: Brand Relationship Spectrum
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-005/SKILL.md
+- FW-BR-006: Brand Identity Prism
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-006/SKILL.md
+- FW-BR-009: Brand Ideals
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-009/SKILL.md
+- FW-BR-010: Lovemarks
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-010/SKILL.md
+- FW-BR-011: BrandAsset Valuator (BAV)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-011/SKILL.md
+- FW-BR-013: Kantar MDS
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-013/SKILL.md
+- FW-BR-014: HumanKind
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-014/SKILL.md
+- FW-BR-016: Brand Boost
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-016/SKILL.md
+- FW-BR-017: Brand Personality Dimensions (5 dimensions)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-017/SKILL.md
+- FW-BR-018: Keller's Brand Mantras
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-018/SKILL.md
+- FW-BR-021: Brand Value Chain
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-021/SKILL.md
+- FW-BR-022: Brand-extension fit
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-022/SKILL.md
+- FW-BR-023: Brand Relationship Quality
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-023/SKILL.md
+- FW-BR-025: Brand identity system (de Chernatony)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-025/SKILL.md
+- FW-BR-027: Brand Sense (sensory branding)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BR-027/SKILL.md
+- FW-POS-001: Ries and Trout
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-001/SKILL.md
+- FW-POS-002: Points of Parity and Difference
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-002/SKILL.md
+- FW-POS-003: Positioning Statement (Calder)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-003/SKILL.md
+- FW-POS-004: Obviously Awesome
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-004/SKILL.md
+- FW-POS-009: Coup Marketing Items
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-009/SKILL.md
+- FW-POS-010: Strategy Canvas / Value Curve
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-010/SKILL.md
+- FW-POS-011: Repositioning the Competition
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-011/SKILL.md
+- FW-POS-014: Consumption-chain differentiation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-014/SKILL.md
+- FW-POS-015: Differentiate or Die
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-015/SKILL.md
+- FW-POS-016: Zag (radical differentiation; the only test)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-016/SKILL.md
+- FW-POS-017: Focus
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-017/SKILL.md
+- FW-SC-014: Reason to Believe (RTB)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-SC-014/SKILL.md
+- MT-012: Brand Holotype 8-element check
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-012/SKILL.md
+
+## ステップ5 お客さんの道のり
+
+- FW-JO-001: Perception Flow Model (Daisuke Otobe)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-001/SKILL.md
+- FW-JO-002: Consumer Decision Journey
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-002/SKILL.md
+- FW-JO-004: Hierarchy of Effects
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-004/SKILL.md
+- FW-JO-006: COM-B
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-006/SKILL.md
+- FW-JO-008: EAST
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-008/SKILL.md
+- FW-JO-009: AARRR
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-009/SKILL.md
+- FW-JO-010: Dual AISAS
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-010/SKILL.md
+- FW-JO-015: ZMOT (Zero Moment of Truth)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-015/SKILL.md
+- FW-JO-016: Service Blueprinting
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-016/SKILL.md
+- FW-JO-017: See-Think-Do-Care
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-017/SKILL.md
+- FW-JO-020: Implementation intentions
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-020/SKILL.md
+- FW-JO-025: Choice Architecture / Nudge
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-025/SKILL.md
+
+## ステップ6 作る・伝える
+
+- FW-AD-002: Grid Systems
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-002/SKILL.md
+- FW-AD-005: Visual Metaphor
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-005/SKILL.md
+- FW-AD-006: Visual Rhetoric
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-006/SKILL.md
+- FW-AD-007: Fluent Devices
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-007/SKILL.md
+- FW-AD-009: Idea-Led Craft
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-009/SKILL.md
+- FW-AD-011: Feature vs. Design Complexity
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-011/SKILL.md
+- FW-AD-016: Semiotics in advertising (signifier, signified, codes)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-016/SKILL.md
+- FW-AD-018: Graphical perception and encoding accuracy
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-018/SKILL.md
+- FW-AD-021: Itten color theory (The Art of Color)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-021/SKILL.md
+- FW-AD-022: The Vignelli Canon
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-AD-022/SKILL.md
+- FW-BI-001: Webb Young
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-001/SKILL.md
+- FW-BI-002: Creativity Templates
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-002/SKILL.md
+- FW-BI-003: Disruption
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-003/SKILL.md
+- FW-BI-004: Ogilvy Big IdeaL
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-004/SKILL.md
+- FW-BI-005: Lateral Thinking
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-005/SKILL.md
+- FW-BI-012: Product Truth
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-012/SKILL.md
+- FW-BI-014: Synectics
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-014/SKILL.md
+- FW-BI-016: Bisociation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-016/SKILL.md
+- FW-BI-018: Structure-Mapping for analogy
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-018/SKILL.md
+- FW-BI-019: Design Thinking
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-019/SKILL.md
+- FW-BI-020: Morphological Analysis
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-BI-020/SKILL.md
+- FW-CB-001: FCB Grid
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-001/SKILL.md
+- FW-CB-002: Rossiter-Percy Grid
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-002/SKILL.md
+- FW-CB-003: Get, Who, To, By
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-003/SKILL.md
+- FW-CB-005: Unique Selling Proposition (USP)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-005/SKILL.md
+- FW-CB-008: StoryBrand
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-008/SKILL.md
+- FW-CB-010: GACC
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-010/SKILL.md
+- FW-CB-011: Elaboration Likelihood Model (ELM)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-011/SKILL.md
+- FW-CB-013: IPA Effectiveness Brief / Binet & Field Fame-Brand-Activation model
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-013/SKILL.md
+- FW-CB-014: Resonating-focus value proposition (B2B)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-014/SKILL.md
+- FW-CB-015: Account Planning
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-015/SKILL.md
+- FW-CB-016: DAGMAR
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-016/SKILL.md
+- FW-CB-017: Scientific Advertising (reason-why copy and test discipline)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CB-017/SKILL.md
+- FW-CN-003: Naming Process
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-003/SKILL.md
+- FW-CN-005: Cialdini
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-005/SKILL.md
+- FW-CN-009: Corey Haines
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-009/SKILL.md
+- FW-CN-010: Humanizer
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-010/SKILL.md
+- FW-CN-016: Naming Scout
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-016/SKILL.md
+- FW-CN-018: Copy Editing
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-018/SKILL.md
+- FW-CN-019: stop-ai-slop-jp
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-019/SKILL.md
+- FW-CN-020: Document Coauthoring
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-020/SKILL.md
+- FW-CN-021: Five Levels of Awareness and Market Sophistication (Breakthrough Advertising)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-021/SKILL.md
+- FW-CN-025: SMILE and SCRATCH name tests
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-025/SKILL.md
+- FW-CN-027: Triggers and the Slippery Slide
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-027/SKILL.md
+- FW-CN-028: Ogilvy on Advertising (copy and layout evidence)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-028/SKILL.md
+- FW-CN-029: Writing a Clear, Useful Essay (Paul Graham's published writing advice)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CN-029/SKILL.md
+- FW-DM-025: P2 PLAIN-LANGUAGE TRANSLATOR LAYER
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-025/SKILL.md
+- FW-MED-022: P8 CONTENT PRODUCTION SET
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-022/SKILL.md
+- FW-PR-002: CD for Video
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-002/SKILL.md
+- FW-PR-004: Product Video Skill
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-004/SKILL.md
+- FW-PR-008: Storyboard and Shot List
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-008/SKILL.md
+- FW-PR-011: Google ABCD
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-011/SKILL.md
+- FW-PR-013: Hero-Hub-Help
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-013/SKILL.md
+- FW-PR-014: Story Spine
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-014/SKILL.md
+- FW-PR-015: Double Diamond
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-015/SKILL.md
+- FW-PR-020: Contrast, affinity and visual progression
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-020/SKILL.md
+- FW-PR-021: Rule of Six (editing)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-PR-021/SKILL.md
+- SK-A08: Data figures and charts (radar, leaderboards)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-A08/SKILL.md
+- SK-A09: Headers, thumbnails and social cards
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-A09/SKILL.md
+- SK-S13: Trend and news use
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-S13/SKILL.md
+- SK-W05-JE: Article structure and outlining（日本語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W05-JE/SKILL.md
+- SK-W05-EN: Article structure and outlining（英語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W05-EN/SKILL.md
+- SK-W07: note long-form articles (JA)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W07/SKILL.md
+- SK-W13-JE: Line editing and AI-tell removal（日本語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W13-JE/SKILL.md
+- SK-W13-EN: Line editing and AI-tell removal（英語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W13-EN/SKILL.md
+- SK-W14-JE: Fact-checking and citations（日本語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W14-JE/SKILL.md
+- SK-W14-EN: Fact-checking and citations（英語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W14-EN/SKILL.md
+- SK-W18: JA and EN localization (not translation)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W18/SKILL.md
+- SK-W19-JE: Framework explainers (teaching writing)（日本語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W19-JE/SKILL.md
+- SK-W19-EN: Framework explainers (teaching writing)（英語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W19-EN/SKILL.md
+- SK-W23: Case studies
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W23/SKILL.md
+- SK-W24: Writing with numbers (stats in prose)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W24/SKILL.md
+- SK-W27: Structural editing (developmental edit)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W27/SKILL.md
+- SK-W32: Opinion and point-of-view essays
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W32/SKILL.md
+- SK-W33: Interview and Q&A pieces
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W33/SKILL.md
+- SK-W34: Public changelogs and update notes
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W34/SKILL.md
+- WF-03: 03 Creative
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/WF-03/SKILL.md
+- WF-04: 04 Production
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/WF-04/SKILL.md
+
+## ステップ7 届ける（媒体とチャンネル）
+
+- FW-MED-003: Reach and Recency
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-003/SKILL.md
+- FW-MED-005: Objective-and-Task Budgeting
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-005/SKILL.md
+- FW-MED-006: Bullseye
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-006/SKILL.md
+- FW-MED-009: Marginal ROAS
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-009/SKILL.md
+- FW-MED-016: Share of Search
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-016/SKILL.md
+- FW-MED-017: Double Jeopardy
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-017/SKILL.md
+- FW-MED-020: P6 JAPANESE NOTE CHANNEL SKILL
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-020/SKILL.md
+- FW-MED-021: P7 JAPANESE X CHANNEL SKILL
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MED-021/SKILL.md
+- MT-018: Media choice: Reach x Efficiency x Effectiveness
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-018/SKILL.md
+- SK-W08-JE: X single posts（日本語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W08-JE/SKILL.md
+- SK-W08-EN: X single posts（英語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W08-EN/SKILL.md
+- SK-W11-JE: Substack posts (EN)（日本語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W11-JE/SKILL.md
+- SK-W11-EN: Substack posts (EN)（英語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W11-EN/SKILL.md
+- SK-W15-JE: SEO writing (search intent and on-page)（日本語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W15-JE/SKILL.md
+- SK-W15-EN: SEO writing (search intent and on-page)（英語の文章）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W15-EN/SKILL.md
+- SK-W17: GEO writing (being cited by AI answers)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W17/SKILL.md
+- SK-W36: English Drafting from Japanese Thinking (JE only)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-W36/SKILL.md
+- WF-05: 05 Media
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/WF-05/SKILL.md
+- WF-06: 06 Launch
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/WF-06/SKILL.md
+
+## ステップ8 値段と商品
+
+- FW-OP-001: Systematic Inventive Thinking (SIT)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-001/SKILL.md
+- FW-OP-002: Ten Types of Innovation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-002/SKILL.md
+- FW-OP-003: Kano Model
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-003/SKILL.md
+- FW-OP-004: Concept Testing
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-004/SKILL.md
+- FW-OP-005: Pretotyping
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-005/SKILL.md
+- FW-OP-006: Van Westendorp
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-006/SKILL.md
+- FW-OP-009: Monetizing Innovation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-009/SKILL.md
+- FW-OP-010: OBPPC
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-010/SKILL.md
+- FW-OP-012: Inclusive Design
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-012/SKILL.md
+- FW-OP-013: Working Backwards
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-013/SKILL.md
+- FW-OP-015: Good-Better-Best tiering / versioning
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-015/SKILL.md
+- FW-OP-016: Value-based pricing / Economic Value to the Customer (EVC) / Economic Value Estimation and Strategic Pricing Pyramid
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-016/SKILL.md
+- FW-OP-018: Price elasticity & psychological pricing thresholds
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-018/SKILL.md
+- FW-OP-020: Best-Worst Scaling (MaxDiff)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-020/SKILL.md
+- FW-OP-021: Decoy effect (asymmetric dominance)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-021/SKILL.md
+- FW-OP-022: Price Waterfall
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-022/SKILL.md
+- FW-OP-024: Pay What You Want
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OP-024/SKILL.md
+- SK-B17: Objection handling
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B17/SKILL.md
+- SK-B26: Negotiation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B26/SKILL.md
+- SK-B33: Lead qualification and fit (saying no well)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B33/SKILL.md
+- SK-B34: Outbound outreach (consent-based)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B34/SKILL.md
+- SK-B47: Pre-purchase questions and custom quote replies
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B47/SKILL.md
+
+## ステップ9 測って直す
+
+- FW-CPT-001: System1
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-001/SKILL.md
+- FW-CPT-003: Branded Attribution
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-003/SKILL.md
+- FW-CPT-005: PACT
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-005/SKILL.md
+- FW-CPT-007: Synthetic Respondents
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-007/SKILL.md
+- FW-CPT-009: fMRI
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-009/SKILL.md
+- FW-CPT-011: Simulated Panel
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-011/SKILL.md
+- FW-CPT-014: Copy-test criterion validation (ARF Copy Research Validity Project)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-014/SKILL.md
+- FW-CPT-016: Neurophysiological measures beyond fMRI (EDA, EEG, facial EMG)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-CPT-016/SKILL.md
+- FW-EXP-001: A-B Testing and Randomized Controlled Trials (RCTs)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-001/SKILL.md
+- FW-EXP-002: Geo Experiments
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-002/SKILL.md
+- FW-EXP-003: Holdouts and Ghost Ads
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-003/SKILL.md
+- FW-EXP-004: Multi-Armed Bandits
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-004/SKILL.md
+- FW-EXP-006: Synthetic Control
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-006/SKILL.md
+- FW-EXP-007: Conversion Lift
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-007/SKILL.md
+- FW-EXP-008: Google Brand Lift
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-008/SKILL.md
+- FW-EXP-009: Trimmed Match
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-009/SKILL.md
+- FW-EXP-010: Switchback Experiments
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-010/SKILL.md
+- FW-EXP-011: CUPED
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-011/SKILL.md
+- FW-EXP-014: Difference-in-Differences (incl. staggered DiD)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-014/SKILL.md
+- FW-EXP-015: Sequential testing / always-valid p-values (mSPRT)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-015/SKILL.md
+- FW-EXP-016: Uplift modeling
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-016/SKILL.md
+- FW-EXP-017: Ad-lift precision and power gate
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-EXP-017/SKILL.md
+- FW-MEA-002: Incrementality
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-002/SKILL.md
+- FW-MEA-004: KPI Tree
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-004/SKILL.md
+- FW-MEA-007: After-Action Review
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-007/SKILL.md
+- FW-MEA-008: Unit Economics and LTV
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-008/SKILL.md
+- FW-MEA-009: North Star Metric
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-009/SKILL.md
+- FW-MEA-010: Product-Market Fit Survey
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-010/SKILL.md
+- FW-MEA-015: Balanced Scorecard
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-015/SKILL.md
+- FW-MEA-017: Customer Equity (CLV-CAC cohort payback)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-017/SKILL.md
+- FW-MEA-023: P12 SMALL-N MEASUREMENT SKILL
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-MEA-023/SKILL.md
+- MT-019: Behaviour-first KPI rules
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-019/SKILL.md
+- SK-S07: Hook testing on social (experiments)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-S07/SKILL.md
+- WF-07: 07 Reporting
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/WF-07/SKILL.md
+- WF-08: 08 Iteration
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/WF-08/SKILL.md
+
+## ステップ10 決めて、社内に通す
+
+- FW-DM-002: Amazon Six-Pager and PR-FAQ
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-002/SKILL.md
+- FW-DM-005: Pyramid Principle
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-005/SKILL.md
+- FW-DM-006: Investment Memo
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-006/SKILL.md
+- FW-DM-010: Toyota A3
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-010/SKILL.md
+- FW-DM-013: SCQA (Situation, Complication, Question, Answer)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-013/SKILL.md
+- FW-DM-014: RAPID / DACI decision roles
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-014/SKILL.md
+- FW-DM-015: Pre-Mortem (Project Premortem)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-015/SKILL.md
+- FW-DM-016: Value-Focused Thinking
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-016/SKILL.md
+- FW-DM-017: PrOACT structured decision-making
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-017/SKILL.md
+- FW-DM-020: Wardley Mapping
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-020/SKILL.md
+- FW-DM-021: Decision Quality
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-021/SKILL.md
+- FW-DM-023: Rational Manager (Kepner-Tregoe)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-023/SKILL.md
+- FW-DM-024: Hypothesis-driven problem solving and issue trees
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-024/SKILL.md
+- FW-DM-026: P3 BOSS-AGREEMENT KIT
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-DM-026/SKILL.md
+- MT-001: Evidence / inference / hypothesis rules
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-001/SKILL.md
+- MT-002: Research protocol (K02)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-002/SKILL.md
+- MT-003: Recency rules (18/36 months, sensitivity)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-003/SKILL.md
+- MT-004: Objective discovery (SMART/SMAC)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-004/SKILL.md
+- MT-007: Causal chain
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-007/SKILL.md
+- MT-008: Insight definition (tension, friction, contradiction)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-008/SKILL.md
+- MT-009: Customer value 5-way split
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-009/SKILL.md
+- MT-010: Legitimate NO changes the plan
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-010/SKILL.md
+- MT-025: Output and evidence rules (K06)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-025/SKILL.md
+- MT-026: Final checks
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/MT-026/SKILL.md
+
+## ステップ11 続ける・運営する
+
+- FW-OQA-004: Kaizen
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-004/SKILL.md
+- FW-OQA-011: Billing
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-011/SKILL.md
+- FW-OQA-015: Rollback
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-015/SKILL.md
+- FW-OQA-016: PDCA / PDSA cycle
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-016/SKILL.md
+- FW-OQA-017: Theory of Constraints / Five Focusing Steps
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-017/SKILL.md
+- FW-OQA-018: Kanban / Agile marketing sprints
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-018/SKILL.md
+- FW-OQA-025: Poka-Yoke
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-025/SKILL.md
+- FW-OQA-026: Checklist method
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-026/SKILL.md
+- FW-OQA-027: P10 INSPECTION (kensho) SKILL SET
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-OQA-027/SKILL.md
+- SK-A16: Publishing QA and operations
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-A16/SKILL.md
+- SK-A21: Licensing, credit and attribution
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-A21/SKILL.md
+- SK-B02: Safety, honesty and AI disclosure
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B02/SKILL.md
+- SK-B04: Discovery interviews (asking the right questions)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B04/SKILL.md
+- SK-B06: Trust and credibility building
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B06/SKILL.md
+- SK-B08: Problem framing and project definition
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B08/SKILL.md
+- SK-B11: Expectation setting
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B11/SKILL.md
+- SK-B12: Status updates and pushing projects forward
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B12/SKILL.md
+- SK-B13: Making people feel appreciated (recognition)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B13/SKILL.md
+- SK-B19: Change requests and scope creep
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B19/SKILL.md
+- SK-B20: Difficult conversations and bad news
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B20/SKILL.md
+- SK-B21: Complaint handling and de-escalation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B21/SKILL.md
+- SK-B24: Presenting results and recommendations
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B24/SKILL.md
+- SK-B25: Handoffs (agent to agent, agent to human, to client)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B25/SKILL.md
+- SK-B28: Follow-up and nudging without nagging
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B28/SKILL.md
+- SK-B29: Client health monitoring
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B29/SKILL.md
+- SK-B30: Renewals and expansion
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B30/SKILL.md
+- SK-B31: Referrals, testimonials and case studies
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B31/SKILL.md
+- SK-B35: Self-checking and verification of its own work
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B35/SKILL.md
+- SK-B36: Memory and context hygiene (remembering the client)
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B36/SKILL.md
+- SK-B37: Error recovery and apology
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B37/SKILL.md
+- SK-B39: Resisting manipulation and prompt injection
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B39/SKILL.md
+- SK-B50: Reviews and ratings
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-B50/SKILL.md
+- SK-S15: Platform policy, disclosure and stealth-marketing rules
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-S15/SKILL.md
+- SK-S17: Moderation and crisis handling
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-S17/SKILL.md
+- SK-S22: Scheduling operations and queue QA
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/SK-S22/SKILL.md
