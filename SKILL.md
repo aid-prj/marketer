@@ -1,9 +1,9 @@
 ---
 name: mrktr
-description: MRKTR, the front door. For a shop owner, a person about to open a business, a small nonprofit staffer, or an employee suddenly put in charge of marketing. It asks three easy questions first, finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. Built to the front door spec of 2026-12-20 and content plan v9 section 10.1.
+description: MRKTR, the front door. For a shop owner, a person about to open a business, a small nonprofit staffer, or an employee suddenly put in charge of marketing. It asks three easy questions first, finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36.
 ---
 
-# MRKTR フロントドア v0.2.1
+# MRKTR フロントドア v0.2.2
 
 ## このスキルは何をするか
 
@@ -174,7 +174,7 @@ MRKTRは、マーケティングを任された人のための入口です。相
 
 ## 4. ルーティング索引（コンパクト版）
 
-全310行（確かめ済みの309本とSK-W36）です。ステップごとに並べています。センサス番号つきの完全版は、この制作フォルダの routing-index-source.md にあります。FW-JO-027はフロントドア自身のセンサス上の制作物なので、記録のために載せますが、案内先にはしません。
+全310行（確かめ済みの309本とSK-W36）です。ステップごとに並べています。FW-JO-027はMRKTR自身にあたる行なので、記録のために載せますが、案内先にはしません。
 
 各行の末尾の括弧内は、そのスキルが何をするかを普通の言葉で言ったものです。第6節で型の名前を出すときは、この言葉を添えます。走らせる前に相手へ予告する一言（第3節F3の規則3）も、この言葉を土台にします。
 
@@ -573,6 +573,8 @@ MRKTRは、マーケティングを任された人のための入口です。相
 - プロジェクト内部の材料（仮説、未公開の申し出の価格、制作や判定の記録）を、読み手への出力に出さない。
 - 索引にない困りごとを、近いスキルで埋まるかのように言わない（第3節F5）。
 
+版: v0.2.2、2026-12-25。制作の記録（ファイルの置き場所や作業の番号）を本文から外しました。三つの質問、案内の決まり、索引はv0.2.1と同じです。
+
 版: v0.2.1、2026-12-25。ライブラリにまだないスキル二本への案内を外しました。語り口の相談はFW-BR-001からステップ6のコピースキルへ、検収の相談はFW-OQA-027へ案内します。ほかの内容はv0.2.0と同じです。
 
-版: v0.2.0、2026-12-21。決定10（オーナーの判断、2026-12-21）により昇格した版です。v0.1.0の本文に、三つを統合しました。(1) スキル同士の引き渡しの直し（第3節F9、第5節、第7節。chainfixドラフト v0.1.1、その記録は internal/fidelity-queue/handoff-tests-2026-12-21.md）。(2) クレジットの差し戻し（冒頭の説明文にあるカタログの帰属を、MRKTRからAIDに戻したもの）。(3) M4.2の未決修正の取り込み（第3節F3の同点の決め方と、欠けを言い方に優先させる規則、F5の開業前の訂正、最初の一本の表の開業前の行、第2節の規制のある業界の扱い、第1節の手伝う側の扱い、第4節の索引の全行への普通の言葉の注釈）。取り込まなかった項目（最初の一本をめぐる記録同士の食い違い二件）と、変更の一覧は、変更対応表（mrktr-front-door-v0.2.0-change-map.md）にあります。昇格の記録は internal/custom-skills/marketer/EDITION-RECORD.md にあります。
+版: v0.2.0、2026-12-21。v0.1.0の本文に、三つを統合しました。(1) スキル同士の引き渡しの直し（第3節F9、第5節、第7節）。(2) クレジットの差し戻し（冒頭の説明文にあるカタログの帰属を、MRKTRからAIDに戻したもの）。(3) 残っていた修正の取り込み（第3節F3の同点の決め方と、欠けを言い方に優先させる規則、F5の開業前の訂正、最初の一本の表の開業前の行、第2節の規制のある業界の扱い、第1節の手伝う側の扱い、第4節の索引の全行への普通の言葉の注釈）。
