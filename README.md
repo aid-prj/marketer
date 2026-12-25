@@ -4,23 +4,39 @@ That is the problem this repository solves.
 
 ## What this is
 
-AID-Marketer is the front door for people who have something to sell or to make known and were never trained in marketing: a maker selling online, someone who offers a service, a company that sells to other companies, someone who built an app, a shop, someone about to start, a small nonprofit, or an employee suddenly put in charge of marketing. Its job, in one line: it asks three easy questions, finds the marketing step you are missing, runs the one proven skill that fills it, and explains the answer in plain words you can act on.
+AID-Marketer is the front door for people who have something to sell or to make known and were never trained in marketing: a maker selling online, someone who offers a service, a company that sells to other companies, someone who built an app, a shop, someone about to start, a small nonprofit, or an employee suddenly put in charge of marketing. Its job, in one line: it looks at what you already have, finds the marketing step you are missing, runs the one proven skill that fills it, and explains the answer in plain words you can act on.
 
-AID-Marketer does not start with jargon, a template, or a lecture. It starts with your answers.
+AID-Marketer does not start with jargon, a template, or a lecture. It starts with whatever you already have: a name, a website, a photo, a flyer or one sentence. Your product doesn't have to be online.
 
 ## How to use it
 
-1. Open [SKILL.md](./SKILL.md) in this repository.
-2. Paste its full text into the AI you already use.
-3. The skill speaks first. It asks three easy questions: what you sell, who buys it, and what is not working.
-4. You get a first useful answer: what the missing step is, why it matters, and what to do next, in plain words.
-5. When a step needs one of the proven skills, your AI opens it by its [address](./SKILL_LINKS.md). If it can't open pages, it gives you one link: open it, copy all of the text and paste it into the chat.
+Copy this into the AI you already use, add your product or business on the last line, and send it.
 
-No business name, product name, or website is needed to start.
+```
+Follow this page and help me with my marketing.
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
+If you can't open the page, just say "I can't open it."
+
+My product or business (a name, a website, a photo or one sentence, any one of these):
+```
+
+日本語ではこちらです。
+
+```
+このページのとおりに、私のマーケティングを手伝ってください。
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
+ページを開けないときは、「開けません」とだけ答えてください。
+
+私の商品か会社（名前、ホームページ、写真、ひとこと。どれか1つ）：
+```
+
+Your AI looks you up first. Its first reply says in three lines what it understood, hands you one thing you can use right away, and asks one question you can answer with a letter.
+
+If your AI can't open the page, open [SKILL.en.md](./SKILL.en.md) (日本語は [SKILL.md](./SKILL.md)) yourself, copy all of the text and paste it into the chat. When a later step needs one of the proven skills, your AI opens it by its [address](./SKILL_LINKS.md), or gives you one link to copy from.
 
 ## What you get back
 
-Every answer ends in plain words:
+After the first reply, every answer comes in plain words:
 
 - The conclusion
 - Why it is so
@@ -31,7 +47,7 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
-This is AID-Marketer front door version 0.3.0 (25 December 2026), published by AID. What changed: the name (it was MRKTR before, and the address stays the same), wording that fits products, services, apps and companies as well as shops, and the address of every skill it hands you on to. To update, replace the pasted text with the current [SKILL.md](./SKILL.md) from this repository. The catalogue of proven skills it routes to lives at https://github.com/aid-prj/aid-marketing-skills
+This is AID-Marketer front door version 0.4.0 (25 December 2026), published by AID, in [Japanese](./SKILL.md) and [English](./SKILL.en.md). What changed: it looks you up before it asks anything, it works for things that are not online, the first reply already holds something you can use, and there is an English edition. Version 0.3.0 changed the name (it was MRKTR before, and the address stays the same). If you use the message above, you always get the current version. If you pasted the text, replace it with the current one from this repository. The catalogue of proven skills it routes to lives at https://github.com/aid-prj/aid-marketing-skills
 
 ## Something wrong?
 
