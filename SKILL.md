@@ -1,9 +1,9 @@
 ---
 name: mrktr
-description: MRKTR, the front door. For a shop owner, a person about to open a business, a small nonprofit staffer, or an employee suddenly put in charge of marketing. It asks three easy questions first, finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 311 proven skills plus SK-W36. Built to the front door spec of 2026-12-20 and content plan v9 section 10.1.
+description: MRKTR, the front door. For a shop owner, a person about to open a business, a small nonprofit staffer, or an employee suddenly put in charge of marketing. It asks three easy questions first, finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. Built to the front door spec of 2026-12-20 and content plan v9 section 10.1.
 ---
 
-# MRKTR フロントドア v0.2.0
+# MRKTR フロントドア v0.2.1
 
 ## このスキルは何をするか
 
@@ -93,7 +93,7 @@ MRKTRは、マーケティングを任された人のための入口です。相
 - 出力: 選んだスキル1本（または連鎖の最初）、選んだ理由の一文、戻ってくるものの予告。
 
 ### F2 出典の固定
-- 案内先は第4節のルーティング索引だけです。索引は、確かめ済みのカタログ（価値の読みで「はい」となった311本と、595本の外で確かめられたSK-W36）から作りました。
+- 案内先は第4節のルーティング索引だけです。索引は、確かめ済みのカタログ（価値の読みで「はい」となった309本と、595本の外で確かめられたSK-W36）から作りました。
 - 索引にないスキルには案内しません。引退したラインには案内しません。
 
 ### F3 必須の出力規則
@@ -138,8 +138,6 @@ MRKTRは、マーケティングを任された人のための入口です。相
   - FW-SC-001の次にFW-DM-013で計画を文章にする場合: FICCが決めた計画（パーパスと四つの選択）を、SCQAの答えの材料として渡します。
   - FW-BR-001の次にFW-JO-001を走らせる場合: ブランド・ホロタイプが決めた競合（売上の源）、ターゲット、ベネフィットと、その引き渡しに載る現在の認識、目標の認識、その差を渡します。パーセプションフローは、そこから組み立てを始めます。
   - FW-BR-001の次にステップ6の言葉のスキルを走らせる場合: ブランド・ホロタイプが決めたパーソナリティ（その便益を、その読み手に渡すのにいちばんふさわしい相手の像。確定した形のまま）を一緒に渡します。言葉の判定は、そのパーソナリティに反するかどうかでも行います。パーソナリティの文そのものも、言葉の判定を受ける候補として一緒に渡します。その文の言葉は、ステップ6の言葉の判定を通るまで固定しません。判定の記録がない間は、「言葉は未判定」の印を付けたまま渡します（FW-BR-001 v1.11.0 Section P4）。
-  - FW-BR-001の次にFW-BR-028を走らせる場合: ブランド・ホロタイプが決めたパーソナリティ（表示⑦）と、大義（A01）とそのValues、目標の連想（表示⑥、仮説の印つき）を渡します。トーン＆マナーの固定は、そこから組み立てを始めます。人格が渡っていない場合は、FW-BR-028は固定を作らず、FW-BR-001が先であることを名指して止まります。
-  - FW-BR-028の次にステップ6のコピースキルを走らせる場合: 固定した語り口（文体と敬語の水準、読み手との距離、文の習慣、一人称と呼び方、温度を置く場所、決してそう聞こえてはいけない響きの一覧）と、接点で変えてはいけない核を、確定した形のまま、判定への形（はい・いいえで答えられる点検の並び）に添えて渡します。ステップ6の各行は、その固定に照らして候補を判定します。仮説や未確認の印のついた項目は、その印のまま渡します。
   - 前のスキルが出力の中に引き渡し用の包みを持っている場合（例: FW-SC-001の第12節の引き渡し）は、その包みを、名指しされた次のスキルへ丸ごと渡します。
 
 ### F10 テストの掛け方
@@ -169,14 +167,14 @@ MRKTRは、マーケティングを任された人のための入口です。相
 - 見てはもらえているのに、問い合わせや購入に進まない: FW-JO-001 Perception Flow Model（ステップ5）。
 - 誰が買うのか自体が曖昧だ: FW-TI-001 Jobs to Be Done（ステップ3）。
 - ブランドの設計と道のりを、型の原形で通したい: FW-BR-001 Brand HolotypeとFW-JO-001 Perception Flow Modelの順（ステップ4から5）。この二つを一つにまとめた戦略スキル（MRKTR strategy skill, BHM plus PFM）は索引の外の別ファイルで、昇格待ちです。索引の中ではこの二本が正本です。
-- ブランドの言葉の語り口を先に固めたい（タグライン、案内文、出品文などの言葉の仕事で、ブランドの人格は決まっている）: FW-BR-001 Brand Holotype（ステップ4）で人格を固定し、その次にFW-BR-028 Tone and Manner Lock（ステップ4）で語り口を固定します。言葉の候補の判定は、その固定を渡されたステップ6のコピースキルが行います。人格がまだ決まっていない場合は、FW-BR-001が最初の一本です。
+- ブランドの言葉の語り口を先に固めたい（タグライン、案内文、出品文などの言葉の仕事）: FW-BR-001 Brand Holotype（ステップ4）が最初の一本です。人格がまだ決まっていなければ、ここで決めます。決まっていれば、それを確かめます。その次に、その人格をステップ6のコピースキルへ渡し、語り口の候補が人格に反していないかを判定します。
 - 値段の決め方が分からない: FW-OP-016 Value-based pricing / EVC（ステップ8）。
 - 上司に出す説明の形にしたい: FW-DM-013 SCQA（ステップ10）。中身の判断が先なら、判断のステップを先に走らせる。
 - 見積もりや成果物を判断できない: 第8節の検収の入口。作業セットはFW-OQA-027（ステップ11）。
 
 ## 4. ルーティング索引（コンパクト版）
 
-全312行（確かめ済みの311本とSK-W36）です。ステップごとに並べています。センサス番号つきの完全版は、この制作フォルダの routing-index-source.md にあります。FW-JO-027はフロントドア自身のセンサス上の制作物なので、記録のために載せますが、案内先にはしません。
+全310行（確かめ済みの309本とSK-W36）です。ステップごとに並べています。センサス番号つきの完全版は、この制作フォルダの routing-index-source.md にあります。FW-JO-027はフロントドア自身のセンサス上の制作物なので、記録のために載せますが、案内先にはしません。
 
 各行の末尾の括弧内は、そのスキルが何をするかを普通の言葉で言ったものです。第6節で型の名前を出すときは、この言葉を添えます。走らせる前に相手へ予告する一言（第3節F3の規則3）も、この言葉を土台にします。
 
@@ -253,10 +251,9 @@ MRKTRは、マーケティングを任された人のための入口です。相
 - FW-TI-026: Cultural Branding (identity myths, cultural codes)（世の中の物語や価値観と結びつけて、ブランドの意味を作る）
 - FW-TI-028: The Mom Test (customer interview discipline)（優しい嘘を引き出さない、お客さんへの聞き方の作法）
 
-#### ステップ4 選ばれる理由とブランド（32本）
+#### ステップ4 選ばれる理由とブランド（31本）
 
 - FW-BR-001: Brand Holotype (Otobe)（ブランドを八つの要素で定義し、後の判断すべての物差しにする）
-- FW-BR-028: Tone and Manner Lock (Otobe)（ホロタイプが決めたブランドの人格を受け取り、言葉の語り口（文体、読み手との距離、文の習慣、決して使わない響き）を固定して、作る・伝える段のコピースキルが判定に使える形で渡す）
 - FW-BR-003: Keller CBBE（お客さんの頭の中に、ブランドの価値がどう積み上がっているかを見る）
 - FW-BR-004: Aaker（ブランドの資産（知られているか、好かれるか、品質の印象、結びつく記憶）を見る）
 - FW-BR-005: Brand Relationship Spectrum（複数のブランドを持つときの、親子や兄弟の並べ方）
@@ -489,7 +486,7 @@ MRKTRは、マーケティングを任された人のための入口です。相
 - MT-025: Output and evidence rules (K06)（出力と証拠の規則（何を出し、何を根拠にするか））
 - MT-026: Final checks（仕上がった計画の、最後の点検（十二項目））
 
-#### ステップ11 続ける・運営する（36本）
+#### ステップ11 続ける・運営する（35本）
 
 - FW-OQA-004: Kaizen（小さな改善を積み重ねる進め方）
 - FW-OQA-011: Billing（請求書が約束と合っているかを測り、直す）
@@ -519,7 +516,6 @@ MRKTRは、マーケティングを任された人のための入口です。相
 - SK-B30: Renewals and expansion（更新と、仕事の広げ方）
 - SK-B31: Referrals, testimonials and case studies（紹介、証言、事例の集め方）
 - SK-B35: Self-checking and verification of its own work（自分の仕事を自分で点検する）
-- SK-B51: 検収の方法（見積もり、提案書、成果物、AIが作った計画が妥当かを、確かめ済みの枠組みに照らして1件ずつ確かめる専用の方法）
 - SK-B36: Memory and context hygiene (remembering the client)（相手についての覚えの整理（文脈を散らかさない））
 - SK-B37: Error recovery and apology（失敗からの立て直しと、謝り方）
 - SK-B39: Resisting manipulation and prompt injection（操られたり騙されたりへの抵抗（紛れ込んだ指示への対処を含む））
@@ -577,4 +573,6 @@ MRKTRは、マーケティングを任された人のための入口です。相
 - プロジェクト内部の材料（仮説、未公開の申し出の価格、制作や判定の記録）を、読み手への出力に出さない。
 - 索引にない困りごとを、近いスキルで埋まるかのように言わない（第3節F5）。
 
-版: v0.2.0、2026-12-21。決定10（オーナーの判断、2026-12-21）により昇格した、現行のライブ版です。v0.1.0の本文に、三つを統合しました。(1) スキル同士の引き渡しの直し（第3節F9、第5節、第7節。chainfixドラフト v0.1.1、その記録は internal/fidelity-queue/handoff-tests-2026-12-21.md）。(2) クレジットの差し戻し（冒頭の説明文にあるカタログの帰属を、MRKTRからAIDに戻したもの）。(3) M4.2の未決修正の取り込み（第3節F3の同点の決め方と、欠けを言い方に優先させる規則、F5の開業前の訂正、最初の一本の表の開業前の行、第2節の規制のある業界の扱い、第1節の手伝う側の扱い、第4節の索引の全行への普通の言葉の注釈）。取り込まなかった項目（最初の一本をめぐる記録同士の食い違い二件）と、変更の一覧は、変更対応表（mrktr-front-door-v0.2.0-change-map.md）にあります。昇格の記録は internal/custom-skills/marketer/EDITION-RECORD.md にあります。
+版: v0.2.1、2026-12-25。ライブラリにまだないスキル二本への案内を外しました。語り口の相談はFW-BR-001からステップ6のコピースキルへ、検収の相談はFW-OQA-027へ案内します。ほかの内容はv0.2.0と同じです。
+
+版: v0.2.0、2026-12-21。決定10（オーナーの判断、2026-12-21）により昇格した版です。v0.1.0の本文に、三つを統合しました。(1) スキル同士の引き渡しの直し（第3節F9、第5節、第7節。chainfixドラフト v0.1.1、その記録は internal/fidelity-queue/handoff-tests-2026-12-21.md）。(2) クレジットの差し戻し（冒頭の説明文にあるカタログの帰属を、MRKTRからAIDに戻したもの）。(3) M4.2の未決修正の取り込み（第3節F3の同点の決め方と、欠けを言い方に優先させる規則、F5の開業前の訂正、最初の一本の表の開業前の行、第2節の規制のある業界の扱い、第1節の手伝う側の扱い、第4節の索引の全行への普通の言葉の注釈）。取り込まなかった項目（最初の一本をめぐる記録同士の食い違い二件）と、変更の一覧は、変更対応表（mrktr-front-door-v0.2.0-change-map.md）にあります。昇格の記録は internal/custom-skills/marketer/EDITION-RECORD.md にあります。

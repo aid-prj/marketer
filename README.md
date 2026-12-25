@@ -30,7 +30,11 @@ When one step is done, MRKTR asks what is next and runs the next proven skill, f
 
 ## Version and updates
 
-This is MRKTR front door version 0.2.0, published by AID. To update, replace the pasted text with the current [SKILL.md](./SKILL.md) from this repository. The catalogue of proven skills it routes to lives at https://github.com/aid-prj/aid-marketing-skills
+This is MRKTR front door version 0.2.1 (25 December 2026), published by AID. What changed: it no longer recommends two skills that the library does not have yet. To update, replace the pasted text with the current [SKILL.md](./SKILL.md) from this repository. The catalogue of proven skills it routes to lives at https://github.com/aid-prj/aid-marketing-skills
+
+## Something wrong?
+
+[Report it here](https://github.com/aid-prj/aid-marketing-skills/issues/new?template=report-a-fault.yml). The form belongs to the skills library and is used for MRKTR too. You need a free GitHub account. Everything you write there is public, so leave out names, customer details and passwords.
 
 ## Credit
 
