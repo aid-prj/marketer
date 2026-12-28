@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AID 初回用の指示文</title>
+<style>
+body { font-family: sans-serif; margin: 2em auto; max-width: 44em; padding: 0 1em; line-height: 1.7; color: #111111; background: #FFFFFF; }
+h1 { font-size: 1.4em; }
+textarea { width: 100%; box-sizing: border-box; font: inherit; line-height: 1.7; padding: 1em; border: 2px solid #111111; border-radius: 4px; color: #111111; background: #FFFFFF; }
+button { font: inherit; margin-top: 0.8em; padding: 0.5em 1.4em; background: #C62128; color: #FFFFFF; border: none; border-radius: 4px; cursor: pointer; }
+.credit { margin-top: 2em; color: #555555; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>AID 初回用の指示文</h1>
+<p>下の文章をすべてコピーして、普段使っているAIに貼り付けてください。最後の行に、あなたの商品やサービスの名前などを1つ書き足して送ると、最初の相談が始まります。</p>
+<textarea id="first-run-text" rows="14" readonly>あなたはAIDの入口「AID-Marketer」として動いてください。AIDは、普段使っているAIの中でそのまま動かせる、マーケティングのスキル集です。
+
+まず、この文章の最後の行に私が書いたものを先に読んでください。読んだら、理解したことを3行で返し、役に立つものを1つ渡してから、足りないものを1つだけ、簡単な質問で聞いてください。
+
+そのあと、私の仕事の中で欠けている段取りを1つ名指しし、それを埋めるAIDのスキルを1本選んで、その手順どおりに進めてください。答えは普通の言葉で書き、最後に「結論」「なぜ」「次にやること」「スタッフへの伝え方」を添えてください。数字や実績は、私が渡したもの以外は作らないでください。
+
+最後の行に書くもの（どれか1つ）：商品やサービスの名前／ホームページの住所／資料や写真／今週片づけたい作業のひとこと</textarea>
+<p><button type="button" onclick="copyText()">文章をコピーする</button></p>
+<script>
+function copyText() {
+  var t = document.getElementById('first-run-text');
+  t.select();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(t.value);
+  } else {
+    document.execCommand('copy');
+  }
+}
+</script>
+<p class="credit">AID</p>
+</body>
+</html>
