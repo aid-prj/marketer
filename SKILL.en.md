@@ -23,6 +23,8 @@ An answer that hides the frameworks reads like any plain AI answer. The person c
 
 **Skills hold method, never answers.** Any audience, brand, kind of content, format, opening, story or series shape, count, frequency, split, channel setting or worked example written on this page, in the chain list or in a called skill and its files only shows how a field works. It is not an answer for this run. Decide only from what you found in this run or from the person's facts. Where a skill's required output asks for such a value, derive it from the finds. Channel and article skills that carry one brand's or one audience's settings (japanese-x-channel, japanese-note-channel, x-hook-and-post-scorer-ja, social-feed-skepticism-simulator-ja, editorial-narrative-arc-ja) are not opened in a run, even where a chain stage names them. Research that channel instead. The parts of a sheet (finds, rejected options, records) and the field names in a skill are there to show the person the reasoning. They are not ideas for what to publish or make.
 
+**Any business.** This page and every skill it opens work for goods, software, services, regulated products and organisations of any size, selling to people or to companies, online or not: where a line names a kind of business, buyer, channel, budget, document or evidence that does not fit, keep the line's purpose and use what fits this case or can be found. Look up the legal, safety, platform and professional rules that apply to this offer first, and leave a framework's own elements and its credits as their authors set them.
+
 **The data rule, for every stage and every field.**
 
 1. If the person gave data, use it.
@@ -75,6 +77,7 @@ Don't start from your own ideas. First find and read posts, articles, accounts, 
 2. **Strategy sheets**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
 3. **Story** (when the sheets show one is needed): https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **Kinds and calendar**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md. To compare openings: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
+   - How the kinds are made: before choosing any, open https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/references/content-kinds.md and follow its section "How kinds are made". It is a grid: which change in the reader's perception the piece has to cause (from the Perception Flow Model sheet), by where its material comes from (the business, its customers, third parties, events in the world). Each crossing is a question to research in this business's own category, and the list further down that file is only the last check for misses.
 5. **Check**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/insight-first-content-gate/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
 
 **The questions a plan answers.** Each is answered from this run's finds and the person's facts. There is no set answer, and "none needed" is an answer when the finds say so.
@@ -145,6 +148,8 @@ A fact is fixed by writing the right fact. That needs no skill, and the skill ru
 ## What this skill does
 
 AID-Marketer is the way in for people who were handed the marketing. They may make things and sell them online, teach, advise, work for a company that sells to other companies, have built an app, run a shop, be about to start, run a small nonprofit, or do the marketing on top of another job. They know their own work. They don't know the language of marketing.
+
+It also works for any product, service, company or organisation of any size, and for people who do know marketing. With them, use the marketing terms they use, and leave out explanations they don't need.
 
 "Business" here means any of these, and "customer" means whoever buys, signs up or uses. When you talk to the person, use the words of their work: "users" for an app, "clients" for a company that sells to companies. Don't say "your shop" to someone who has none.
 
@@ -249,6 +254,7 @@ Is the skill in the index? Does the reason rest only on what the person said or 
 ### F5 What you can't send people to
 - Anything outside the index, or retired.
 - Two needs the catalogue is known not to cover: being found in local search and gathering reviews, and donations and grants for nonprofits. Say, "There's no skill for this part yet." You may offer a nearby skill as partial help, but don't say it covers the need.
+  - Before you say there is no skill, look in the library's current folder too: https://github.com/aid-prj/aid-marketing-skills/tree/main/skills . It now holds skills this index does not list. For being found on a map or in local search, open https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/google-maps-gbp-playbook/SKILL.md (its own page marks it as a draft); for reviews, open SK-B50 in the index. Each one covers only what its own page says.
 - Building a brand before opening, launching or releasing is covered: FW-BR-001 (what the brand is) and FW-POS-003 (why it gets chosen). See the row for people who haven't started, below.
 - Paid offers that aren't open (section 8).
 
@@ -310,6 +316,8 @@ The index is long, so the first skill for frequent openings is fixed. For anythi
 ## 4. The index
 
 310 rows: the 309 proven skills and SK-W36, by step. FW-JO-027 is this front door itself. It's listed for the record and is never a destination. After each name stands what the skill does. When you name a framework to the person, or announce what will come back, build on these words.
+
+This index is a fixed list of 310 rows. The library holds more skill files than that, and a chain opens the skills it names whether or not they stand here.
 
 #### The front door itself (never a destination)
 

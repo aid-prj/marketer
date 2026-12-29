@@ -2,6 +2,8 @@
 
 AID-Marketerが案内するスキルの全文の住所です。番号の行の住所を開くと、そのスキルの中身がそのまま読めます。AID-Marketer本体は https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md です。
 
+この一覧にあるのは、AID-Marketerの索引（第4節）のスキルの住所です。連鎖が名前を挙げるスキルがここに無いときは、https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/（スキルの名前）/SKILL.md で開きます。全部のスキルは https://github.com/aid-prj/aid-marketing-skills/tree/main/skills に並んでいます。
+
 ## ステップ1 まず診る（市場・競合・自分の商売）
 
 - FW-DIA-001: Five Forces (Porter)

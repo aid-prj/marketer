@@ -6,6 +6,8 @@ That is the problem this repository solves.
 
 AID-Marketer is the front door for people who have something to sell or to make known and were never trained in marketing: a maker selling online, someone who offers a service, a company that sells to other companies, someone who built an app, a shop, someone about to start, a small nonprofit, or an employee suddenly put in charge of marketing. Its job, in one line: it looks at what you already have, finds the marketing step you are missing, runs the one proven skill that fills it, and explains the answer in plain words you can act on.
 
+It works for any product, service, company or organisation, of any size, sold to people or to companies. People who already know marketing can use it too, to run a chosen framework or a whole chain on real research.
+
 AID-Marketer does not start with jargon, a template, or a lecture. It starts with whatever you already have: a name, a website, a photo, a flyer or one sentence. Your product doesn't have to be online.
 
 ## How to use it
@@ -54,6 +56,8 @@ Version 0.6.0 (29 December 2026): when a chain runs, you see each framework's sh
 Version 0.5.0 (29 December 2026): it asks what problem you want to solve, chooses the matching chain of skills and runs it to the end without further stops. Skill addresses now point to the current names in the library.
 
 This is AID-Marketer front door version 0.4.0 (25 December 2026), published by AID, in [Japanese](./SKILL.md) and [English](./SKILL.en.md). What changed: it looks you up before it asks anything, it works for things that are not online, the first reply already holds something you can use, and there is an English edition. Version 0.3.0 changed the name (it was MRKTR before, and the address stays the same). If you use the message above, you always get the current version. If you pasted the text, replace it with the current one from this repository. The catalogue of proven skills it routes to lives at https://github.com/aid-prj/aid-marketing-skills
+
+The version named in the paragraph above is the one it was written for. The current version is the newest one at the top of this section, and the last lines of [SKILL.en.md](./SKILL.en.md) and [SKILL.md](./SKILL.md) state it.
 
 ## Something wrong?
 

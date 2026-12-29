@@ -23,6 +23,8 @@ description: "AID-Marketer, the front door. Give it whatever you have, a name, a
 
 **手順書にあるのはやり方で、答えではありません。** このページ、入口と連鎖の一覧、呼ぶスキルとそのファイルに書いてある相手の区分、ブランド、型の種類、形、書き出し、物語や連載の組み立て、本数、頻度、割合、媒体の設定、実例は、欄の使い方を示すだけです。今回の答えにはしません。決めることは、今回調べて分かった事実か、相手の事実からだけ決めます。スキルの出力がそうした値を求めるときも、調べた事実から出します。一つのブランドや読者向けの設定が入っている媒体と記事のスキル（japanese-x-channel、japanese-note-channel、x-hook-and-post-scorer-ja、social-feed-skepticism-simulator-ja、editorial-narrative-arc-ja）は、連鎖の段に名前があっても開きません。その媒体のことは、今回調べます。シートの書き方（分かったこと、選ばなかった案、記録など）や、手順書の欄の名前は、相手に判断の中身を見せるためのもので、投稿や作る物の型の案ではありません。
 
+**どんな商売にも使います。** このページと、開くスキルのすべては、物、ソフトウェア、サービス、規制のある商品、どんな大きさの会社や団体にも、個人相手にも会社相手にも、ネットにあってもなくても使います。商売の種類、買う人、媒体、予算、書類、証拠を挙げた文が今回に合わないときは、その文の目的を残して、今回に合う物か、調べて見つかる物を使います。この商品に掛かる法律、安全、媒体、業界の決まりは先に調べ、型そのものの要素と作者名は、作者が決めたままにします。
+
 **データの扱い（どの段の、どの欄も同じです）。**
 
 1. 相手がくれたデータがあれば、それを使います。
@@ -75,6 +77,7 @@ description: "AID-Marketer, the front door. Give it whatever you have, a name, a
 2. **戦略のシート**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
 3. **物語**（シートで要ると分かったとき）: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **型と予定表**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md。書き出しを比べるときは https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
+   - 型の作り方: 型を選ぶ前に https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/references/content-kinds.md を開き、「How kinds are made」の段のとおりにします。縦と横の表です。片方は、その一本が読者の認識のどの変化を起こすか（パーセプションフローのシートから）。もう片方は、材料がどこから来るか（その会社、お客さん、第三者、世の中の出来事）。交わる所の一つずつを、その商品の分野で調べる問いにします。同じファイルの下のほうの一覧は、抜けがないかを最後に確かめるためだけに使います。
 5. **確かめる**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/insight-first-content-gate/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
 
 **計画が答える問い。** どれも、今回調べた事実と相手の事実から答えを出します。決まった答えはありません。事実がそう示すなら、「要らない」も答えです。
@@ -139,6 +142,8 @@ description: "AID-Marketer, the front door. Give it whatever you have, a name, a
 ## このスキルは何をするか
 
 AID-Marketerは、会社の中でマーケティングを担当している人のための入口です。
+
+会社の担当者だけでなく、持ち主、一人で働く人、これから始める人、団体の人も使います。どんな商品、サービス、大きさの会社にも、マーケティングをよく知っている人にも使います。よく知っている人には、その人が使う専門の言葉で話し、要らない説明は省きます。
 
 使う人がどんな人かは、渡された物と言葉から読み取ります。相手の区分（会社の規模や費用の帯など）は、読み手への出力では言いません。外に頼む先を、敵としても言いません。
 
@@ -261,6 +266,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 ### F5 除外（案内できないもの）
 - 索引にないもの、引退したものには案内しない。
 - カタログに無いことが分かっている困りごとは、正直に言います。地域検索と口コミの集め方（MEO）と、非営利の寄付と助成金には、いま案内できるスキルがありません。その場合は「この部分のスキルはまだありません」と言い、近いスキルを部分的な助けとして出すことはできますが、その困りごとを埋めるとは言いません。
+  - 「まだありません」と言う前に、ライブラリの今のフォルダも見ます: https://github.com/aid-prj/aid-marketing-skills/tree/main/skills 。この索引に載っていないスキルが、今はあります。地図や地域の検索で見つけてもらう相談は https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/google-maps-gbp-playbook/SKILL.md （そのページ自身が下書きと書いています）、口コミは索引のSK-B50を開きます。どれも、そのページに書いてある範囲だけを引き受けます。
 - 始める前（開業前、発売前、公開前）のブランドの土台づくりは、案内できます。索引のFW-BR-001（ブランドの定義）とFW-POS-003（選ばれる理由の一文）が、その仕事のスキルです。最初の一本の決め方は、第3節の「よくある開き方への最初の一本」の、始める前の行を見ます。
 - 公開されていない有料の申し出には案内しない（第8節の検収の扱いを参照）。
 
@@ -328,6 +334,8 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 ## 4. ルーティング索引（コンパクト版）
 
 全310行（確かめ済みの309本とSK-W36）です。ステップごとに並べています。FW-JO-027はAID-Marketer自身にあたる行なので、記録のために載せますが、案内先にはしません。
+
+この索引は、310行の決まった一覧です。ライブラリにはこれより多くのスキルのファイルがあり、連鎖を走らせるときは、ここに載っていなくても、連鎖が名前を挙げるスキルを開きます。
 
 各行の末尾の括弧内は、そのスキルが何をするかを普通の言葉で言ったものです。第6節で型の名前を出すときは、この言葉を添えます。走らせる前に相手へ予告する一言（第3節F3の規則3）も、この言葉を土台にします。
 
@@ -756,6 +764,8 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 版: v0.5.0、2026-12-29。いちばん先に「解決したい困りごとは何ですか」と聞き、答えに合うスキルの連鎖を選んで、途中で止まらずに最後まで走らせるようにしました。スキルを開く住所を、ライブラリの今の名前に直しました。ほかの決まりと索引の中身は変えていません。
 
 版: v0.4.1、2026-12-27。戦略v3と、その2026-12-27の修正（立ち上げの焦点は日本語だけ）により、内部の相手を、マーケティングの考える仕事を外に頼んで費用を払っている会社で、そのマーケティングを担当している人に更新しました（日本での帯は、従業員20人から300人、外に頼む費用が月30万円から150万円）。前の相手は、あとで届ける相手として記録に残しました。これに伴う案内の帰結として、冒頭の説明文の相手の記述、「マーケティングの言葉は知りません」の前提、第0節と第6節で持ち主か担当者か分からないときの既定（担当者の形を先にする）、第3節F8の初心者あつかいをしないことと言葉の版の選び方（日本語の版を先にする）、第9節の、読み手への出力で区分を名指さないことを直しました。相手の区分は、読み手への出力では言いません。索引のスキルと、最初の一本の表は、v0.4.0と同じです。
+
+上のv0.4.1の行にある会社の大きさ、費用の帯、相手の区分は、当時の版の記録です。走らせるときの前提にはしません。相手がだれで、どんな商売かは、渡された物と言葉から、毎回読み取ります。
 
 版: v0.4.0、2026-12-25。名前、ホームページ、写真、チラシ、ファイル、ひとことのどれか一つを渡せば始まるようにしました。ネットに載っていない物、まだ出していない物でも、同じように始まります。先に調べて、分かったことを三行で言い、最初の返事で役に立つ物を一つ渡します。質問は一回に一つ、記号で答えられる形だけです。三つの質問は、渡せる物が何も無い人のために残しています。索引のスキルは、v0.3.0と同じです。
 
