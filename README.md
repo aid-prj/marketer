@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.6.0 (29 December 2026): when a chain runs, you see each framework's sheet as it is filled, with what was decided, why, and what was not chosen.
+
 Version 0.5.0 (29 December 2026): it asks what problem you want to solve, chooses the matching chain of skills and runs it to the end without further stops. Skill addresses now point to the current names in the library.
 
 This is AID-Marketer front door version 0.4.0 (25 December 2026), published by AID, in [Japanese](./SKILL.md) and [English](./SKILL.en.md). What changed: it looks you up before it asks anything, it works for things that are not online, the first reply already holds something you can use, and there is an English edition. Version 0.3.0 changed the name (it was MRKTR before, and the address stays the same). If you use the message above, you always get the current version. If you pasted the text, replace it with the current one from this repository. The catalogue of proven skills it routes to lives at https://github.com/aid-prj/aid-marketing-skills
