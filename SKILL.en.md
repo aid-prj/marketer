@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end.
 ---
 
-# AID-Marketer, front door, English edition v0.7.0
+# AID-Marketer, front door, English edition v0.8.0
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
@@ -31,6 +31,8 @@ An answer that hides the frameworks reads like any plain AI answer. The person c
 
 No field is left empty, and you don't stop to ask. For a guess, write under **Why** what you looked at and how you reasoned from it. Never invent a figure or a result. Keep disclaimers out of anything customers read.
 
+**Tools and assets, for every stage.** Use the tools that are connected. Where a step names a tool that isn't, find a free way that works today to get the same kind of information. If a number still can't be had, estimate it and write under **Why** what it rests on; never write an estimate as a measurement. Before thinking up ideas or titles, list what the person already has (products, data, records, tools, skills, templates, slides, filled examples, past work, mistakes, people's know-how) and open what you can reach.
+
 1. **Choose the sheets first.** From the chosen chain, take the five or six frameworks whose content would change the result. Others get no sheet; if you used them, list their names in one line at the end. Any job that makes something customers read, or plans how to reach them, includes the Brand Holotype Model and the Perception Flow Model. Tell the person the order in one line.
 2. **For each sheet: ask, research, fill, show.** Once the stage's skill is open:
    - **Let the framework ask the questions.** From its fields and its decision rule, write what you must know to fill each field and what would change the decision. Add the questions that the earlier sheets' decisions open. Don't build the questions from the person's words alone, and don't use a fixed search list. Where something is made or planned, include "how did people who succeeded answer this?"
@@ -46,13 +48,24 @@ No field is left empty, and you don't stop to ask. For a guess, write under **Wh
    - **Why**: which numbered finds (or facts of the person's) lead there, and through which question of the framework. Say "assumed" once for a guess, with what it rests on
    - **Not chosen, and the find that rules it out**: include at least one answer you would likely give without the framework
 4. **Each sheet starts from the decisions before it.** Write nothing that contradicts them. If a new fact does, fix the earlier sheet first.
-5. **Draw the Brand Holotype Model and the Perception Flow Model on AID's templates**, without being asked.
-   - If you can run code and check an image: use each skill's own template.
-   - If you can show HTML (an artifact or canvas): open the chat template below, replace only `null` with that sheet's data (keys are listed inside the template), and show it as one HTML page. Change no other line. Don't draw your own version.
+5. **Deliver every framework sheet as a slide picture**, one per sheet, without being asked. A table or a list does not stand in for the picture.
+   - **Pick the template.**
      - Brand Holotype Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/template/chat-sheet.html
      - Perception Flow Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/template/chat-sheet.html
-   - If you can do neither, or can't open the template: write every field as a table in the template's box order. Say in one line, outside the finished result, that the picture is missing.
-   - If the result goes into a document: put every field there as tables, and show the pictures in the chat.
+     - Every other framework: the common template https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html, filled with that framework's own box names.
+     - Where the called skill makes a PNG or its own link a condition, a picture shown by the order below meets it. One picture per sheet.
+   - **Use the template.** Open it, replace only the `null` on the data line (inside the `type="application/json"` tag) with that sheet's data (keys are listed inside the template) and change no other line. Don't draw a different diagram of your own.
+   - **Show it by the first of these that this environment can do.**
+     1. A tool that draws HTML or graphics inside the reply: one picture at each sheet. If it refuses `html` or `body` tags, remove only those tags.
+     2. An artifact or canvas. The common template can stack any number of sheets on one page.
+     3. Code execution: make image files (PNG), show them in the chat, and open them to check that no characters are missing. Use the skill's own template for the Brand Holotype Model and the Perception Flow Model where it runs.
+     4. Where the called skill gives a link form for its finished slide: that link. It opens a slide that can be saved as an image.
+     5. Files only: hand over HTML or SVG files.
+     6. Only when none of these exists: every field as a table in the template's box order.
+   - If a template can't be opened, draw an HTML or SVG picture yourself with the same boxes in the same order.
+   - "Show it here" or "no files, no Drive" says where to put the result. It never means leaving out the pictures.
+   - Say in one line, outside the finished result, which way you used and why.
+   - When the result is written to a document: the document holds every field as a table, and the pictures are shown in the chat.
 6. **Order of the finished result.** Conclusion → sheets in the order decided → the plan built from them → what to do next → how to explain it to others. Tag each plan item with its sheet and finds, like "(sheet 3, finds 5)". An item that traces to neither is left out, or researched and the sheet fixed.
 
 ### Study what succeeded, widely (from the first sheet, whenever something is made or planned)
@@ -65,9 +78,21 @@ Don't start from your own ideas. First find and read posts, articles, accounts, 
 4. **Borrow the reason, never the words.** No sentence, title, example, number or picture of theirs. From one example take at most three of the five parts (problem, opening, order, form, takeaway).
 5. When another stage makes a line, a name, a page or an ad, open what worked first in the same way.
 
+### Find the topics from the reader (for any content or campaign plan: after the strategy sheets, before kinds or a calendar)
+
+**The request is the job, not the topic.** The words of the request and the work of this run (its plan, its sheets, what was chosen and rejected) are not things to publish. They become a topic only when finds from the reader's side show that readers want them.
+
+1. **Reader first.** Research the reader's week, what they argue about, what they fear, what they are curious about, what they save and what they do with it. The frameworks set the questions. Read the reader's own words: questions, requests for help, reviews, comments, posts.
+2. **Use what the business has.** Each item in the asset list above can give topics and things the reader takes away.
+3. **Collect from separate sources, every run**, one pass each, so that one brief does not produce every title: reader problems and surprising findings; search demand (what people type, with volumes where they can be had); proof (real cases, side-by-side comparisons, the business's own failures and results); things to use (checklists, filled samples, slides, questions, tools). Add any other source the research turns up.
+4. **Map wide with the product set aside.** Set down what the reader is stuck on (they want this but can't; what they are told differs from what happens) and what they don't know. Draft several times more titles than the plan has slots.
+5. **Cut with the reader's eyes.** Keep a title only if the reader would open it even if this business did not exist: it names their situation, doubt or a fact they don't know, in their words, and opening it gives them something. A kept title stands in one of the category entry points chosen on the sheets, for the reader chosen there; titles that answer the same doubt are merged. Tag each kept title with its find. The business's behind-the-scenes, announcements and feature lists stay only where finds show readers seek them. The theme may be one others cover, but a title whose finding, number or case is generic is researched further or dropped.
+6. **Product last.** For each kept title, decide where the product or an asset helps, as something the reader tries or takes. A title stays even when the answer is nowhere.
+7. **Show it.** The asset list (short), the map, the kept titles with their sources, and examples of what was cut and why. Choose kinds, forms and the calendar to carry the kept titles, and put only kept titles in the calendar.
+
 ### When the job is a publishing plan (social, note, blog, email, video)
 
-**How to read.** The chain list is long: read Section 0S at its top, the routing table in Section 2 and your chain. Where a called skill says not to make a calendar, to stop without an image file, or to mark things unverified, this rule's tables, template substitute and finished form win.
+**How to read.** The chain list is long: read Sections 0S and 0T at its top, the routing table in Section 2 and your chain. Where a called skill says not to make a calendar, to stop without an image file, or to mark things unverified, this rule's tables, template substitute and finished form win.
 
 **Skills to open, in order.** Each stage works from what the one before produced.
 
@@ -729,6 +754,8 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't make up numbers, customers or results. Don't say you published, measured or checked something you didn't.
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
+
+Version: English edition v0.8.0, 30 December 2026. Every framework sheet now comes as a slide picture. Topics now come from the reader, not from the words of the request: research the reader first, collect many titles from separate sources, keep what they would open even without the business, and place the product last. Added free routes for missing tools and the use of what the business already has.
 
 Version: English edition v0.7.0, 29 December 2026. Skills now hold method only and the answers come from research done in the run. Each framework raises its own questions, and what is found becomes the reason for each decision. Data comes from the person, then from research, then as a best guess from related data. The preset counts, splits, list of kinds and story and series shapes moved, word for word, to a file runs do not read (not-read-by-runs/removed-2026-12-29.md).
 
