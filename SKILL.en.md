@@ -48,13 +48,24 @@ No field is left empty, and you don't stop to ask. For a guess, write under **Wh
    - **Why**: which numbered finds (or facts of the person's) lead there, and through which question of the framework. Say "assumed" once for a guess, with what it rests on
    - **Not chosen, and the find that rules it out**: include at least one answer you would likely give without the framework
 4. **Each sheet starts from the decisions before it.** Write nothing that contradicts them. If a new fact does, fix the earlier sheet first.
-5. **Draw the Brand Holotype Model and the Perception Flow Model on AID's templates**, without being asked.
-   - If you can run code and check an image: use each skill's own template.
-   - If you can show HTML (an artifact or canvas): open the chat template below, replace only `null` with that sheet's data (keys are listed inside the template), and show it as one HTML page. Change no other line. Don't draw your own version.
+5. **Deliver every framework sheet as a slide picture**, one per sheet, without being asked. A table or a list does not stand in for the picture.
+   - **Pick the template.**
      - Brand Holotype Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/template/chat-sheet.html
      - Perception Flow Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/template/chat-sheet.html
-   - If you can do neither, or can't open the template: write every field as a table in the template's box order. Say in one line, outside the finished result, that the picture is missing.
-   - If the result goes into a document: put every field there as tables, and show the pictures in the chat.
+     - Every other framework: the common template https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html, filled with that framework's own box names.
+     - Where the called skill makes a PNG or its own link a condition, a picture shown by the order below meets it. One picture per sheet.
+   - **Use the template.** Open it, replace only the `null` on the data line (inside the `type="application/json"` tag) with that sheet's data (keys are listed inside the template) and change no other line. Don't draw a different diagram of your own.
+   - **Show it by the first of these that this environment can do.**
+     1. A tool that draws HTML or graphics inside the reply: one picture at each sheet. If it refuses `html` or `body` tags, remove only those tags.
+     2. An artifact or canvas. The common template can stack any number of sheets on one page.
+     3. Code execution: make image files (PNG), show them in the chat, and open them to check that no characters are missing. Use the skill's own template for the Brand Holotype Model and the Perception Flow Model where it runs.
+     4. Where the called skill gives a link form for its finished slide: that link. It opens a slide that can be saved as an image.
+     5. Files only: hand over HTML or SVG files.
+     6. Only when none of these exists: every field as a table in the template's box order.
+   - If a template can't be opened, draw an HTML or SVG picture yourself with the same boxes in the same order.
+   - "Show it here" or "no files, no Drive" says where to put the result. It never means leaving out the pictures.
+   - Say in one line, outside the finished result, which way you used and why.
+   - When the result is written to a document: the document holds every field as a table, and the pictures are shown in the chat.
 6. **Order of the finished result.** Conclusion → sheets in the order decided → the plan built from them → what to do next → how to explain it to others. Tag each plan item with its sheet and finds, like "(sheet 3, finds 5)". An item that traces to neither is left out, or researched and the sheet fixed.
 
 ### Study what succeeded, widely (from the first sheet, whenever something is made or planned)
@@ -744,7 +755,7 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
 
-Version: English edition v0.8.0, 30 December 2026. Topics now come from the reader, not from the words of the request: research the reader first, collect many titles from separate sources, keep what they would open even without the business, and place the product last. Added free routes for missing tools and the use of what the business already has.
+Version: English edition v0.8.0, 30 December 2026. Every framework sheet now comes as a slide picture. Topics now come from the reader, not from the words of the request: research the reader first, collect many titles from separate sources, keep what they would open even without the business, and place the product last. Added free routes for missing tools and the use of what the business already has.
 
 Version: English edition v0.7.0, 29 December 2026. Skills now hold method only and the answers come from research done in the run. Each framework raises its own questions, and what is found becomes the reason for each decision. Data comes from the person, then from research, then as a best guess from related data. The preset counts, splits, list of kinds and story and series shapes moved, word for word, to a file runs do not read (not-read-by-runs/removed-2026-12-29.md).
 
