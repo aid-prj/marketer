@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.7.0 (29 December 2026): skills hold method only. Each framework raises its own questions, the run researches them, and the reasons for each decision come from what it found.
+
 Version 0.6.0 (29 December 2026): when a chain runs, you see each framework's sheet as it is filled, with what was decided, why, and what was not chosen.
 
 Version 0.5.0 (29 December 2026): it asks what problem you want to solve, chooses the matching chain of skills and runs it to the end without further stops. Skill addresses now point to the current names in the library.
