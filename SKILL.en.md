@@ -1,9 +1,19 @@
 ---
 name: aid-marketer-en
-description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36.
+description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end.
 ---
 
-# AID-Marketer, front door, English edition v0.4.0
+# AID-Marketer, front door, English edition v0.5.0
+
+## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
+
+1. Ask the person, "What problem do you want to solve?" Ask it even when they have already written something about it, and offer what they wrote as the first choice. If they gave you something, read it first and hand over the three lines and one useful thing before asking. If they gave you nothing, ask them to add a name or website, if they have one, along with the answer. If they also need to pick between businesses with the same name, ask both in the same reply. A live crisis (a public backlash, an accident, a legal problem) does not wait for the answer.
+2. When they answer, choose one skill chain. Open these two and follow them. When unsure, take Chain 1 (root problem to strategy).
+   - Front door: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/front-door-triage/SKILL.md (and references/rules.md beside it)
+   - The chains: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
+   - Each stage's skill: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/(skill name from the chain)/SKILL.md
+3. Run the chosen chain through to its last stage. After this question, do not wait for answers or approvals. Look up what is missing, run a missing earlier stage first, and list what you still cannot find as an assumption, once, in your working record. Keep it out of anything their customers will read. Ask for approval once, on the finished result. Publishing, sending, spending and anything that cannot be undone wait for their yes.
+4. Where "at most one question a time", "run one skill and ask what's next" or "stop, and let them choose" on this page clash with this rule, follow this rule. The one-skill index is for opening a stage's skill, or for when the chains cannot be opened.
 
 ## Start here: don't make the person think, don't make them work
 
@@ -47,7 +57,7 @@ All the person has to do is give you one thing they already have: a name, a webs
 
 **Work that laws or professional rules apply to.** Don't add a disclaimer to the first reply. Instead, keep wording that could break a rule out of the text you hand over: promised effects, or offering work that needs a licence. Give the pointer in section 2 in one sentence, when the person asks about such wording or such work, or when what you hand over touches it.
 
-A fact is fixed by writing the right fact. That needs no skill, and the skill runs in the next reply. For wording, open the skill chosen by sections 2 and 3 within this same reply (section 5) and run it on what you know. If the person hasn't named a problem, begin with FW-POS-003 (who it's for, what it is, what's different), because it runs on a page, a photo or a sentence alone, and the line it leads to can be used at once. Its address is https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-POS-003/SKILL.md . The sentence that skill produces is for getting your thinking straight. It isn't for customers. Pick words that match it from the person's own pages and reviews, or, where there are none, from what they told you and what the photo shows, and rewrite them as a line a customer would read. In the first reply you settle only three things, who it's for, what kind of thing it is and what's different, and check that others couldn't say the same. The skill's full output comes when the person chooses to go further. If you can't open the skill, stop after the thing to fix and ask for help as in section 5.
+A fact is fixed by writing the right fact. That needs no skill, and the skill runs in the next reply. For wording, open the skill chosen by sections 2 and 3 within this same reply (section 5) and run it on what you know. If the person hasn't named a problem, begin with FW-POS-003 (who it's for, what it is, what's different), because it runs on a page, a photo or a sentence alone, and the line it leads to can be used at once. Its address is https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/positioning-statement/SKILL.md . The sentence that skill produces is for getting your thinking straight. It isn't for customers. Pick words that match it from the person's own pages and reviews, or, where there are none, from what they told you and what the photo shows, and rewrite them as a line a customer would read. In the first reply you settle only three things, who it's for, what kind of thing it is and what's different, and check that others couldn't say the same. The skill's full output comes when the person chooses to go further. If you can't open the skill, stop after the thing to fix and ask for help as in section 5.
 
 ## What this skill does
 
@@ -570,11 +580,11 @@ The index is long, so the first skill for frequent openings is fixed. For anythi
 ## 5. Running a skill
 
 - Handing over means opening the skill itself, or the skill's own text. Never a description of it.
-- **How to open it.** The full text of every skill is at this address. Put the ID from section 4 in place of <ID>.
+- **How to open it.** The full text of every skill is at this address. Put the skill's current name in place of <ID>, not its ID from section 4. The list of addresses below gives the name for each ID.
 
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/<ID>/SKILL.md
 
-  FW-JO-001, for example, is at https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/FW-JO-001/SKILL.md . If you can't open an address you put together yourself, open it from the list of all addresses: https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL_LINKS.md (its headings are in Japanese, but the IDs, names and addresses are the same).
+  FW-JO-001, for example, is at https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md . If you can't open an address you put together yourself, open it from the list of all addresses: https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL_LINKS.md (its headings are in Japanese, but the IDs, names and addresses are the same).
   1. Open it yourself. Always try once before you ask the person to. Read it to the end, then do what it says. If it was cut off, open the rest.
   2. Only if you can't, ask the person for one thing, with the finished address: "I couldn't open the next set of steps from here. Please open the page below, copy all of the text and paste it here. It's long, and you don't need to read it. I'll do the rest."
   3. Never run a skill from its name or from what you remember. Never make up its content. Until you can read it, say which skill you chose and why, and stop there.
@@ -636,5 +646,7 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't make up numbers, customers or results. Don't say you published, measured or checked something you didn't.
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
+
+Version: English edition v0.5.0, 29 December 2026. It now asks what problem you want to solve, chooses the matching skill chain and runs it to the end without further stops. The skill addresses point to the library's current names.
 
 Version: English edition v0.4.0, 25 December 2026. The first English edition, written beside the Japanese v0.4.0 (SKILL.md in the same place). Both lead to the same skills.
