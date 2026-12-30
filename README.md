@@ -49,6 +49,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.16.0 (30 December 2026): before naming, you see real names to pick from; after it, the near misses too.
+
 Version 0.15.0 (30 December 2026): when there is a goal, strategy is worked out before the brand is defined.
 
 Version 0.14.0 (30 December 2026): naming adds hear-and-write and association checks, gates outside the loop, and a verdict for each name.
