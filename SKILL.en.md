@@ -13,6 +13,10 @@ Before each reply, reread every headline, supporting line, button and follow-up 
 
 Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work.
 
+Start the product record with only facts the person actually supplied. Separate goals from features. Add observations only after opening the exact offer and recording the source, scope and order. With no supported feature, offer a decision criterion without naming even an example capability. Later confirmation applies only going forward.
+
+List the frameworks for this reply before drafting. For customer copy with a business goal, draft strategy, Brand Holotype and Perception Flow in order, then the requested work in the same reply. Pending approval alone never sends the draft back. Open each picture. Insert each image line as its own paragraph outside code in the response body and match the actual response against the list before sending. Even if drawing fails, finish the fields through the last applicable framework.
+
 ## Reuse existing work
 
 - Match this job to the conversation and available files. Keep usable research, decisions, sheets, names and designs with their original status. A finished draft remains a draft.
@@ -97,6 +101,7 @@ Apply this to every framework used, in chains and direct work. Show the framewor
      - Every other framework: the common template https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html, filled with that framework's own box names.
    - **Use the template.** Open it, replace only the `null` on the data line (inside the `type="application/json"` tag) with that sheet's data (keys are listed inside the template) and change no other line. Don't draw a different diagram of your own.
    - Fill each sheet's top-level `theme` at run time. Use six-digit hex colours (`bg`, `ink`, `accent`, `rule`, `soft_fill`, `secondary_label`, `accent_tint`), a CSS family for `font` and a visible `reason` explaining the choices. For a `slide.html` link, append `#theme=` and the URL-encoded theme JSON to the existing fragment. Use a public-safe rationale. Apply the same rule to files and substitute drawings. Check the result against the reasons and for readability.
+   - [Check the response](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/scripts/chat_reply.py). Use the run record as described in run evidence. Check the order with `python3 scripts/chat_reply.py record.json` before suggesting features. On hosts supporting sandbox images, add `--images OUTPUT_DIRECTORY` to prepare the image lines and add `--reply reply.md` to check the intended response. Check actual display separately. Where the tool is unavailable, make the same comparisons manually and use the native inline attachment facility.
    - **Inspect the rendered image.** Open each PNG, compare with the data, check glyphs, line breaks, contrast, edges and attribution at phone width. Repair and rerender. Add readable detail views where needed. Attach the real image inline using the host's image tool or image embed with an existing file, for example `![Filled sheet](sandbox:/mnt/data/sheet.png)` where supported. Verify the visible result when accessible. If only attachment is verifiable, say that display is unconfirmed.
    - **Check coverage.** Match each framework used to its actual picture. Beside it give the field decisions, source links, reasons, rejected options and downstream impact. If PNG delivery fails, retry or use a native inline image only if actually rendered, inspected and visible. A link, HTML, SVG source, canvas, file alone, table, prose or unexecuted code never counts. If still missing, identify the sheet and failure, supply the ordered fields and evidence in text, leave image delivery incomplete and continue drafting.
 6. **Order of the finished result.** Conclusion → sheets in the order decided → the plan built from them → what to do next → how to explain it to others. Tag each plan item with its sheet and finds, like "(sheet 3, finds 5)". An item that traces to neither is left out, or researched and the sheet fixed. For content and campaigns: conclusion → ranked titles → bank of finds → sheets → plan → next steps → how to tell others.
@@ -801,7 +806,7 @@ After the requested work is complete, suggest relevant outputs with reasons. Put
 
 This opens when someone brings a quote, a proposal or a finished piece from an agency or a freelancer, or a plan an AI wrote, and says, "I can't tell whether this is any good."
 
-- Take it in. Find out five things: what it is, who made it, how much money it's about, what decision hangs on it, and by when.
+- Take it in. Read the request and records for what it is, who made it, the amount, the decision at stake and its deadline. Record gaps and continue the review without further intake.
 - Show them how to check it themselves, for free. FW-OQA-027 is the set of steps for that.
 - A paid check is planned and not open. No price is written here, and don't name one. Say it as it is: "There's no paid version yet. What I can give you now is the steps to check it yourself."
 - Never speak of a paid check as if it had been proven, carried out or were available.

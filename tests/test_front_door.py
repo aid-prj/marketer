@@ -100,6 +100,19 @@ class FrontDoorTest(unittest.TestCase):
                 with self.subTest(source=name, term=term):
                     self.assertIn(term, source.split("\n## ", 1)[0][:2200])
 
+    def test_product_evidence_and_outgoing_message_check_in_all_entry_points(self):
+        for name in ("SKILL.md", "SKILL.en.md", "first-run.html"):
+            page = FirstRun().text if name.endswith(".html") else (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(name=name):
+                self.assertIn(LIBRARY + "main/scripts/chat_reply.py", page)
+                for term in ("python3 scripts/chat_reply.py record.json", "--images", "--reply reply.md"):
+                    self.assertIn(term, page)
+                opening = page.split("\n## ", 1)[0]
+                for term in (("supplied", "going forward", "outside code", "pending approval")
+                             if name == "SKILL.en.md" else
+                             ("本人が明言した事実", "その時点から", "コードで囲みません", "承認待ち")):
+                    self.assertIn(term.lower(), opening.lower())
+
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")
