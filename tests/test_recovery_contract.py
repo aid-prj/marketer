@@ -86,3 +86,25 @@ class RecoveryContract(unittest.TestCase):
             Image.new("RGBA", (30, 20), "white").save(src)
             with self.assertRaises(AssertionError):
                 exec(run, state)
+
+    def test_every_fallback_filters_ineligible_recommendations(self):
+        import re
+        pages = [(ROOT / n).read_text(encoding="utf-8") for n in
+                 ("README.md", "SKILL.md", "SKILL.en.md")] + [FirstRun().text]
+        methods = [re.findall(r'def can_recommend.*?\n(?:    .*\n)+', s) for s in pages]
+        self.assertEqual([5, 1, 1, 1], list(map(len, methods)))
+        code, = {m for page in methods for m in page}
+        scope = {}
+        exec(code, scope)
+        eligible = scope["can_recommend"]
+        good = [5, 5, 5, 4, 4, 4]
+        for axes, votes, verified in [
+                ([[5, 5, 5, 5, 5, 3]], ["yyyy"], True),
+                ([good, [4] * 6], ["yyyy"], True),
+                ([good], ["yyyn"], True),
+                ([good], ["yyyy", "yymm"], True),
+                ([good], ["yyyy"], False),
+                ([], ["yyyy"], True),
+                ([good], [], True)]:
+            self.assertFalse(eligible(axes, votes, verified))
+        self.assertTrue(eligible([good, good], ["yyym", "yyyy"], True))
