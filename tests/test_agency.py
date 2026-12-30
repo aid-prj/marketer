@@ -35,3 +35,8 @@ class AgencyEntry(unittest.TestCase):
         prompt = (ROOT / "README.md").read_text().split("## 広告ファイルの制作と公開前の点検", 1)[1].split("```")[1]
         for part in ("初回から", "uuid4().hex", "Path(path).read_bytes()", "embed=True", "Markdown画像行", "別名"):
             self.assertIn(part, prompt)
+
+    def test_short_entry_recovers_when_the_reference_cannot_be_loaded(self):
+        prompt = (ROOT / "README.md").read_text().split("## 広告ファイルの制作と公開前の点検", 1)[1].split("```")[1]
+        for part in ("取得できなければ", "直接描画", "専用の紙面検査は未完了", "原文だけで終えません"):
+            self.assertIn(part, prompt)
