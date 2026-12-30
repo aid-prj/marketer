@@ -47,6 +47,10 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.22.3 (30 December 2026): sample boards stay inside the decided brand direction.
+
+Version 0.22.2 (30 December 2026): work already done in the chat is reused, not redone.
+
 Version 0.22.1 (30 December 2026): checks on each logo and board before it is shown.
 
 Version 0.22.0 (30 December 2026): names are shown as sixteen logos on one landscape picture.
