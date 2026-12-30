@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.22.1 (30 December 2026): checks on each logo and board before it is shown.
+
 Version 0.22.0 (30 December 2026): names are shown as sixteen logos on one landscape picture.
 
 Version 0.21.0 (30 December 2026): names need one creative jump, and may not simply restate the benefit.

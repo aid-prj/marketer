@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end.
 ---
 
-# AID-Marketer, front door, English edition v0.22.0
+# AID-Marketer, front door, English edition v0.22.1
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
@@ -180,6 +180,12 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 - Under the picture, each name's line in grid order. It is a first look, not a finished identity; boards follow for names that passed.
 
 **Brand boards right after naming.** Hand every passing name to Brand Identity Director and show at least one full brand board per name as an image in the chat, with no preset number and the pick marked. With no strategy, build the Brand Holotype first. Skill: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-identity-director/SKILL.md (also open it when the person asks for a logo, visual identity or brand board).
+
+**Check each logo before showing it.** Do this for the logo sheet and the brand boards, and fix what fails.
+- The lettering itself works as the logo, and the order of reading (name, the line under it, the rest) is clear at a glance.
+- On boards, one and the same wordmark holds, unchanged, on every item this business would really use, small and large. Take the list of items from the business and the research.
+- On boards, show the brand in its real moment of use, the time and place where the buyer meets it, not only on a plain ground.
+- No disclaimer or provisional note on a board; leave out what is not confirmed.
 
 ### When the job is a publishing plan (social, note, blog, email, video)
 
@@ -847,6 +853,8 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't make up numbers, customers or results. Don't say you published, measured or checked something you didn't.
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
+
+Version: English edition v0.22.1, 30 December 2026. Checks on each logo and board before it is shown.
 
 Version: English edition v0.22.0, 30 December 2026. Names are shown as sixteen logos on one landscape picture.
 
