@@ -27,6 +27,7 @@ Recommend one selection, ask once for the stage choice and stop. In a review inc
 Before searching for examples, run Python to render and show each filled foundation sheet separately. Save the exact reply paragraphs now with present_foundations, or draw the same fields and use IPython.display locally. Never wait for reference images to attach these sheets. When previews cannot enter Python, group actual, attributable, source-matched previews on one native chat board with named links. Inspect each image against the opened piece. Never substitute unrelated pictures or drop the worksheets on a failed board.
 Before the very first selection turn, call the visible Python tool. Display each filled strategy and brand PNG and the single illustrated reference board now, even when waiting. Use attributed previews of real work. Find a displayable alternative if needed. Use present_board from run evidence to bind the picture paragraphs. Never substitute a text menu. Omit internal check reports.
 After selection, make about three distinct options using the chosen structure, mechanism and balance. Never copy words, images or brand assets. Identify the real reference behind each decision in each option and how it informed the work. In a review rescore every option and retry within scope. Offer to make the next asset yourself. Never publish or send.
+When evaluating words alone, the opened original text is the work. If capture fails, compare a short permitted exact excerpt against it, label author and source and clearly mark it as a re-typeset excerpt. Draw all such excerpts on the single comparison PNG in Python even offline. Seek the actual work. Never substitute a summary, unrelated visual or results without the piece. Visual, type, layout and video choices still require original visuals. Measure text, wrap, grow the canvas and re-render any clipped sheet before attaching. Keep excerpts out of the new work.
 
 Count the heading as a question if it asks for the problem. An explicit problem in the opening request counts as answered. A medium or product name alone leaves it open. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
 For any brand build, reuse approved work and label estimates with their basis. Follow this order, purpose → reinterpretation in customer behaviour or willingness to pay → resources → resource advantage → one-sentence strategy → deployment with roles and measures → market → target → benefit → Brand Holotype Model → Perception Flow Model.
@@ -71,6 +72,7 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
 
+実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
 ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
 制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -80,6 +82,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creativ
 テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
 通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
 選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
+文章そのものを選ぶときは、開いて読んだ実物の本文が原資料です。画像が得られない場合は引用可能な短い原文を照合し、著者・出典・原文抜粋（再組版）と明記して、比較用の一枚のPNGに各実例を描きます。手順ファイルを取得できなくてもPythonで実行します。要約や別の画像で代用せず、実物の掲載がある資料まで探します。商品の紹介画面や成果だけの報告は原稿の実物に数えません。視覚・書体・配置・動画の判断には実際の画像や映像が必要です。文字は実測で折り返し、高さを伸ばし、欠けた画像は直してから貼ります。比較に使った原文は制作物に移しません。
 
 初回の問いは見出しも含めて一つにします。最初の依頼に解決したい問題が明記されていれば回答済みです。媒体や商品名だけでは回答になりません。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
 ブランド定義を作るときは、承認済みの部分を引き継ぎ、不足は根拠つきで推定と明記します。目的 → 顧客の行動や支払意思に読み替え → 資源 → 資源の優位性 → 戦略を一文で → 役割と指標への展開 → 市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れの順です。
@@ -128,6 +131,7 @@ If the instructions cannot be opened, paste [the English edition](./SKILL.en.md)
 ```
 AID-Marketerで公開・送信前の原稿を点検してください。次の手順を直接開き、参照先は同じ版を使います。過去の会話や記憶は使わず、公開・送信・外部変更は禁止です。
 
+実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
 ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
 制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -137,6 +141,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creativ
 テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
 通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
 選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
+文章そのものを選ぶときは、開いて読んだ実物の本文が原資料です。画像が得られない場合は引用可能な短い原文を照合し、著者・出典・原文抜粋（再組版）と明記して、比較用の一枚のPNGに各実例を描きます。手順ファイルを取得できなくてもPythonで実行します。要約や別の画像で代用せず、実物の掲載がある資料まで探します。商品の紹介画面や成果だけの報告は原稿の実物に数えません。視覚・書体・配置・動画の判断には実際の画像や映像が必要です。文字は実測で折り返し、高さを伸ばし、欠けた画像は直してから貼ります。比較に使った原文は制作物に移しません。
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
