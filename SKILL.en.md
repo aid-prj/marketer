@@ -31,6 +31,8 @@ Start the product record with only facts the person actually supplied. Separate 
 
 List the frameworks for this reply before drafting. For customer copy with a business goal, draft strategy, Brand Holotype and Perception Flow in order, then the requested work in the same reply. Pending approval alone never sends the draft back. Open each picture. Insert each image line as its own paragraph outside code in the response body and match the actual response against the list before sending. Even if drawing fails, finish the fields through the last applicable framework.
 
+From the first output, use the Python tool whose results are visible to the user. With IPython.display.Image and display, show each filled PNG directly in the chat. Embed each picture in the reply as well. Repeat this on recovery. An internal preview cannot confirm delivery.
+
 Give each picture its own paragraph with blank lines around it. If only a label appears, follow “Recover a missing picture” in run-evidence.md. Add space outside the affected sheet, preserve every original pixel and save under a fresh name. Reattach it and check initial display and recovery separately.
 
 ## Reuse existing work

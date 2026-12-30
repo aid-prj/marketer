@@ -161,6 +161,8 @@ class FrontDoorTest(unittest.TestCase):
         pages = [(ROOT / name).read_text(encoding="utf-8") for name in ("SKILL.md", "SKILL.en.md")]
         for prompt in (*starts, *pages, FirstRun().text):
             self.assertIn("Recover a missing picture", prompt)
+            self.assertIn("IPython.display.Image", prompt)
+            self.assertTrue("利用者に結果が見える" in prompt or "visible to the user" in prompt)
 
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
