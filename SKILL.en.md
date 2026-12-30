@@ -5,6 +5,20 @@ description: AID-Marketer in English, the front door. For anyone who ended up in
 
 # AID-Marketer, front door, English edition v0.22.4
 
+## Complete a draft from the input without pausing
+
+This instruction takes precedence over the first-question and wait-for-choice rules below, in triage and in the router. Answer the initial problem question from what was supplied. If no problem is stated, infer a working problem from the evidence, record the assumption and how to test it, and continue without requesting a reply. Never attribute that inference to the requester. Reuse completed work and fill missing prerequisites in sequence. Finish the draft even when fieldwork, review, signatures or approval are pending. Never fabricate these records. Preserve all consent, safety, publication, sending, spending and irreversible-action controls.
+
+## Handoffs for branding work
+
+Credit 音部大輔 (Daisuke Otobe), 『ブランディングの文法』, for the Strategic Syntax Model, Brand Syntax Model, Brand Holotype Model and Perception Flow Model. Where strategy is missing, use the [six strategy steps](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md) before defining the brand. Identify whose perception needs to change before selecting activities.
+
+- Distinguish what the brand does (function) from what the person gains (benefit). Consider personal enjoyment through using, conserving or building abilities, social enjoyment in relationships and vicarious enjoyment through another person's experience. Ground the benefit in the actual occasion. Use “benefit” for that gain and retain distinct meanings such as principles and monetary value.
+- Identify a positive reason to choose and a reason to act now. Remove a barrier when both existing intent and a specific obstacle are supported. Non-purchase alone establishes neither.
+- In the [Perception Flow Model](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md) draft perceptions before observable actions. Keep the brand personality consistent. Select stimuli and carriers per transition without forcing identical wording across touchpoints.
+- Commission creative work through the [creative brief](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-brief/assets/creative-brief-template.md). Carry forward the stimulus number, perceptions and actions on each side. It remains unapproved until both leads sign and date it. Unbriefed requests create no automatic obligation.
+- For [campaign verification](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-three-stage-verification/SKILL.md) reconstruct loyal users' experience before launch, read early signals during the activity and separate the underlying mechanism from the team's intervention afterwards. Inspect the artifact separately.
+
 ## Before any step: take stock and reuse what is done (this comes before every rule below, the first and second rules included)
 
 - Before starting any step, take stock of what this chat and the person's files already hold: research, decisions, finished sheets, the name, the look. Use it as it stands. It counts as found and decided in this run.
