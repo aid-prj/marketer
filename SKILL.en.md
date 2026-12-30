@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end.
 ---
 
-# AID-Marketer, front door, English edition v0.9.1
+# AID-Marketer, front door, English edition v0.10.0
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
@@ -92,6 +92,38 @@ Don't start from your own ideas. First find and read posts, articles, accounts, 
 7. **Make each piece worth reading.** An article or post tells the finding, why it happens, and what it means and does for the reader. A sum to solve or a form to fill appears only where it helps the reader. The goal you count shows whether the plan worked; it never decides what a piece is.
 8. **Nothing dull goes out.** Every title and piece is something the reader opens and keeps reading for its own sake: a tension, a surprise or a finding they care about, actually delivered in the body. Before delivery, read titles and pieces again as a reader who does not know the business (use a separate pair of eyes where the environment allows; otherwise step out of the drafting and reread). For each, write down whether they would open it and where they would stop. Rewrite from better research, or replace, what they would not open or would leave halfway. Use no preset opening formulas. A title is understood on one reading. Read the titles as a list: if one shape keeps repeating, it has become a formula, so reword each to fit its own finding. The body keeps giving something past the title: cut what says the title again, piles proof on a point already made, takes back what the title promised, or bolts on another subject.
 9. **Show it.** The asset list (short), the map, the kept titles with their sources, examples of what was cut and why, and what the reread replaced. Choose kinds, forms and the calendar to carry the kept titles, and put only kept titles in the calendar. Spread the calendar across the map; narrow it to one theme only when the person asked for one.
+
+### When the job is a name (of a brand, product or service, and its look)
+
+Open the naming frameworks in the index (FW-CN-003, FW-CN-016, FW-CN-025). Keep each author's steps; their results feed the loop below as inputs and checks. Which names pass is decided by the Brand Naming Quadrant: FICC's Strategy Quadrant® applied to naming by this library, not part of an author's method (full page and sources: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/naming_fit_loop.md ).
+
+**Research first.** What the product is and how it is bought; who buys and uses it, and in which languages and cultures; where the name is seen and said; the strategy decided; names and lettering in this and neighbouring categories that work, and why; markets it may enter later.
+
+**The centre is the brand core tension**, framed as a strategic tension, not a list of product words.
+
+| Node or arrow | Looks at | Gate question ("no" breaks the loop) |
+|---|---|---|
+| 1 Cultural and category code (competitors) | the category's naming habits | Which tropes, prefixes, suffixes and language habits fill this category today? |
+| Arrow 1→2 breaks the cliché (non-imitation) | the departure | Do the sound and language direction break the default, so rivals cannot blend in? |
+| 2 Sound and phonetics (unique resource) | the sound | Which sounds, cadence, weight and pronunciation across languages own this territory? |
+| Arrow 2→3 raises a sensory form (enables) | sound to shape | Does the sound naturally give a matching shape, texture and clean letter silhouette? |
+| 3 Visual and mental imagery (benefit) | the mark and the picture | Is it balanced as a mark, and does it flash a concrete, tactile picture? |
+| Arrow 3→4 unlocks a metaphor (stimulates desire) | the metaphor | Does it evoke without literally explaining the product? |
+| 4 Meaning and brand legs (target by desire) | meaning and room to grow | Does the evoked meaning meet the buyer's desire, can it be protected, and does it stretch to future offers? |
+| Arrow 4→1 earns cultural currency (purchase) | being said | Said aloud ("Have you tried ___?"), does it feel natural, confer standing and redraw the category's code? |
+
+Meaning comes fourth: the name earns it through breaking the code, sound and form, then proves it in culture. Name, meaning, sound, lettering and culture move each other, so make and judge them together.
+
+**Four guardrails**
+
+1. **No chat-language default.** Before any candidate, write the cliché blacklist (overused roots, suffixes, metaphors) and the language and culture terrains to draw from, both from research, never from the language of the chat. Terrains can include concrete nouns from outside the category, borrowed roots, pure sound coinage, old or dialect words, play across scripts. A word from any language needs a find that it suits the product and its buyers. Cultural fit of the language comes before difference: a language brings a culture with it, the buyers' own included. Use a word from a culture's everyday or traditional vocabulary only when the product itself belongs to that culture, or research shows such names succeeding for this kind of product. That buyers speak it, that the request was written in it, or that it would stand out is not enough. First count the languages of the names that succeed for this kind of product among these buyers and start there; anything outside needs its own find.
+2. **Blind sound pass.** Define the target sound profile (length, opening and closing sounds, rhythm, how it carries into each buyer language and script) before attaching concepts.
+3. **Separate lanes:** evocative or metaphorical; a familiar word repurposed; a sound-first coinage or new root. Never all in one.
+4. **Loop on broken arrows; no "20 more".** Judge the four arrows, not the four nouns. Change only what breaks the failed arrow (if it feels stiff said aloud, only the cadence or register), hold the imagery and tension, then recheck all four. If nothing holds, research again.
+
+**Checks at the gates:** for each arrow write the strongest reason it fails before passing it; search surviving names for clashes (one used nearby breaks arrow 1→2); what the sounds suggest; whether letter shapes agree (most languages studied match round and spiky to sounds, not all); how the choice of language changes how the product is seen; across markets keep spelling and pronunciation the same as far as possible and drop a name that means something else locally (Daisuke Otobe, 『ブランディングの文法』); Keller's six tests. Trademark clearance is separate.
+
+**Show** only names where all four arrows hold, aiming for three and looping again if fewer do: the tension, blacklist and terrains first; then each name with its lettering picture, why each arrow holds, and the finds. Add dropped names with the broken arrow.
 
 ### When the job is a publishing plan (social, note, blog, email, video)
 
@@ -757,6 +789,8 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't make up numbers, customers or results. Don't say you published, measured or checked something you didn't.
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
+
+Version: English edition v0.10.0, 30 December 2026. Names are made and checked in the Brand Naming Quadrant; only names with all four arrows holding are shown, and the language comes from research.
 
 Version: English edition v0.9.1, 30 December 2026. For each part of the reader's world the run now researches what the product changes there; titles that read like advertising are dropped.
 
