@@ -24,6 +24,7 @@ For every creative decision, including a rewrite inside a check, this order over
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 Read the filled strategy and brand sheets or draft and render them first. Derive brand criteria. Open real work that succeeded with this audience before judging any draft. On one board for this stage, show all choices together with actual pictures and named links, evidence of success or unknown outcomes, what to borrow from each and why it fits. Include topic, angle, hook, copy, tagline, name, visual, layout, type, color, format and video. Keep the filled sheets separate. Untraceable work is unfinished.
 Recommend one selection, ask once for the stage choice and stop. In a review include the verdict and reasons but no rewrite yet. Only on explicit delegation or unattended execution disclose that you chose the recommendation and continue. Silence is not delegation.
+Before the very first selection turn, call the visible Python tool. Display each filled strategy and brand PNG and the single illustrated reference board now, even when waiting. Use attributed previews of real work. Find a displayable alternative if needed. Use present_board from run evidence to bind the picture paragraphs. Never substitute a text menu. Omit internal check reports.
 After selection, make about three distinct options using the chosen structure, mechanism and balance. Never copy words, images or brand assets. Identify the real reference behind each decision in each option and how it informed the work. In a review rescore every option and retry within scope. Offer to make the next asset yourself. Never publish or send.
 
 Count the heading as a question if it asks for the problem. An explicit problem in the opening request counts as answered. A medium or product name alone leaves it open. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
@@ -72,6 +73,7 @@ https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
 制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+最初の選択の返答を作る前に、必ずこのチャットのPythonを実行します。記入済みの戦略・ブランドなどのPNGと、開いた実例の出典つき画像を並べた比較ボードを一枚ずつ表示してください。実例は出典の分かる実物のプレビューを使い、転載できないときは表示できる別の実例を探します。選択を待つ回でも省略しません。実行手順にある present_board で実ファイルと画像行を照合し、見出しだけの一覧で選ばせません。内部の検査や進捗の説明は省きます。
 戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
 テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
 通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
@@ -127,6 +129,7 @@ AID-Marketerで公開・送信前の原稿を点検してください。次の�
 ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
 制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+最初の選択の返答を作る前に、必ずこのチャットのPythonを実行します。記入済みの戦略・ブランドなどのPNGと、開いた実例の出典つき画像を並べた比較ボードを一枚ずつ表示してください。実例は出典の分かる実物のプレビューを使い、転載できないときは表示できる別の実例を探します。選択を待つ回でも省略しません。実行手順にある present_board で実ファイルと画像行を照合し、見出しだけの一覧で選ばせません。内部の検査や進捗の説明は省きます。
 戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
 テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
 通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
