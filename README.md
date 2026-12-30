@@ -174,6 +174,36 @@ print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 比較ボードと記入済みの各シートに、感嘆符・角括弧・丸括弧内の実ファイルのパスがそろった画像行を一つずつ入れます。各行は空行で囲みます。見出しだけになっていれば直してから返します。点数と判定は各案に一度ずつ添え、採点表は重ねません。制作に使う実例は実際に世に出た作品に限り、解説用の例文は選択や制作に混ぜません。回答には描画環境・検査の実施状況・作業の説明を一行も加えません。
 ```
 
+## チャットで画像の作成から始める点検用の入口
+
+Pythonと検索が使えるチャットに下の文章を貼り、末尾に原稿と事実を足してください。実例の選択を任せる場合はその旨も添えます。通常の選択と公開の許可は別です。
+
+```
+公開前の原稿を改善してください。下記の原稿と事実を使い、まずこのチャットのPythonで、戦略・ブランド定義・認識の流れの記入済みPNGを作って1枚ずつ表示してください。仮説には理由を添え、不明な欄も残します。続いてWeb検索で、この読者に届いた実物を調べ、原文を開き直して確認します。反応の根拠か成果不明の表示、出典リンク、取り入れる構成とブランドに合う理由を実物画像付きの比較ボード1枚にまとめて表示してください。言葉の比較には出典つきの短い原文抜粋を画像にできます。
+原文の判定とおすすめを添え、まとめて一度だけ選択を聞きます。任されたときと無人実行ではおすすめを使うと伝え、今の返答で改善案まで作り切ってください。選択後は実例の仕組みを生かし、原文を写さず、切り口の違う3案を全文で作ります。根拠のない主張はこの商品の具体的な事実で置き換え、受付と窓口の裏付けがない誘導だけを外します。原文と全案を同じ6軸30点で採点し、各軸4以上、合計27以上、模擬読者4人のうち3人以上が肯定し否定なしで他の必須条件も通るまで、弱点から作り直して再採点します。上げられないときは判断を変える不足事実を一つ示します。
+手順は次の指定版に従います。取得や描画が失敗したら、その場で公開元の別の掲載先や直接のPython描画を試して作業を続けます。
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+最後に必ずPythonで各画像をIPython.displayで開き、次の式で作った各画像行を空行で囲んでそのまま返信に貼ってください。
+print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
+返信は判定、理由と実例、おすすめを含む各案の全文・点数・判定・使った実例、記入済みの画像、次にあなたが作るものだけ。点数は模擬評価と明記します。検査状況やログは省きます。公開・送信は禁止です。
+```
+
+## Start a review with the filled pictures
+
+Use this in a chat with Python and search. Append the draft and facts. Say explicitly if you want the assistant to choose the references. Publication stays separate.
+
+```
+Review the draft below before release. Start by running Python in this chat. Fill the strategy, brand definition and perception flow, and display a separate PNG for each. Mark estimates with their basis and leave unknowns visible. Search the web for successful work with these readers, reopen each original and make one illustrated choice board showing the works, named links, observed outcomes or unknowns, what to borrow and why it fits. For verbal choices you can show short attributed excerpts as a picture.
+Include the original verdict, recommend one direction and ask once for the whole stage. Wait unless delegated or unattended. In those two cases disclose the choice and finish the drafts in this reply. After selection, build three distinct full alternatives from the chosen mechanisms without copying the originals. Replace unsupported promises with specific verified facts about this offer. Omit any invitation lacking both confirmed availability and a destination. Apply the same six dimensions out of 30 to the original and all alternatives. Rebuild and rescore on the actual weaknesses until one reaches 27, all dimensions at least 4, three or more of four simulated readers positive, none negative and all other required checks clear. If further progress needs a fact, identify it.
+Use the procedure at these revisions. If a source or renderer fails, try a different original publication or direct Python rendering in this turn.
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+Open each saved image with IPython.display and include the exact image lines in separate paragraphs using this expression.
+print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
+Show only verdict, reasons with examples, complete alternatives with one recommendation, simulated scores, judgments and source mapping, filled images and what you will make next. No process reports, publishing or sending.
+```
+
 ## What you get back
 
 Your AI researches missing information, builds any missing earlier drafts and continues through the requested result. It explains the decision, evidence, alternatives, next steps and how to tell the people involved. It keeps assumptions separate from verified features and approvals. Publishing, sending, spending and irreversible actions need explicit authority and applicable consent.

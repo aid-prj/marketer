@@ -32,3 +32,13 @@ class RecoveryContract(unittest.TestCase):
             result = []
             exec(expression, {"print": result.append, "path": Path("/mnt/data/test.png"), "label": "L"})
             self.assertEqual(result, ["![L](sandbox:/mnt/data/test.png)"])
+
+    def test_render_first_prompts_keep_the_selection_boundary(self):
+        section = (ROOT / "README.md").read_text(encoding="utf-8").split(
+            "## チャットで画像の作成から始める点検用の入口", 1)[1]
+        ja, en = section.split('```')[1:4:2]
+        for prompt, terms in [(ja, ("実物", "選択後", "無人実行", "再採点", "公開・送信は禁止")),
+                              (en, ("originals", "After selection", "unattended", "rescore", "publishing or sending"))]:
+            self.assertLess(prompt.index("Python"), prompt.index(terms[0]))
+            for token in (*terms, "27", "IPython.display", 'print("!" + "["', "docs/preflight-rebuild.md"):
+                self.assertIn(token, prompt)
