@@ -47,6 +47,10 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.19.0 (30 December 2026): naming starts with a brief and ends with what is still to check.
+
+Version 0.18.0 (30 December 2026): names start from a picture of what else does the same job, and are chosen beside their neighbours.
+
 Version 0.17.0 (30 December 2026): a name must make sense to a stranger in one step, without its story.
 
 Version 0.16.0 (30 December 2026): before naming, you see real names to pick from; after it, the near misses too.
