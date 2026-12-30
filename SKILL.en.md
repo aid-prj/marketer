@@ -170,7 +170,8 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 
 - Names that passed every gate come first, marked. Fill any empty cells with the closest, mark each as not passed and say under the picture what it broke. Never show one as passed.
 - Letter each name for itself: face, weight, case, width, spacing and any drawn detail come from what the name shows and what that turns into. No repeated face and layout. Open-licensed or drawn letters, legible small, with room around each.
-- Draw it the first way the environment allows: a drawing, HTML or SVG tool in the reply, an artifact or canvas, code that saves a PNG, an image tool. No drive or file service; the picture goes in the chat.
+- Make letters and picture one design: the idea sits in the letters, not a shape beside a typeface.
+- Draw it the first way the environment allows: an image tool given the researched references and exact spellings, then a drawing, HTML or SVG tool in the reply, an artifact or canvas, or code that saves a PNG. No drive or file service; the picture goes in the chat.
 - Look before showing: fonts loaded (a fallback makes all look alike), nothing cut off, every name spelt right. If fonts cannot load, draw the letters as shapes or use an image tool.
 - Under the picture, each name's line in grid order. It is a first look, not a finished identity; boards follow for names that passed.
 
