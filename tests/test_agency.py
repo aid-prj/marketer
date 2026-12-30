@@ -30,3 +30,8 @@ class AgencyEntry(unittest.TestCase):
             self.assertIn(LIBRARY + "main/docs/ad-models.md", page)
             self.assertTrue(("仲介サービス" in page and "非公開" in page) or
                             ("intermediaries" in page and "private handling" in page))
+
+    def test_short_entry_uses_inspected_attachment_names_from_first_reply(self):
+        prompt = (ROOT / "README.md").read_text().split("## 広告ファイルの制作と公開前の点検", 1)[1].split("```")[1]
+        for part in ("初回から", "uuid4().hex", "Path(path).read_bytes()", "embed=True", "Markdown画像行", "別名"):
+            self.assertIn(part, prompt)

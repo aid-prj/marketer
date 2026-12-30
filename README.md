@@ -12,6 +12,8 @@ People with marketing experience can start with the decision they face or a fram
 
 ## How to use it
 
+For ad production or a pre-publish check, go directly to the [short start](#広告ファイルの制作と公開前の点検).
+
 Copy this into the AI you already use, add your product or business on the last line, and send it.
 
 ```
@@ -384,6 +386,7 @@ https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
+初回から、会話用の各PNGの外側に白い余白を64pxずつ加え、画像ごとにuuid4().hexを使った新しい名前で/mnt/data/直下に保存してください。IPython.display.Image(data=Path(path).read_bytes(),format="png",embed=True)を1枚ずつdisplayし、同じ実ファイルのパスからMarkdown画像行をPythonで作ってください。回答はその画像行を転記し、前後に空行を置いた独立した段落にしてください。元の検査用画像は保持します。表示に失敗した分だけ元データから別名で再出力します。
 送信前に、点検なら原文と全案の採点、各画像の独立した表示行を確認してください。広告で指定先が未接続なら、接続を依頼する一文と生成指示を入れ、動画の代用や試写は添付しません。
 ```
 
