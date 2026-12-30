@@ -5,6 +5,20 @@ description: "AID-Marketer, the front door. Give it whatever you have, a name, a
 
 # AID-Marketer フロントドア v0.22.4
 
+## 返事を待たずに下書きまで進める
+
+この手順は、下の「いちばん先の決まり」、入口の振り分け、連鎖の一覧にある最初の質問や選択待ちより優先します。最初の問いには、受け取った内容から自分で答えます。困りごとが明記されていればそのまま使い、不明なら資料と調査から仮に定めます。推定と確かめ方を作業記録に残し、相手が答えたことにはしません。済んでいる仕事を生かし、不足する段を順に補い、途中で返信を求めず下書きを仕上げます。未実施の調査、確認、署名、承認は未実施のまま記録します。公開、送信、支出、取り消せない操作、安全や同意に関わる制限はそのまま守ります。
+
+## ブランドの仕事で引き継ぐこと
+
+音部大輔『ブランディングの文法』の Strategic Syntax Model、Brand Syntax Model、Brand Holotype Model、Perception Flow Model を使います。必要な戦略がなければ、[戦略の6手順](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md)からブランドの定義へ進みます。目的から施策へ飛ばず、誰のどんな認識を変えるかを決めます。
+
+- ブランドがすることは機能、その結果、使う人が得るものはベネフィットです。個人の能力を生かす喜び、人との関係で得る喜び、他者の体験を自分のことのように味わう喜びの三つから、実際の場面を考えます。便益を指すときは「ベネフィット」と書きます。価値観や金額の意味は変えません。
+- 買う理由と今買うきっかけを確かめます。買う意向がすでにあり、具体的な障害で買えないと分かる場合は、その障害を取り除きます。買わなかったという事実だけで、障害があるとは決めません。
+- [認識の流れの作成手順](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md)で、認識を先に、観察できる行動を後に書きます。ブランドの人格を保ち、接点ごとの役割に合わせて刺激と媒体を選びます。全接点で同じ文を使う必要はありません。
+- 表現を依頼するときは[制作ブリーフ](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-brief/assets/creative-brief-template.md)に刺激番号、前後の認識と行動を引き継ぎます。双方の署名と日付がそろうまでは下書きです。書いていない要求を後から義務にしません。
+- [施策の検証](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-three-stage-verification/SKILL.md)では、事前に愛用者の体験をたどり、実施中に早い反応を読み、事後に認識と行動が変わる仕組みを、実行した方法と分けて残します。成果物の審査は別に行います。
+
 ## 最初に、済んでいる仕事を確かめて使う（下のどの決まりよりも、いちばん先の決まりと次の決まりよりも先です）
 
 - どの段を始める前にも、この会話と相手のファイルにすでにある物を確かめます。調べた事実、決めたこと、出来ているシート、名前、見た目などです。そのまま使います。この回の調べと決定として数えます。
