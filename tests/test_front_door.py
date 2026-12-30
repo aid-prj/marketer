@@ -155,6 +155,13 @@ class FrontDoorTest(unittest.TestCase):
                      (ROOT / "SKILL.en.md").read_text(encoding="utf-8")):
             self.assertIn("IPython.display.Image", page)
 
+    def test_recovery_is_in_each_prompt(self):
+        starts = (ROOT / "README.md").read_text(encoding="utf-8").split(
+            "## How to use it", 1)[1].split("```")[1:4:2]
+        pages = [(ROOT / name).read_text(encoding="utf-8") for name in ("SKILL.md", "SKILL.en.md")]
+        for prompt in (*starts, *pages, FirstRun().text):
+            self.assertIn("Recover a missing picture", prompt)
+
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")

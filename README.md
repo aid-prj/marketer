@@ -29,6 +29,8 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perce
 
 If the runtime cannot reach GitHub, start the answer turn by running the Offline PNG renderer from the opened run-evidence.md in Python. Fill all fields using a local font, display and check each chat PNG, and embed the pictures before presenting the copy. Check the dedicated A4 separately.
 
+Give each picture its own paragraph with blank lines around it. If only a label appears, follow “Recover a missing picture” in run-evidence.md. Add space outside the affected sheet, preserve every original pixel and save under a fresh name. Reattach it and check initial display and recovery separately.
+
 My product or business (a name, a website, a photo or one sentence, any one of these):
 ```
 
@@ -48,6 +50,8 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
 
 実行先からGitHubにつながらない場合は、回答後の最初の作業として、読み込んだ run-evidence.md の「Offline PNG renderer」をPythonで実行してください。日本語フォントで型ごとに全欄を埋めた会話用PNGを作り、表示して確認し、各画像を返答に埋め込んでから文案を示してください。専用A4の検証は別に扱います。
+
+画像は前後に空行を入れ、一枚ずつ独立した段落にします。名前しか出ないときは run-evidence.md の「Recover a missing picture」に沿って、該当する画像だけ外側に余白を足し、元の内容を保って別名で保存し直します。会話に貼り直し、初回の表示と再表示を分けて確かめます。
 
 私の商品か会社（名前、ホームページ、写真、ひとこと。どれか1つ）：
 ```
