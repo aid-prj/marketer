@@ -49,6 +49,20 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.13.0 (30 December 2026): passing names go straight on to full brand boards, shown as images.
+
+Version 0.12.0 (30 December 2026): names never take their words from the language of the chat unless the product belongs to that culture, and there is no preset number of names.
+
+Version 0.11.0 (30 December 2026): content plans start from a bank of real, sourced finds; titles come from the bank, ranked, with no set number of posts.
+
+Version 0.10.0 (30 December 2026): names are made and checked in the Brand Naming Quadrant, a closed loop of category code, sound, visual form and meaning with four gates.
+
+Version 0.9.1 (30 December 2026): each part of the reader's job is checked for what the product changes there.
+
+Version 0.9.0 (30 December 2026): plans no longer narrow to one theme; titles need a real finding and a reread by a fresh reader; limits only when you state them.
+
+Version 0.8.0 (30 December 2026): topics come from the reader rather than from the words of your request, and the run uses what your business already has and free routes when a tool is not connected. Every framework sheet comes as a slide picture.
+
 Version 0.7.0 (29 December 2026): skills hold method only. Each framework raises its own questions, the run researches them, and the reasons for each decision come from what it found.
 
 Version 0.6.0 (29 December 2026): when a chain runs, you see each framework's sheet as it is filled, with what was decided, why, and what was not chosen.
