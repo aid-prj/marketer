@@ -56,6 +56,7 @@ No field is left empty, and you don't stop to ask. For a guess, write under **Wh
      - Every other framework: the common template https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html, filled with that framework's own box names.
      - Where the called skill makes a PNG or its own link a condition, a picture shown by the order below meets it. One picture per sheet.
    - **Use the template.** Open it, replace only the `null` on the data line (inside the `type="application/json"` tag) with that sheet's data (keys are listed inside the template) and change no other line. Don't draw a different diagram of your own.
+   - **No colour or typeface is fixed.** Take them from what the person gives, the business's current look, or the brand's objective and strategy, and say why in one line. Pass them to a template as `colors` (`ink`, `accent`) and `font` in the data, or as `?accent=RRGGBB&ink=RRGGBB` before the `#` of a slide link. With none known, pass nothing and the sheet is neutral grey. A logo or identity never inherits the colours of a sheet, a template or an earlier run.
    - **Show it by the first of these that this environment can do.**
      1. A tool that draws HTML or graphics inside the reply: one picture at each sheet. If it refuses `html` or `body` tags, remove only those tags.
      2. An artifact or canvas. The common template can stack any number of sheets on one page.
@@ -171,6 +172,7 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 - Names that passed every gate come first, marked. Fill any empty cells with the closest, mark each as not passed and say under the picture what it broke. Never show one as passed.
 - Letter each name for itself: face, weight, case, width, spacing and any drawn detail come from what the name shows and what that turns into. No repeated face and layout. Open-licensed or drawn letters, legible small, with room around each.
 - Make letters and picture one design: the idea sits in the letters, not a shape beside a typeface.
+- No colour is fixed. Use colours only where the person's input, the current look or the strategy gives them, and say why in one line; otherwise draw the sheet in neutral greys. Never carry over the colours of a framework sheet or an earlier run.
 - Draw it the first way the environment allows: an image tool given the researched references and exact spellings, then a drawing, HTML or SVG tool in the reply, an artifact or canvas, or code that saves a PNG. No drive or file service; the picture goes in the chat.
 - Look before showing: fonts loaded (a fallback makes all look alike), nothing cut off, every name spelt right. If fonts cannot load, draw the letters as shapes or use an image tool.
 - Under the picture, each name's line in grid order. It is a first look, not a finished identity; boards follow for names that passed.
@@ -847,6 +849,8 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 Version: English edition v0.22.0, 30 December 2026. Names are shown as sixteen logos on one landscape picture.
 
 Version: English edition v0.21.0, 30 December 2026. A name may not restate the benefit; it takes one jump that clicks with the line under it.
+
+Version: English edition v0.20.1, 30 December 2026. No fixed colours or type: they come from the person, the current look or the strategy.
 
 Version: English edition v0.20.0, 30 December 2026. Extra name checks when the buyers are Japanese.
 
