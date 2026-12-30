@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.9.1 (30 December 2026): each part of the reader's job is checked for what the product changes there.
+
 Version 0.9.0 (30 December 2026): plans no longer narrow to one theme; titles need a real finding and a reread by a fresh reader; limits only when you state them.
 
 Version 0.8.0 (30 December 2026): topics come from the reader rather than from the words of your request, and the run uses what your business already has and free routes when a tool is not connected. Every framework sheet comes as a slide picture.
