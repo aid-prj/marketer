@@ -122,6 +122,19 @@ class FrontDoorTest(unittest.TestCase):
                            ((ROOT / "SKILL.en.md").read_text(encoding="utf-8"), "all caveats hidden")):
             self.assertIn(rule, page.split("\n## ", 1)[0])
 
+    def test_render_on_answer_and_keep_partial_delivery_separate(self):
+        for page, cue, scope in (
+            (FirstRun().text, "コード実行機能", "操作する位置"),
+            ((ROOT / "SKILL.md").read_text(encoding="utf-8"), "コード実行機能", "操作する位置"),
+            ((ROOT / "SKILL.en.md").read_text(encoding="utf-8"), "invoke the code tool", "precise location"),
+        ):
+            opening = page.split("\n## ", 1)[0]
+            self.assertIn("Offline PNG renderer", opening)
+            for term in (cue, scope):
+                self.assertIn(term, opening)
+            for term in ("--claims-only", "--available", "--images", "--reply"):
+                self.assertIn(term, page)
+
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")
