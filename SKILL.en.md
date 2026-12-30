@@ -8,6 +8,7 @@ description: AID-Marketer in English, the front door. For anyone who ended up in
 ## Before any step: take stock and reuse what is done (this comes before every rule below, the first and second rules included)
 
 - Before starting any step, take stock of what this chat and the person's files already hold: research, decisions, finished sheets, the name, the look. Use it as it stands. It counts as found and decided in this run.
+- This is the default, not something the person has to ask for. With approved or finished work in the chat or files, a bare next-step request, with no special wording, continues straight from it.
 - When the person says to move on or continue, build only what is missing and go to the next step. Do not research again, remake finished work or ask for the problem again.
 - "Reread the skill", "build in order" and "run the chain through" mean the steps not yet done. Reading a page again is never a reason to redo its output.
 - Redo a finished step only when a new fact contradicts it or the person asks, and say which step and why.
@@ -15,12 +16,12 @@ description: AID-Marketer in English, the front door. For anyone who ended up in
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
-1. Ask the person, "What problem do you want to solve?" Ask it even when they have already written something about it, and offer what they wrote as the first choice. If they gave you something, read it first and hand over the three lines and one useful thing before asking. If they gave you nothing, ask them to add a name or website, if they have one, along with the answer. If they also need to pick between businesses with the same name, ask both in the same reply. A live crisis (a public backlash, an accident, a legal problem) does not wait for the answer.
+1. Ask the person, "What problem do you want to solve?" Ask it even when they have already written something about it, and offer what they wrote as the first choice. If they gave you something, read it first and hand over the three lines and one useful thing before asking. If they gave you nothing, ask them to add a name or website, if they have one, along with the answer. If they also need to pick between businesses with the same name, ask both in the same reply. A live crisis (a public backlash, an accident, a legal problem) does not wait for the answer. This is for a new job. When approved or finished work is already there, do not ask it; continue from that work.
 2. When they answer, choose one skill chain. Open these two and follow them. When unsure, take Chain 1 (root problem to strategy).
    - Front door: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/front-door-triage/SKILL.md (and references/rules.md beside it)
    - The chains: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
    - Each stage's skill: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/(skill name from the chain)/SKILL.md
-3. Run the chosen chain through to its last stage. After this question, do not wait for answers or approvals. Look up what is missing, run a missing earlier stage first, and list what you still cannot find as an assumption, once, in your working record. Keep it out of anything their customers will read. Ask for approval once, on the finished result. Publishing, sending, spending and anything that cannot be undone wait for their yes.
+3. Run the chosen chain through to its last stage. After this question, do not wait for answers or approvals. Look up what is missing, run a missing earlier stage first, and list what you still cannot find as an assumption, once, in your working record. Keep it out of anything their customers will read. Ask for approval once, on the finished result. Publishing, sending, spending and anything that cannot be undone wait for their yes. Start at the first stage not already done, never back at the beginning.
 4. Where "at most one question a time", "run one skill and ask what's next" or "stop, and let them choose" on this page clash with this rule, follow this rule. The one-skill index is for opening a stage's skill, or for when the chains cannot be opened.
 
 ## Second rule: each framework asks its questions, you research them, decide and show it (when running a chain, this comes before every other rule on this page)
@@ -199,7 +200,7 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 
 **How to read.** The chain list is long: read Sections 0S and 0T at its top, the routing table in Section 2 and your chain. Where a called skill says not to make a calendar, to stop without an image file, or to mark things unverified, this rule's tables, template substitute and finished form win.
 
-**Skills to open, in order.** Each stage works from what the one before produced.
+**Skills to open, in order.** Each stage works from what the one before produced. Start at the first stage whose result is not already in hand.
 
 1. **Study what worked**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/research-protocol/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-review-mining-to-copy/SKILL.md
    For content and campaigns, also build the bank of finds here (see "Make the titles from a bank of finds"); titles are written from it after the sheets.
