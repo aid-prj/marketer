@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.11.0 (30 December 2026): content plans start from a bank of real, sourced finds; titles come from the bank, ranked, with no set number of posts.
+
 Version 0.10.0 (30 December 2026): names are made and checked in the Brand Naming Quadrant, a closed loop of category code, sound, visual form and meaning with four gates.
 
 Version 0.9.1 (30 December 2026): each part of the reader's job is checked for what the product changes there.
