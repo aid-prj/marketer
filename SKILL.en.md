@@ -13,6 +13,8 @@ Before each reply, reread every headline, supporting line, button and follow-up 
 
 Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work.
 
+Count the heading as a question if it asks for the problem. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
+
 After the problem is answered, show the filled pictures in this chat alongside the requested draft without waiting for another request. Before composing the reply, fill the fields at each stage, invoke the code tool to render the actual PNG and open it. Start with the first real sheet. Try Python and a suitable local font even without an image generator. Embed every successful picture immediately, even if another sheet fails.
 
 If the code tool cannot fetch the public files, use the Offline PNG renderer included at the end of run evidence. Run that source with the actual fields and embed each filled chat PNG. Label chat views separately when the dedicated A4 is unavailable. Leave its validation open.

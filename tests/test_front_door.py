@@ -144,6 +144,11 @@ class FrontDoorTest(unittest.TestCase):
                          "skills/ficc-strategy-quadrant/SKILL.md", "skills/brand-holotype/SKILL.md",
                          "skills/perception-flow/SKILL.md"):
                 self.assertIn(LIBRARY + "main/" + path, prompt)
+        for prompt in starts:
+            self.assertIn("Offline PNG renderer", prompt)
+        self.assertIn("Count the heading", starts[0])
+        self.assertIn("見出しも含めて一つ", starts[1])
+        self.assertIn("見出しも含めて一つ", FirstRun().text)
         self.assertIn("inline picture", starts[0])
         self.assertIn("記入済みの画像", starts[1])
         for page in (FirstRun().text, (ROOT / "SKILL.md").read_text(encoding="utf-8"),

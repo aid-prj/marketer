@@ -19,12 +19,15 @@ Follow this page and help me with my marketing.
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 If you can't open the page, just say "I can't open it."
 
+Count the heading as a question if it asks for the problem. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
 Open the links below for the steps you use. After I answer the problem question, run the code at each step and show every filled worksheet as an inline picture with the draft in this chat. Keep product features out of copy until verified.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+
+If the runtime cannot reach GitHub, start the answer turn by running the Offline PNG renderer from the opened run-evidence.md in Python. Fill all fields using a local font, display and check each chat PNG, and embed the pictures before presenting the copy. Check the dedicated A4 separately.
 
 My product or business (a name, a website, a photo or one sentence, any one of these):
 ```
@@ -36,12 +39,15 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
 
+初回の問いは見出しも含めて一つにします。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
 使う手順は下のリンクから直接開いてください。困りごとに答えた後は、各段でコードを実行し、使った型を記入済みの画像にして、下書きと一緒にこの会話に貼ってください。確認できるまでは商品の機能を文案に入れないでください。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+
+実行先からGitHubにつながらない場合は、回答後の最初の作業として、読み込んだ run-evidence.md の「Offline PNG renderer」をPythonで実行してください。日本語フォントで型ごとに全欄を埋めた会話用PNGを作り、表示して確認し、各画像を返答に埋め込んでから文案を示してください。専用A4の検証は別に扱います。
 
 私の商品か会社（名前、ホームページ、写真、ひとこと。どれか1つ）：
 ```
