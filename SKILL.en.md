@@ -95,7 +95,7 @@ Don't start from your own ideas. First find and read posts, articles, accounts, 
 
 1. **Look wide**: the same kind of offer, the same reader, other offers answering the same problem, other trades, other platforms, large and small. Open the pages today; mark what you could not open as "read about it".
 2. **Table them**: link, who, platform, kind, reaction (against that account's usual, or "unknown"), the reader's problem, kind of opening, order, form, what the reader takes away, why you think it worked.
-3. **Keep opening until new ones stop changing what you would put in the field.** Look for examples that cut against your leaning answer. Don't decide from examples without reaction numbers alone.
+3. **Keep opening until new ones stop changing what you would put in the field.** Look for examples that cut against your leaning answer. Those belong to the research, not to the board the person chooses from. Don't decide from examples without reaction numbers alone.
 4. **Borrow the reason, never the words.** No sentence, title, example, number or picture of theirs. From one example take at most three of the five parts (problem, opening, order, form, takeaway).
 5. When another stage makes a line, a name, a page or an ad, open what worked first in the same way.
 
