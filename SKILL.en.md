@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end.
 ---
 
-# AID-Marketer, front door, English edition v0.19.0
+# AID-Marketer, front door, English edition v0.20.0
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
@@ -143,6 +143,8 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 - **When two ideas do not fit one word,** the name carries one and the line under it the other. Choose from the strategy, say why, show them together, and let the one-step gate test the name on its own idea.
 
 **Brief and checks.** Before candidates, write and show a naming brief (what is named and its category, values and personality, meanings it must carry and associations it must avoid, languages and markets, competitors' names, how much it should sound like its category). Also draw names from what using the thing is like and from what it does (a plain description still fails). For finalists, search the name and see what comes up, and list what it might be misheard as. Show the longlist grouped by how each was made, compare passing names side by side (fit, distinctiveness, saying, spelling, memory, stretch, risk; a score never passes a name), and end with what is still to verify (domain, company-name register, trademark, language, the people who must say it) and the open risks.
+
+**When the buyers are Japanese** (or Japan is a launch market), add the Japan checks: one katakana reading, a count of beats, sounds that merge with other names, what the kana sounds like on its own, spoken sentences and likely nicknames, and J-PlatPat reading-search lines for finalists. Open and follow this only when it applies: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/naming_japan_checks.md
 
 **Four guardrails**
 
@@ -834,6 +836,8 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't make up numbers, customers or results. Don't say you published, measured or checked something you didn't.
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
+
+Version: English edition v0.20.0, 30 December 2026. Extra name checks when the buyers are Japanese.
 
 Version: English edition v0.19.0, 30 December 2026. A naming brief, search and mishearing checks, and a list of what is still to verify.
 

@@ -3,7 +3,7 @@ name: aid-marketer
 description: "AID-Marketer, the front door. Give it whatever you have, a name, a homepage, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end."
 ---
 
-# AID-Marketer フロントドア v0.19.0
+# AID-Marketer フロントドア v0.20.0
 
 ## いちばん先の決まり: 困りごとを聞いて、スキルの連鎖に通す（このページのほかの決まりより、この段が先です）
 
@@ -143,6 +143,8 @@ description: "AID-Marketer, the front door. Give it whatever you have, a name, a
 - **二つの考えが一語に入らないとき。** 名前が一つを運び、名前の下の一行がもう一つを運びます。どちらを名前にするかは戦略から選んで理由を書き、名前と一行を並べて見せます。一歩で伝わる関門では、名前がその一つに届くかを見ます。
 
 **ブリーフと確かめを足します。** 案の前に名付けのブリーフを書いて見せます（何を、どの分野で名付けるか、価値と人格、必ず伝える意味と避ける連想、言語と市場、競合の名前、分野らしさをどこまで出すか）。使う人が味わう感じから、また働きの説明からも案を出します（説明そのままは通しません）。残った案は、検索して何が出るか、何に聞き違えられるかも確かめます。見せるときは、長い一覧を作り方ごとに分け、通った案は合い方、紛れにくさ、言いやすさ、書きやすさ、覚えやすさ、伸びしろ、危うさを並べて比べます（点で通しません）。最後に、まだ確かめること（ドメイン、商号、商標、言葉の意味、社内の人）と残る危険を書きます。
+
+**買う人が日本の人のとき**（日本で売り出すときも）は、日本向けの確かめを足します。カタカナの読みを一つに決め、拍を数え、同じ音になる相手がないか、かなだけで聞くと別の言葉にならないか、実際の文と略し方で言いにくくないかを見て、残った案には J-PlatPat の称呼検索の一覧を付けます。当てはまるときだけ、この手順を開いて従います：https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/naming_japan_checks.md
 
 **守ること四つ**
 
@@ -853,6 +855,8 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 - 索引にない困りごとを、近いスキルで埋まるかのように言わない（第3節F5）。
 - 読み手への出力で、相手の区分（会社の規模、従業員数、外に頼む費用の帯、マーケティング担当という区分）を名指さない。外に頼む先を、敵として言わない。
 - 相手を初心者として扱わない。
+
+版: v0.20.0、2026-12-30。買う人が日本の人のとき、日本向けの名前の確かめを足します。
 
 版: v0.19.0、2026-12-30。名付けのブリーフ、検索と聞き違いの確かめ、残る確認の一覧を足しました。
 
