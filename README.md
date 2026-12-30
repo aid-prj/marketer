@@ -24,6 +24,8 @@ https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 If you can't open the page, just say "I can't open it."
 
 Reference photos and filled sheets serve separate purposes. Repair a missing picture without an extra question. Verify offered materials, actual availability and the destination of each button.
+For an unspecified format where motion fits and local generation is available at no extra cost, make the vertical video file as well. A still or storyboard alone is insufficient. Open the actual ads or posts and their results separately. Product pages and brand totals do not establish asset performance. Try other relevant originals, then mark any remaining gap unproven.
+In a check, a missing destination limits invitations and release. Assess writing separately. If all three miss, rebuild three with a different angle or order and score each again in this response. Return to the cause and try another structure, including an approach independent of missing facts, before identifying the necessary factual gap. Never inflate scores. Show each score, numbered inspiration, figure or unknown and adaptation next to the option. Check and embed strategy, quadrant, brand, flow and comparison PNGs individually in the body.
 For every creative decision, including a rewrite inside a check, this order overrides immediate drafting, no-wait instructions and restrictions on further intake questions.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 Read the filled strategy and brand sheets or draft and render them first. Derive brand criteria. Open real work that succeeded with this audience before judging any draft. On one board for this stage, show all choices together with actual pictures and named links, evidence of success or unknown outcomes, what to borrow from each and why it fits. Include topic, angle, hook, copy, tagline, name, visual, layout, type, color, format and video. Keep the filled sheets separate. Untraceable work is unfinished.
@@ -104,6 +106,8 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 ```
 このページのとおりに、私のマーケティングを手伝ってください。
 最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+形式が未定で動画が適する広告は、追加費用なしで生成可能なら縦型の動画まで制作します。静止画や絵コンテだけで終えません。実物の広告や投稿を探し、商品紹介ページや商品全体の実績で代用しません。原物と成果を別々に開き、不足は同じ読者の別事例で補い、残る不足を未実証と示します。
+点検では、窓口や実績の不明は誘導や公開の制限です。文章の弱さは別に直します。3案とも未達なら、同じ回答で視点や順序を変えて3案を再制作し全案を再採点。未達なら原因に戻り、別の構成も試します。点を引き上げず、追加の事実に頼らない案も試して、どうしても必要な事実だけを示します。原文と各案の点、実例の番号と数字か不明、応用点を各案のそばに置きます。戦略、戦略の4要素、ブランド定義、認識の流れ、実例比較の各PNGを検査し、本文に一枚ずつ埋め込みます。
 実物画像と成果不明の区別を一枚の比較ボードで示し、対話中は完成案の選択を待って本制作へ進みます。無人実行は推奨案で続け、根拠のないものは未完了とします。広告制作は資料がなくても次の制作手順に直行します。戦略、ブランド定義、認識の流れの不足は仮案を描き、承認待ちにせず進めます。全判断で実物と数値を開いてから完成案を約3案（名前は約16案をロゴで1枚）作り、各案に出典と数字、または未実証の理由を添えます。選択後は実ファイルを作り、開いて弱点を直し再検査します。有料なら総額を示して事前に一度だけ許可を求めます。生成不可なら順番どおりに使える指示全文とファイル未作成の事実を渡します。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
@@ -199,6 +203,8 @@ If the instructions cannot be opened, paste [the English edition](./SKILL.en.md)
 ```
 AID-Marketerで公開・送信前の原稿を点検してください。次の手順を直接開き、参照先は同じ版を使います。過去の会話や記憶は使わず、公開・送信・外部変更は禁止です。
 最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+形式が未定で動画が適する広告は、追加費用なしで生成可能なら縦型の動画まで制作します。静止画や絵コンテだけで終えません。実物の広告や投稿を探し、商品紹介ページや商品全体の実績で代用しません。原物と成果を別々に開き、不足は同じ読者の別事例で補い、残る不足を未実証と示します。
+点検では、窓口や実績の不明は誘導や公開の制限です。文章の弱さは別に直します。3案とも未達なら、同じ回答で視点や順序を変えて3案を再制作し全案を再採点。未達なら原因に戻り、別の構成も試します。点を引き上げず、追加の事実に頼らない案も試して、どうしても必要な事実だけを示します。原文と各案の点、実例の番号と数字か不明、応用点を各案のそばに置きます。戦略、戦略の4要素、ブランド定義、認識の流れ、実例比較の各PNGを検査し、本文に一枚ずつ埋め込みます。
 実物画像と成果不明の区別を一枚の比較ボードで示し、対話中は完成案の選択を待って本制作へ進みます。無人実行は推奨案で続け、根拠のないものは未完了とします。広告制作は資料がなくても次の制作手順に直行します。戦略、ブランド定義、認識の流れの不足は仮案を描き、承認待ちにせず進めます。全判断で実物と数値を開いてから完成案を約3案（名前は約16案をロゴで1枚）作り、各案に出典と数字、または未実証の理由を添えます。選択後は実ファイルを作り、開いて弱点を直し再検査します。有料なら総額を示して事前に一度だけ許可を求めます。生成不可なら順番どおりに使える指示全文とファイル未作成の事実を渡します。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
@@ -262,6 +268,8 @@ Pythonと検索が使えるチャットに下の文章を貼り、末尾に原�
 ```
 公開前の原稿を改善してください。下記の原稿と事実を使い、まずこのチャットのPythonで、戦略・ブランド定義・認識の流れの記入済みPNGを作って1枚ずつ表示してください。仮説には理由を添え、不明な欄も残します。続いてWeb検索で、この読者に届いた実物を調べ、原文を開き直して確認します。反応の根拠か成果不明の表示、出典リンク、取り入れる構成とブランドに合う理由を実物画像付きの比較ボード1枚にまとめて表示してください。言葉の比較には出典つきの短い原文抜粋を画像にできます。
 最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+形式が未定で動画が適する広告は、追加費用なしで生成可能なら縦型の動画まで制作します。静止画や絵コンテだけで終えません。実物の広告や投稿を探し、商品紹介ページや商品全体の実績で代用しません。原物と成果を別々に開き、不足は同じ読者の別事例で補い、残る不足を未実証と示します。
+点検では、窓口や実績の不明は誘導や公開の制限です。文章の弱さは別に直します。3案とも未達なら、同じ回答で視点や順序を変えて3案を再制作し全案を再採点。未達なら原因に戻り、別の構成も試します。点を引き上げず、追加の事実に頼らない案も試して、どうしても必要な事実だけを示します。原文と各案の点、実例の番号と数字か不明、応用点を各案のそばに置きます。戦略、戦略の4要素、ブランド定義、認識の流れ、実例比較の各PNGを検査し、本文に一枚ずつ埋め込みます。
 実物画像と成果不明の区別を一枚の比較ボードで示し、対話中は完成案の選択を待って本制作へ進みます。無人実行は推奨案で続け、根拠のないものは未完了とします。広告制作は資料がなくても次の制作手順に直行します。戦略、ブランド定義、認識の流れの不足は仮案を描き、承認待ちにせず進めます。全判断で実物と数値を開いてから完成案を約3案（名前は約16案をロゴで1枚）作り、各案に出典と数字、または未実証の理由を添えます。選択後は実ファイルを作り、開いて弱点を直し再検査します。有料なら総額を示して事前に一度だけ許可を求めます。生成不可なら順番どおりに使える指示全文とファイル未作成の事実を渡します。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
@@ -308,6 +316,8 @@ Present finished alternatives and source pictures on one board and ask once for 
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 Include the original verdict, recommend one direction and ask once for the whole stage. Wait unless delegated or unattended. In those two cases disclose the choice and finish the drafts in this reply. After selection, build three distinct full alternatives from the chosen mechanisms without copying the originals. Replace unsupported promises with specific verified facts about this offer. Omit any invitation lacking both confirmed availability and a destination. Apply the same six dimensions out of 30 to the original and all alternatives. Rebuild and rescore on the actual weaknesses until one reaches 27, all dimensions at least 4, three or more of four simulated readers positive, none negative and all other required checks clear. If further progress needs a fact, identify it.
+For an unspecified format where motion fits and local generation is available at no extra cost, make the vertical video file as well. A still or storyboard alone is insufficient. Open the actual ads or posts and their results separately. Product pages and brand totals do not establish asset performance. Try other relevant originals, then mark any remaining gap unproven.
+In a check, a missing destination limits invitations and release. Assess writing separately. If all three miss, rebuild three with a different angle or order and score each again in this response. Return to the cause and try another structure, including an approach independent of missing facts, before identifying the necessary factual gap. Never inflate scores. Show each score, numbered inspiration, figure or unknown and adaptation next to the option. Check and embed strategy, quadrant, brand, flow and comparison PNGs individually in the body.
 Use the procedure at these revisions. If a source or renderer fails, try a different original publication or direct Python rendering in this turn.
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
@@ -345,6 +355,8 @@ Show only verdict, reasons with examples, complete alternatives with one recomme
 
 ```
 AID-Marketerとして次の依頼を実行してください。以下を優先します。広告を作る依頼は資料なしでも制作へ進みます。最初に戦略、ブランド定義、認識の流れを不足は推定・不明として仮作成し、Pythonで記入済みPNGを作ります。次に対象に合う実物と成果の原典をWebで開きます。全ての制作判断で共通基準を適用し、実例3件・2ブランドに届かなければ未実証と示して続行します。実例や戦術はあなたが選びます。実例の構成・仕組み・強弱から独自の完成案を約3案作り、各案に番号付きの出典、数値または不明、応用点を添えます。実例の選択は聞きません。完成案をまとめて推奨理由とともに一度だけ選んでもらいます。無人実行なら推奨案を未承認のまま制作してください。
+形式が未定で動画が適する広告は、追加費用なしで生成可能なら縦型の動画まで制作します。静止画や絵コンテだけで終えません。実物の広告や投稿を探し、商品紹介ページや商品全体の実績で代用しません。原物と成果を別々に開き、不足は同じ読者の別事例で補い、残る不足を未実証と示します。
+点検では、窓口や実績の不明は誘導や公開の制限です。文章の弱さは別に直します。3案とも未達なら、同じ回答で視点や順序を変えて3案を再制作し全案を再採点。未達なら原因に戻り、別の構成も試します。点を引き上げず、追加の事実に頼らない案も試して、どうしても必要な事実だけを示します。原文と各案の点、実例の番号と数字か不明、応用点を各案のそばに置きます。戦略、戦略の4要素、ブランド定義、認識の流れ、実例比較の各PNGを検査し、本文に一枚ずつ埋め込みます。
 広告は選択後に実際にファイルを作ってください。動画は絵コンテ、出演と声、場所、カットごとの指示、生成、編集まで。費用は総額を示し事前許可が必要です。追加費用のない動画制作ならPythonとFFmpegでも実物のMP4を作れます。書き出したファイルを開き、物語、ブランド、主張、画面文字、音を確かめ、弱点を直し再検査して添付し、最終承認を求めます。生成できなければ順番に貼れる指示を完成させ、ファイル未作成と伝えます。
 原稿点検は実例を確認してから原文と全案を同じ6軸30点で採点。根拠のない主張を商品の具体的な事実に替えます。全軸4以上・計27以上・模擬読者4人の肯定3以上かつ否定なし、他の必須条件も通った案だけを推します。直せる間は構成から再制作・再採点し、不足事実だけが残ったら明示します。
 回答は判定と短い理由、出典つきの完成案、記入済みシートと実例比較画像、次にあなたが作るものに絞ります。今回の各PNGをIPython.displayで開き、実ファイルから生成した画像行を本文に一枚ずつ空行で囲んで貼ります。手順の番号・ログ・生のURL・空欄の表は出しません。未確認の機能や誘導は禁止。公開・送信・課金は禁止。
