@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end.
 ---
 
-# AID-Marketer, front door, English edition v0.9.1
+# AID-Marketer, front door, English edition v0.10.0
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
@@ -92,6 +92,17 @@ Don't start from your own ideas. First find and read posts, articles, accounts, 
 7. **Make each piece worth reading.** An article or post tells the finding, why it happens, and what it means and does for the reader. A sum to solve or a form to fill appears only where it helps the reader. The goal you count shows whether the plan worked; it never decides what a piece is.
 8. **Nothing dull goes out.** Every title and piece is something the reader opens and keeps reading for its own sake: a tension, a surprise or a finding they care about, actually delivered in the body. Before delivery, read titles and pieces again as a reader who does not know the business (use a separate pair of eyes where the environment allows; otherwise step out of the drafting and reread). For each, write down whether they would open it and where they would stop. Rewrite from better research, or replace, what they would not open or would leave halfway. Use no preset opening formulas. A title is understood on one reading. Read the titles as a list: if one shape keeps repeating, it has become a formula, so reword each to fit its own finding. The body keeps giving something past the title: cut what says the title again, piles proof on a point already made, takes back what the title promised, or bolts on another subject.
 9. **Show it.** The asset list (short), the map, the kept titles with their sources, examples of what was cut and why, and what the reread replaced. Choose kinds, forms and the calendar to carry the kept titles, and put only kept titles in the calendar. Spread the calendar across the map; narrow it to one theme only when the person asked for one.
+
+### When the job is a name (of a brand, product or service, and its look)
+
+Open the naming frameworks in the index (FW-CN-003, FW-CN-016, FW-CN-025). Keep each author's steps, and always add the fit loop below. The loop is this library's addition, not part of an author's method (details: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/naming_fit_loop.md ).
+
+1. **Research first.** What the product is and how it is bought; who buys and uses it, and in which languages and cultures; where the name is seen and said; the strategy decided; names and lettering in this and neighbouring categories that work, and why.
+2. **The name's language and cultural register come from those finds**, never from the language of the chat or the request. A word from any language needs a find that it suits the product and its buyers.
+3. **Make each candidate whole:** name and spelling, meaning, sound aloud, lettering in a real typeface shown as a picture, and what it reads as in buyer cultures, all together. Don't settle the word first and fit the look later.
+4. **Check every link:** meaning and strategy, sound and meaning, lettering and sound, lettering and meaning, culture, and Keller's six tests (memorable, meaningful, likable, transferable, adaptable, protectable).
+5. **A broken link sends it round again.** Change the word, spelling, language, lettering or the way the strategy is put, then check everything again, until all hold or it is dropped.
+6. **Show only candidates where all hold**, aiming for three and looping again if fewer do: the lettering picture, why each link holds, the finds. Add dropped names with the link that broke.
 
 ### When the job is a publishing plan (social, note, blog, email, video)
 
@@ -757,6 +768,8 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't make up numbers, customers or results. Don't say you published, measured or checked something you didn't.
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
+
+Version: English edition v0.10.0, 30 December 2026. Naming runs a fit loop: word, meaning, sound, lettering and culture are made and checked together, and the language comes from research.
 
 Version: English edition v0.9.1, 30 December 2026. For each part of the reader's world the run now researches what the product changes there; titles that read like advertising are dropped.
 
