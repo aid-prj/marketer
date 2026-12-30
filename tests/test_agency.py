@@ -13,3 +13,11 @@ class AgencyEntry(unittest.TestCase):
                 self.assertIn(LIBRARY+"main/docs/creative-decisions.md", text)
                 self.assertTrue("完成案の選択" in text or "finished alternatives" in text or "実例の選択は聞きません" in text)
                 self.assertTrue("未承認" in text or "unapproved" in text)
+
+    def test_models_on_every_paste_route(self):
+        prompts = (ROOT / "README.md").read_text().split("## How to use it", 1)[1]
+        routes = prompts.split("## What you get back", 1)[0].split("```")[1::2]
+        for page in routes + [FirstRun().text, (ROOT / "SKILL.md").read_text(), (ROOT / "SKILL.en.md").read_text()]:
+            self.assertIn("Midjourney V9", page)
+            self.assertIn("Muse Video", page)
+            self.assertTrue("接続をまとめて" in page or "missing connections" in page)
