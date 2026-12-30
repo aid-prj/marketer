@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.21.0 (30 December 2026): names need one creative jump, and may not simply restate the benefit.
+
 Version 0.20.0 (30 December 2026): extra name checks when the buyers are Japanese.
 
 Version 0.19.0 (30 December 2026): naming starts with a brief and ends with what is still to check.
