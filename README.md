@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.22.4 (30 December 2026): suggests where to go next and continues into your pick.
+
 Version 0.22.3 (30 December 2026): sample boards stay inside the decided brand direction.
 
 Version 0.22.2 (30 December 2026): work already done in the chat is reused, not redone.
