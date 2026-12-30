@@ -19,11 +19,64 @@ Follow this page and help me with my marketing.
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 If you can't open the page, just say "I can't open it."
 
+Reference photos and filled sheets serve separate purposes. Repair a missing picture without an extra question. Verify offered materials, actual availability and the destination of each button.
+For every creative decision, including a rewrite inside a check, this order overrides immediate drafting, no-wait instructions and restrictions on further intake questions.
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+Read the filled strategy and brand sheets or draft and render them first. Derive brand criteria. Open real work that succeeded with this audience before judging any draft. On one board for this stage, show all choices together with actual pictures and named links, evidence of success or unknown outcomes, what to borrow from each and why it fits. Include topic, angle, hook, copy, tagline, name, visual, layout, type, color, format and video. Keep the filled sheets separate. Untraceable work is unfinished.
+Recommend one selection, ask once for the stage choice and stop. In a review include the verdict and reasons but no rewrite yet. Only on explicit delegation or unattended execution disclose that you chose the recommendation and continue. Silence is not delegation.
+Before searching for examples, run Python to render and show each filled foundation sheet separately. Save the exact reply paragraphs now with present_foundations, or draw the same fields and use IPython.display locally. Never wait for reference images to attach these sheets. When previews cannot enter Python, group actual, attributable, source-matched previews on one native chat board with named links. Inspect each image against the opened piece. Never substitute unrelated pictures or drop the worksheets on a failed board.
+Before the very first selection turn, call the visible Python tool. Display each filled strategy and brand PNG and the single illustrated reference board now, even when waiting. Use attributed previews of real work. Find a displayable alternative if needed. Use present_board from run evidence to bind the picture paragraphs. Never substitute a text menu. Omit internal check reports.
+After selection, make about three distinct options using the chosen structure, mechanism and balance. Never copy words, images or brand assets. Identify the real reference behind each decision in each option and how it informed the work. In a review rescore every option and retry within scope. Offer to make the next asset yourself. Never publish or send.
+When evaluating words alone, the opened original text is the work. If capture fails, compare a short permitted exact excerpt against it, label author and source and clearly mark it as a re-typeset excerpt. Draw all such excerpts on the single comparison PNG in Python even offline. Seek the actual work. Never substitute a summary, unrelated visual or results without the piece. Visual, type, layout and video choices still require original visuals. Measure text, wrap, grow the canvas and re-render any clipped sheet before attaching. Keep excerpts out of the new work.
+Fix and rerun recoverable failures now. Try the same original, another authorized publication and other relevant works in turn. Disclose unknown effects, then develop provisional options after selection. Redraw broken images from their fields. Keep the selected sources fixed. Omit unverified invitations and finish the alternatives and rescoring. Rebuild from the decision while writing remains fixable. Do not return a process report.
+Reopen each original at the named link. Check the same work, passage or frame and response independently. Prefer primary sources the reader can reopen without signing in, in their language and placement. Replace inaccessible work before selection. Report unknown outcomes if only the response is missing. Never borrow another result.
+In reviews append the actual texts, six axes, four votes, weaknesses and sources for each batch to a private Python list as you go. Calculate sums, floors and votes. Judge writing separately from availability. When every option fails on writing, revisit what the reader discovers and rebuild complete texts around different discoveries. Compute fresh results. An unknown destination alone cannot lower the writing grade or end rewriting. Keep the action goal blocked independently. Never reinterpret scores to force a pass.
+Call present_board before selection and scripts.preflight_reply.show_first_reply(record, folder, draft, reply) after review. Even without the scripts, reopen each PNG, inspect its text and edges, emit each board and sheet as an image and carry its exact image line into the first reply. Redraw and redisplay only blank, clipped or failed pictures from their original contents under new names before replying. Leave tool names, scoring history and check progress private. Keep uncertainty affecting the decision in the reasons.
+
 Count the heading as a question if it asks for the problem. An explicit problem in the opening request counts as answered. A medium or product name alone leaves it open. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
 For any brand build, reuse approved work and label estimates with their basis. Follow this order, purpose → reinterpretation in customer behaviour or willingness to pay → resources → resource advantage → one-sentence strategy → deployment with roles and measures → market → target → benefit → Brand Holotype Model → Perception Flow Model.
 Open the links below for the steps you use. After I answer the problem question, run the code at each step and show every filled worksheet as an inline picture with the draft in this chat. Keep product features out of copy until verified.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+
+For any pre-release draft review, open the following rebuild procedure at the selected library revision first. Research comparable live work and verify audience response before scoring.
+Before composing a review response, invoke the code tool now. Run render_and_display from the opening of run-evidence.md in this chat's Python environment on the first real filled sheet, then each in turn. Embed each PNG. Summary diagrams and inventories do not count.
+Attach the saved PNGs to the final reply too. On ChatGPT with a sandbox attachment folder, save each under /mnt/data with a fresh alphanumeric stem. In a user-visible notebook, emit each inspected file with display(Image(data=path.read_bytes(), format="png", embed=True)). From that same path, use print(f"![{label}](sandbox:{path.as_posix()})") and copy each returned line unchanged into its own paragraph with blank lines around it. Use the checked labels, no manual edits, links or fences. Match the number of lines with the actual pages. Keep delivery procedure and validation logs private.
+Check the outgoing reply itself. Copying a rendered prompt can leave only a label. Regardless of how the earlier expression appears, reconstruct each image line from its actual file using this expression.
+Admit an example only if you inspected the original and verified its actual use or publication as that work. Exclude illustrative samples. Reselect from genuine works and rebuild affected options. Unknown response is different from unverified use.
+Choose the source and the finished recommendation separately. In a review, score the whole last batch before picking. If the dedicated checker is unavailable, run this Python function in chat for each option. Pass all applicable sets of six axes for writing, readers and channel in checks, and each required group of four votes in groups (y yes, m undecided, n no). Set verified to True only when all mandatory writing checks including provenance, factual support and discovery pass.
+def can_recommend(checks, groups, verified):
+    return bool(verified is True and checks and groups
+                and all(len(a) == 6 and all(type(x) is int and 4 <= x <= 5 for x in a)
+                        and sum(a) >= 27 for a in checks)
+                and all(len(g) == 4 and g.count("y") >= 3 and set(g) <= {"y", "m"} for g in groups))
+Recommend one only among True results. No total compensates for a single axis below four. If none qualify, rebuild the full texts from a new angle targeting the failed axis and rescore. If only missing evidence remains, identify it without claiming a pass. Check actual action and publication separately. Give each score and judgment once without a duplicate table.
+Use source names on the board and matching named links just below it. Replace any original you cannot reopen with another inspected work before selection.
+When drawing directly without the dedicated scripts, prepare each chat attachment on the first turn. Set source to the original PNG path and label to its name. Run this once per picture before verification or choice. Never replace a checked or selected file. Keep images in separate paragraphs outside editable drafts. Use the actual attachment directory. Continue with other pages on failure and retry affected pages from their fields.
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
+print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
+Use one standalone image paragraph per board and filled sheet, with the exclamation mark, brackets and actual file path in parentheses. Repair any label-only line before returning. Score and judge each alternative once without duplicating scores in a table. Select and adapt real published work only. Exclude teaching samples from the choice and the creative. Keep renderer, validation and progress notes out of the answer.
+Separate release blockers from fixable writing. If the first set all fail and writing can improve, do the second rebuild and rescore now even when placement or an action route is unknown. Put a plain verdict and total beside each final text. Omit progress reports. On hold include one decisive missing fact in the reasons.
+Read every title and subject without its caveats. Replace unsupported quantities, units, formats and outcomes inside each option and rescore before showing it.
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+For a draft review this order takes precedence across placements, including one-off requests.
+1. Choose one reason this reader would stop. Explain which observed response changed the choice using a named source. Keep unknown performance distinct. Never transfer wording, capabilities or results between businesses.
+2. Score the untouched original. On failure restore the purpose of each removed claim with a specific truth verified for this offer. Build about three complete alternatives differing in reader discovery and structure. Score every text on the same six axes out of 30, plus applicable channel checks separately. Rebuild and rescore until one clears every gate or the existing limit or evidence gap intervenes. Recommend one, naming any hold and the exact missing observation that would change it. Never publish or send.
+3. Execute rendering from the first real sheet. Show every filled sheet inline. Label estimates with grounds and mark unknowns. Use --chat on each dedicated renderer, then --mobile if needed. Uncertainty never blocks a chat PNG. Keep print validation separate.
+4. Deliver only verdict, reasons, scored better drafts, filled pictures and an offer to make the next useful artifact. Keep versions, chain names, bare URLs and logs private. Use literal verdict text and omit empty columns. Ask only for indispensable facts, originals or permission exclusive to the owner.
+
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
@@ -49,11 +102,66 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
 
+実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
+ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
+制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+最初に、実例を探し始める前に、戦略・ブランド・認識の流れの記入済みシートを別々に作り、この会話でPythonを実行して一枚ずつ開き、返信用の画像行を確保します。実例がまだなくても present_foundations だけで表示できます。取得できない場合は同じ欄をPythonで描き、IPython.display で表示します。実例の画像がPythonに渡らない場合は、チャットの画像表示機能で出典と一致する実物を一つの比較欄にまとめ、各実物とリンクを照合します。無関係な画像で代用しません。実例が不足しても作成したシートは必ず返信に貼ります。
+最初の選択の返答を作る前に、必ずこのチャットのPythonを実行します。記入済みの戦略・ブランドなどのPNGと、開いた実例の出典つき画像を並べた比較ボードを一枚ずつ表示してください。実例は出典の分かる実物のプレビューを使い、転載できないときは表示できる別の実例を探します。選択を待つ回でも省略しません。実行手順にある present_board で実ファイルと画像行を照合し、見出しだけの一覧で選ばせません。内部の検査や進捗の説明は省きます。
+戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
+テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
+通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
+選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
+文章そのものを選ぶときは、開いて読んだ実物の本文が原資料です。画像が得られない場合は引用可能な短い原文を照合し、著者・出典・原文抜粋（再組版）と明記して、比較用の一枚のPNGに各実例を描きます。手順ファイルを取得できなくてもPythonで実行します。要約や別の画像で代用せず、実物の掲載がある資料まで探します。商品の紹介画面や成果だけの報告は原稿の実物に数えません。視覚・書体・配置・動画の判断には実際の画像や映像が必要です。文字は実測で折り返し、高さを伸ばし、欠けた画像は直してから貼ります。比較に使った原文は制作物に移しません。
+検査で直せる問題が見つかったら、そこで返答を終えず、この回で直してやり直します。実例が取れなければ同じ作品の公開原文、発信元の別の掲載先、読者と目的が近い別の実物の順に探し直します。反応不明ならそう記して比較し、選択後は仮案まで作ります。画像の失敗は元の欄から描き直し、実例の選択を勝手に変えません。窓口不明なら誘導だけを外し、3案の制作・再採点を続けます。原稿の弱さを直せる間は構成から作り直します。手順の不足や検査報告は回答に書きません。
+各実例のリンクをもう一度開き、同じ作品の本文・図・反応を照合します。読者と同じ言語・媒体で、ログイン不要で原文と反応を読み直せる発信元を優先します。開けなければ選択前に別の実物を探し直します。反応だけ確認できなければ成果不明とし、別の実績で補いません。
+点検ではこの会話内のPythonで作るたびに各案の全文・6軸・4票・弱点・出典を非公開の配列に追記し、合計と最低点と票を計算します。文章と受付の可否は別々に評価します。全案が文章で落ちたら、読者が何に気づくかを考え直し、異なる発見を持つ新しい全文を作って再計算します。窓口の不明を文章の減点や打ち切りの理由にしません。行動目標の未達は別に残します。点を上げるための読み替えは禁止です。
+選択前は present_board、点検後は scripts.preflight_reply の show_first_reply(record, folder, draft, reply) で最初の返信から比較ボードと全シートを出します。取得できないときも、同じ順に各PNGを開き、文字と四辺を確認し、表示と画像行の両方を出します。白紙・欠け・失敗は該当分だけ元の内容から別名で描き直し、返信前に再表示します。送る文章からツール、採点過程、検査の進捗を除き、判断に影響する不確かさだけを理由に残します。
+
 初回の問いは見出しも含めて一つにします。最初の依頼に解決したい問題が明記されていれば回答済みです。媒体や商品名だけでは回答になりません。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
 ブランド定義を作るときは、承認済みの部分を引き継ぎ、不足は根拠つきで推定と明記します。目的 → 顧客の行動や支払意思に読み替え → 資源 → 資源の優位性 → 戦略を一文で → 役割と指標への展開 → 市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れの順です。
 使う手順は下のリンクから直接開いてください。困りごとに答えた後は、各段でコードを実行し、使った型を記入済みの画像にして、下書きと一緒にこの会話に貼ってください。確認できるまでは商品の機能を文案に入れないでください。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+
+公開・配信・送信前の原稿点検は、媒体を問わず、まず下の再制作手順を同じ指定版で開きます。依頼に問題が書かれていれば再質問しません。採点前に、同じ読者に届いた実物と反応の根拠を調べます。
+点検では、最初の返信を書き始める前にコード実行機能を起動します。画像生成機能は不要です。run-evidence.md 冒頭の render_and_display をこの会話の Python で使い、最初の型から実際の欄を埋めた PNG を一枚ずつ出力し、本文にも貼ります。図の要約、型名や点数の一覧で代用しません。
+画像は最終返信にも実ファイルを添付します。ChatGPTでは各PNGを /mnt/data 直下に今回固有の英数字名で保存し、利用者に見えるPythonで1枚ずつ display(Image(data=path.read_bytes(), format="png", embed=True)) を実行します。次に同じPythonで print(f"![{label}](sandbox:{path.as_posix()})") を実行し、出力された画像行を一字も変えず、前後に空行を入れて返信に移します。パスやラベルを手で書き直さず、通常のリンクやコード枠にしません。画像を含む返信を出す前に、画像行の数と実ファイルの数を照合します。作業手順・検査報告は返答に入れません。
+最終確認は本人が読む返信そのものに対して行います。画像記法がコピー時にラベルだけに変わる場合もあるため、上の式がどう見えても各実ファイルから必ず次の式で画像行を作ります。
+実例として選べるのは、原文と掲載・配信の事実をともに確認できた作品だけです。解説中の例文は外し、確認済みの実物から構成を選び直して、影響する案だけ再制作します。反応が不明な場合と、実際に使われたか不明な場合を区別します。
+実例のおすすめと完成案のおすすめは別です。点検では先に推す案を決めず、最後の全案を採点してから選びます。専用検査を取得できない場合も、下の関数をこの会話のPythonで各案に実行します。checksは対象となる文章・読者・媒体等の各6軸、groupsは必要な各組の4票（肯定y、保留m、否定n）。実例との対応、裏付け、発見を含め文章の必須条件がすべて通った場合だけverifiedをTrueにします。
+def can_recommend(checks, groups, verified):
+    return bool(verified is True and checks and groups
+                and all(len(a) == 6 and all(type(x) is int and 4 <= x <= 5 for x in a)
+                        and sum(a) >= 27 for a in checks)
+                and all(len(g) == 4 and g.count("y") >= 3 and set(g) <= {"y", "m"} for g in groups))
+Trueの中からだけ一つ推します。合計が高くても1軸でも4未満なら推しません。全滅なら失敗した軸に戻り、別の切り口で全文を書き直して再採点します。事実の不足だけが残ったときは不足を示し、合格案を装いません。本文の合格と実際の行動・公開の可否は別に判定します。各案には点数と判定を一度だけ添え、同じ結果の表を重ねません。
+比較画像の出典欄にはURLを書かず、出典名を記し、画像のすぐ下に同じ名前のリンクを置きます。原文を再確認できなければ、選ぶ前に開ける別の実物に替えます。
+専用コードを取得できず直接描画するときも、初回の添付から次を実行します。sourceに元のPNGのパス、labelに画像名を入れ、確認や選択の前に、画像ごとに一度だけ下の処理で会話用ファイルを作ります。選択済みの画像や専用の検査対象は差し替えません。画像は本文中の独立した段落に置き、文案の編集枠に入れません。保存先は実際の添付先に合わせます。失敗時もほかの画像を続け、失敗分は元の欄から直して再実行します。
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
+print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
+比較ボードと記入済みの各シートに、感嘆符・角括弧・丸括弧内の実ファイルのパスがそろった画像行を一つずつ入れます。各行は空行で囲みます。見出しだけになっていれば直してから返します。点数と判定は各案に一度ずつ添え、採点表は重ねません。制作に使う実例は実際に世に出た作品に限り、解説用の例文は選択や制作に混ぜません。回答には描画環境・検査の実施状況・作業の説明を一行も加えません。
+公開を止める条件と文章を直せる余地を分けます。初回の全案が不合格で文章に直せる点があれば、媒体や窓口が未確認でも、この返答の前に二回目の再制作と再採点を実行します。最後の各案のそばに点数と判定を普通の文字で置きます。途中経過の報告は省き、保留なら判断を変える事実を一つだけ理由に含めます。
+各案の見出しや件名も一行ずつ、注釈を隠して照合します。数量・単位・形式・成果を勝手に補いません。裏付けのない語はその場で置き換えて再採点し、未確認のまま案に残しません。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+公開前の点検では次の順を優先します。短い依頼や単発の原稿も同じです。
+1. 読者が手を止める発見を一つ選び、どの実例のどの反応が判断を変えたかを理由に含めます。反応不明の実例で成功を主張しません。実例の言葉や他社の実績を借りません。
+2. 原文をそのまま採点します。不合格なら、削った主張が果たすはずだった役割を、この商品で確かめた具体的な事実で補います。読者が気づくことと話の組み立てを変えた約3案を全文で作り、原文と各案を同じ6軸・30点満点で採点します。媒体別の検査も別に行います。全条件を満たすまで再制作と再採点を続け、規定の上限か根拠の限界に達したら判断を変える不足事実を一つ具体的に示します。おすすめを一案に絞り、保留ならその旨を明記します。公開・送信はしません。
+3. 最初の型から実際にコードを実行し、使った型の全欄を埋めて一枚ずつ画像で貼ります。推定には理由を添え、未知の欄は未確認と明記します。専用描画の --chat と、必要なら --mobile を使います。印刷用の検査とは別に扱い、未確認を理由に会話用PNGを省きません。
+4. 返答は判定、理由、点数を添えた改善案、記入済みの画像、次にこちらで作れるものに絞ります。実例は短い出典名から開けるようにします。版番号、連鎖名、URLの文字列、作業記録を出しません。判定は普通の文字で書き、空欄の表は使いません。次の制作はこちらで引き受け、本人しか持たない事実・素材・許可だけ必要に応じて求めます。
+
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
@@ -75,6 +183,141 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perce
 Your AI checks the material before suggesting anything. On a new consultation it gives useful help and asks which problem to solve only if you have left it open. You can reply in your own words or let it choose. No business name or location is required. If you already answered, are continuing a project or need urgent help, the work proceeds directly.
 
 If the instructions cannot be opened, paste [the English edition](./SKILL.en.md) or [the Japanese edition](./SKILL.md) into chat. The [procedure list](./SKILL_LINKS.md) helps find individual stages. For a review, provide the links to both revisions and use those versions throughout.
+
+## 公開・送信前の原稿を点検するとき
+
+原稿がすでにあるときは、次の文章の末尾に原稿と確認済みの事実を添えて使えます。検証中は各リンクの main を、それぞれ指定した版に置き換えてください。
+
+```
+AID-Marketerで公開・送信前の原稿を点検してください。次の手順を直接開き、参照先は同じ版を使います。過去の会話や記憶は使わず、公開・送信・外部変更は禁止です。
+
+実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
+ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
+制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+最初に、実例を探し始める前に、戦略・ブランド・認識の流れの記入済みシートを別々に作り、この会話でPythonを実行して一枚ずつ開き、返信用の画像行を確保します。実例がまだなくても present_foundations だけで表示できます。取得できない場合は同じ欄をPythonで描き、IPython.display で表示します。実例の画像がPythonに渡らない場合は、チャットの画像表示機能で出典と一致する実物を一つの比較欄にまとめ、各実物とリンクを照合します。無関係な画像で代用しません。実例が不足しても作成したシートは必ず返信に貼ります。
+最初の選択の返答を作る前に、必ずこのチャットのPythonを実行します。記入済みの戦略・ブランドなどのPNGと、開いた実例の出典つき画像を並べた比較ボードを一枚ずつ表示してください。実例は出典の分かる実物のプレビューを使い、転載できないときは表示できる別の実例を探します。選択を待つ回でも省略しません。実行手順にある present_board で実ファイルと画像行を照合し、見出しだけの一覧で選ばせません。内部の検査や進捗の説明は省きます。
+戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
+テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
+通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
+選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
+文章そのものを選ぶときは、開いて読んだ実物の本文が原資料です。画像が得られない場合は引用可能な短い原文を照合し、著者・出典・原文抜粋（再組版）と明記して、比較用の一枚のPNGに各実例を描きます。手順ファイルを取得できなくてもPythonで実行します。要約や別の画像で代用せず、実物の掲載がある資料まで探します。商品の紹介画面や成果だけの報告は原稿の実物に数えません。視覚・書体・配置・動画の判断には実際の画像や映像が必要です。文字は実測で折り返し、高さを伸ばし、欠けた画像は直してから貼ります。比較に使った原文は制作物に移しません。
+検査で直せる問題が見つかったら、そこで返答を終えず、この回で直してやり直します。実例が取れなければ同じ作品の公開原文、発信元の別の掲載先、読者と目的が近い別の実物の順に探し直します。反応不明ならそう記して比較し、選択後は仮案まで作ります。画像の失敗は元の欄から描き直し、実例の選択を勝手に変えません。窓口不明なら誘導だけを外し、3案の制作・再採点を続けます。原稿の弱さを直せる間は構成から作り直します。手順の不足や検査報告は回答に書きません。
+各実例のリンクをもう一度開き、同じ作品の本文・図・反応を照合します。読者と同じ言語・媒体で、ログイン不要で原文と反応を読み直せる発信元を優先します。開けなければ選択前に別の実物を探し直します。反応だけ確認できなければ成果不明とし、別の実績で補いません。
+点検ではこの会話内のPythonで作るたびに各案の全文・6軸・4票・弱点・出典を非公開の配列に追記し、合計と最低点と票を計算します。文章と受付の可否は別々に評価します。全案が文章で落ちたら、読者が何に気づくかを考え直し、異なる発見を持つ新しい全文を作って再計算します。窓口の不明を文章の減点や打ち切りの理由にしません。行動目標の未達は別に残します。点を上げるための読み替えは禁止です。
+選択前は present_board、点検後は scripts.preflight_reply の show_first_reply(record, folder, draft, reply) で最初の返信から比較ボードと全シートを出します。取得できないときも、同じ順に各PNGを開き、文字と四辺を確認し、表示と画像行の両方を出します。白紙・欠け・失敗は該当分だけ元の内容から別名で描き直し、返信前に再表示します。送る文章からツール、採点過程、検査の進捗を除き、判断に影響する不確かさだけを理由に残します。
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+
+最初にコード実行機能を開き、本文を書く前に今回の全シートをPythonで実際に描画してください。戦略、ブランド定義、認識の流れを含め、使った型ごとに元の全欄を埋め、推定には理由を、未知の欄には未確認と記します。専用描画が使えなければ同じ欄を保つ会話用PNGに切り替えます。各PNGをIPython.displayで一枚ずつ開いて確かめ、最終返信にも一枚ずつ独立した画像として貼ります。型名だけ、要約図、ファイルのリンクだけでは未完了です。
+採点の前に、この読者に届いた実物と反応が分かる資料を調べます。原稿が弱ければ、読者が手を止める発見を一つ選び、裏付けのある具体的な内容で切り口も構成も違う約3案を全文で作ります。全案の件名や見出しも注釈を隠して読み、数量・単位・形式・効果・誘導を事実と照合します。根拠のないものは案から外します。
+原文と各案を同じ6軸30点で採点します。27点以上、全軸4点以上、4人中3人以上が肯定、否定なし、他の必須検査も満たすまで、規定の範囲で再制作・再採点します。初回で全案不合格なら、直せる弱点を今直して再採点します。保留なら判断を変える不足事実を一つ示します。
+返答は判定、理由、点数と判定を添えた改善案とおすすめ一つ、記入済み画像、次にそちらで作るものだけです。模擬評価と実測は区別し、版、連鎖、ログ、生のURL、空欄の表を出しません。本人しか持たないものだけ必要なら求めてください。
+画像は最終返信にも実ファイルを添付します。ChatGPTでは各PNGを /mnt/data 直下に今回固有の英数字名で保存し、利用者に見えるPythonで1枚ずつ display(Image(data=path.read_bytes(), format="png", embed=True)) を実行します。次に同じPythonで print(f"![{label}](sandbox:{path.as_posix()})") を実行し、出力された画像行を一字も変えず、前後に空行を入れて返信に移します。パスやラベルを手で書き直さず、通常のリンクやコード枠にしません。画像を含む返信を出す前に、画像行の数と実ファイルの数を照合します。作業手順・検査報告は返答に入れません。
+最終確認は本人が読む返信そのものに対して行います。画像記法がコピー時にラベルだけに変わる場合もあるため、上の式がどう見えても各実ファイルから必ず次の式で画像行を作ります。
+実例として選べるのは、原文と掲載・配信の事実をともに確認できた作品だけです。解説中の例文は外し、確認済みの実物から構成を選び直して、影響する案だけ再制作します。反応が不明な場合と、実際に使われたか不明な場合を区別します。
+実例のおすすめと完成案のおすすめは別です。点検では先に推す案を決めず、最後の全案を採点してから選びます。専用検査を取得できない場合も、下の関数をこの会話のPythonで各案に実行します。checksは対象となる文章・読者・媒体等の各6軸、groupsは必要な各組の4票（肯定y、保留m、否定n）。実例との対応、裏付け、発見を含め文章の必須条件がすべて通った場合だけverifiedをTrueにします。
+def can_recommend(checks, groups, verified):
+    return bool(verified is True and checks and groups
+                and all(len(a) == 6 and all(type(x) is int and 4 <= x <= 5 for x in a)
+                        and sum(a) >= 27 for a in checks)
+                and all(len(g) == 4 and g.count("y") >= 3 and set(g) <= {"y", "m"} for g in groups))
+Trueの中からだけ一つ推します。合計が高くても1軸でも4未満なら推しません。全滅なら失敗した軸に戻り、別の切り口で全文を書き直して再採点します。事実の不足だけが残ったときは不足を示し、合格案を装いません。本文の合格と実際の行動・公開の可否は別に判定します。各案には点数と判定を一度だけ添え、同じ結果の表を重ねません。
+比較画像の出典欄にはURLを書かず、出典名を記し、画像のすぐ下に同じ名前のリンクを置きます。原文を再確認できなければ、選ぶ前に開ける別の実物に替えます。
+専用コードを取得できず直接描画するときも、初回の添付から次を実行します。sourceに元のPNGのパス、labelに画像名を入れ、確認や選択の前に、画像ごとに一度だけ下の処理で会話用ファイルを作ります。選択済みの画像や専用の検査対象は差し替えません。画像は本文中の独立した段落に置き、文案の編集枠に入れません。保存先は実際の添付先に合わせます。失敗時もほかの画像を続け、失敗分は元の欄から直して再実行します。
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
+print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
+比較ボードと記入済みの各シートに、感嘆符・角括弧・丸括弧内の実ファイルのパスがそろった画像行を一つずつ入れます。各行は空行で囲みます。見出しだけになっていれば直してから返します。点数と判定は各案に一度ずつ添え、採点表は重ねません。制作に使う実例は実際に世に出た作品に限り、解説用の例文は選択や制作に混ぜません。回答には描画環境・検査の実施状況・作業の説明を一行も加えません。
+```
+
+## チャットで画像の作成から始める点検用の入口
+
+Pythonと検索が使えるチャットに下の文章を貼り、末尾に原稿と事実を足してください。実例の選択を任せる場合はその旨も添えます。通常の選択と公開の許可は別です。
+
+```
+公開前の原稿を改善してください。下記の原稿と事実を使い、まずこのチャットのPythonで、戦略・ブランド定義・認識の流れの記入済みPNGを作って1枚ずつ表示してください。仮説には理由を添え、不明な欄も残します。続いてWeb検索で、この読者に届いた実物を調べ、原文を開き直して確認します。反応の根拠か成果不明の表示、出典リンク、取り入れる構成とブランドに合う理由を実物画像付きの比較ボード1枚にまとめて表示してください。言葉の比較には出典つきの短い原文抜粋を画像にできます。
+原文の判定とおすすめを添え、まとめて一度だけ選択を聞きます。任されたときと無人実行ではおすすめを使うと伝え、今の返答で改善案まで作り切ってください。選択後は実例の仕組みを生かし、原文を写さず、切り口の違う3案を全文で作ります。根拠のない主張はこの商品の具体的な事実で置き換え、受付と窓口の裏付けがない誘導だけを外します。原文と全案を同じ6軸30点で採点し、各軸4以上、合計27以上、模擬読者4人のうち3人以上が肯定し否定なしで他の必須条件も通るまで、弱点から作り直して再採点します。上げられないときは判断を変える不足事実を一つ示します。
+手順は次の指定版に従います。取得や描画が失敗したら、その場で公開元の別の掲載先や直接のPython描画を試して作業を続けます。
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+最後に必ずPythonで各画像をIPython.displayで開き、次の式で作った各画像行を空行で囲んでそのまま返信に貼ってください。
+実例として選べるのは、原文と掲載・配信の事実をともに確認できた作品だけです。解説中の例文は外し、確認済みの実物から構成を選び直して、影響する案だけ再制作します。反応が不明な場合と、実際に使われたか不明な場合を区別します。
+実例のおすすめと完成案のおすすめは別です。点検では先に推す案を決めず、最後の全案を採点してから選びます。専用検査を取得できない場合も、下の関数をこの会話のPythonで各案に実行します。checksは対象となる文章・読者・媒体等の各6軸、groupsは必要な各組の4票（肯定y、保留m、否定n）。実例との対応、裏付け、発見を含め文章の必須条件がすべて通った場合だけverifiedをTrueにします。
+def can_recommend(checks, groups, verified):
+    return bool(verified is True and checks and groups
+                and all(len(a) == 6 and all(type(x) is int and 4 <= x <= 5 for x in a)
+                        and sum(a) >= 27 for a in checks)
+                and all(len(g) == 4 and g.count("y") >= 3 and set(g) <= {"y", "m"} for g in groups))
+Trueの中からだけ一つ推します。合計が高くても1軸でも4未満なら推しません。全滅なら失敗した軸に戻り、別の切り口で全文を書き直して再採点します。事実の不足だけが残ったときは不足を示し、合格案を装いません。本文の合格と実際の行動・公開の可否は別に判定します。各案には点数と判定を一度だけ添え、同じ結果の表を重ねません。
+比較画像の出典欄にはURLを書かず、出典名を記し、画像のすぐ下に同じ名前のリンクを置きます。原文を再確認できなければ、選ぶ前に開ける別の実物に替えます。
+専用コードを取得できず直接描画するときも、初回の添付から次を実行します。sourceに元のPNGのパス、labelに画像名を入れ、確認や選択の前に、画像ごとに一度だけ下の処理で会話用ファイルを作ります。選択済みの画像や専用の検査対象は差し替えません。画像は本文中の独立した段落に置き、文案の編集枠に入れません。保存先は実際の添付先に合わせます。失敗時もほかの画像を続け、失敗分は元の欄から直して再実行します。
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
+print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
+返信は判定、理由と実例、おすすめを含む各案の全文・点数・判定・使った実例、記入済みの画像、次にあなたが作るものだけ。点数は模擬評価と明記します。検査状況やログは省きます。公開・送信は禁止です。
+```
+
+## Start a review with the filled pictures
+
+Use this in a chat with Python and search. Append the draft and facts. Say explicitly if you want the assistant to choose the references. Publication stays separate.
+
+```
+Review the draft below before release. Start by running Python in this chat. Fill the strategy, brand definition and perception flow, and display a separate PNG for each. Mark estimates with their basis and leave unknowns visible. Search the web for successful work with these readers, reopen each original and make one illustrated choice board showing the works, named links, observed outcomes or unknowns, what to borrow and why it fits. For verbal choices you can show short attributed excerpts as a picture.
+Include the original verdict, recommend one direction and ask once for the whole stage. Wait unless delegated or unattended. In those two cases disclose the choice and finish the drafts in this reply. After selection, build three distinct full alternatives from the chosen mechanisms without copying the originals. Replace unsupported promises with specific verified facts about this offer. Omit any invitation lacking both confirmed availability and a destination. Apply the same six dimensions out of 30 to the original and all alternatives. Rebuild and rescore on the actual weaknesses until one reaches 27, all dimensions at least 4, three or more of four simulated readers positive, none negative and all other required checks clear. If further progress needs a fact, identify it.
+Use the procedure at these revisions. If a source or renderer fails, try a different original publication or direct Python rendering in this turn.
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+Open each saved image with IPython.display and include the exact image lines in separate paragraphs using this expression.
+Admit an example only if you inspected the original and verified its actual use or publication as that work. Exclude illustrative samples. Reselect from genuine works and rebuild affected options. Unknown response is different from unverified use.
+Choose the source and the finished recommendation separately. In a review, score the whole last batch before picking. If the dedicated checker is unavailable, run this Python function in chat for each option. Pass all applicable sets of six axes for writing, readers and channel in checks, and each required group of four votes in groups (y yes, m undecided, n no). Set verified to True only when all mandatory writing checks including provenance, factual support and discovery pass.
+def can_recommend(checks, groups, verified):
+    return bool(verified is True and checks and groups
+                and all(len(a) == 6 and all(type(x) is int and 4 <= x <= 5 for x in a)
+                        and sum(a) >= 27 for a in checks)
+                and all(len(g) == 4 and g.count("y") >= 3 and set(g) <= {"y", "m"} for g in groups))
+Recommend one only among True results. No total compensates for a single axis below four. If none qualify, rebuild the full texts from a new angle targeting the failed axis and rescore. If only missing evidence remains, identify it without claiming a pass. Check actual action and publication separately. Give each score and judgment once without a duplicate table.
+Use source names on the board and matching named links just below it. Replace any original you cannot reopen with another inspected work before selection.
+When drawing directly without the dedicated scripts, prepare each chat attachment on the first turn. Set source to the original PNG path and label to its name. Run this once per picture before verification or choice. Never replace a checked or selected file. Keep images in separate paragraphs outside editable drafts. Use the actual attachment directory. Continue with other pages on failure and retry affected pages from their fields.
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
+print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
+Show only verdict, reasons with examples, complete alternatives with one recommendation, simulated scores, judgments and source mapping, filled images and what you will make next. No process reports, publishing or sending.
+```
 
 ## What you get back
 
