@@ -4,7 +4,7 @@ That is the problem this repository solves.
 
 ## What this is
 
-AID-Marketer is the front door for people who have something to sell or to make known and were never trained in marketing: a maker selling online, someone who offers a service, a company that sells to other companies, someone who built an app, a shop, someone about to start, a small nonprofit, or an employee suddenly put in charge of marketing. Its job, in one line: it looks at what you already have, finds the marketing step you are missing, runs the one proven skill that fills it, and explains the answer in plain words you can act on.
+AID-Marketer is the front door for people who have something to sell or to make known and were never trained in marketing: a maker selling online, someone who offers a service, a company that sells to other companies, someone who built an app, a shop, someone about to start, a small nonprofit, or an employee suddenly put in charge of marketing. Its job, in one line: it looks at what you already have, finds the marketing step you are missing, runs the matching chain, and explains the answer in plain words you can act on.
 
 AID-Marketer does not start with jargon, a template, or a lecture. It starts with whatever you already have: a name, a website, a photo, a flyer or one sentence. Your product doesn't have to be online.
 
@@ -32,22 +32,15 @@ https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 私の商品か会社（名前、ホームページ、写真、ひとこと。どれか1つ）：
 ```
 
-Your AI looks you up first. Its first reply says in three lines what it understood, hands you one thing you can use right away, and asks one question you can answer with a letter.
+Your AI checks the material before suggesting anything. On a new consultation it gives useful help and asks which problem to solve, even if you included a goal. You can reply in your own words or let it choose. No business name or location is required. If you already answered, are continuing a project or need urgent help, the work proceeds directly.
 
-If your AI can't open the page, open [SKILL.en.md](./SKILL.en.md) (日本語は [SKILL.md](./SKILL.md)) yourself, copy all of the text and paste it into the chat. When a later step needs one of the proven skills, your AI opens it by its [address](./SKILL_LINKS.md), or gives you one link to copy from.
+If the instructions cannot be opened, paste [the English edition](./SKILL.en.md) or [the Japanese edition](./SKILL.md) into chat. The [procedure list](./SKILL_LINKS.md) helps find individual stages. For a review, provide the links to both revisions and use those versions throughout.
 
 ## What you get back
 
-After the first reply, every answer comes in plain words:
+Your AI researches missing information, builds any missing earlier drafts and continues through the requested result. It explains the decision, evidence, alternatives, next steps and how to tell the people involved. It keeps assumptions separate from verified features and approvals. Publishing, sending, spending and irreversible actions need explicit authority and applicable consent.
 
-- The conclusion
-- Why it is so
-- What to do next, up to three things for this week
-- How to explain it to the people around you: the people you work with, your family, or your boss
-
-When one step is done, AID-Marketer asks what is next and runs the next proven skill, for as long as you need it.
-
-For a chain, the problem question starts new work. Intermediate results pass straight to the next stage. Look for the filled framework pictures in chat, why the decisions were made and what was ruled out. Where pictures cannot be shown, the reply identifies the substitute. At the end, choose a suggested output or describe another in your own words. The next step reuses the work already approved.
+Every framework used should appear as a filled, readable image in the chat. A file or link alone leaves image delivery incomplete. If a picture cannot be displayed, the reply should name it and give its fields and reasons. Once the work is delivered, choose a recommended output or ask for another in your own words.
 
 ## Version and updates
 

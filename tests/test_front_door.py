@@ -66,6 +66,39 @@ class FrontDoorTest(unittest.TestCase):
             self.assertEqual(set(folders), {"JE", "EN"}, job)
             self.assertNotEqual(folders["JE"], folders["EN"], job)
 
+    def test_opening_and_sheet_delivery_survive_copy(self):
+        english = (ROOT / "SKILL.en.md").read_text(encoding="utf-8")
+        japanese = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        for page, question, required in (
+            (english, "What problem do you want to solve?",
+             ("already answered", "urgent", "Do not ask for identity", "Never infer capabilities",
+              "about 16", "about 3 taglines", "about 3 visual directions", "explicit authority")),
+            (japanese, "解決したい困りごとは何ですか",
+             ("すでに答えた", "緊急時", "機能を推測しません", "約16案", "約3案", "明示の許可")),
+            (FirstRun().text, "解決したい困りごとは何ですか",
+             ("回答済み", "緊急時", "機能を推測しません", "約16案", "約3案", "明示の許可")),
+        ):
+            with self.subTest(question=question, length=len(page)):
+                instructions = re.split(r"^(?:版|Version):", page, flags=re.M)[0]
+                self.assertEqual(instructions.count(question), 1)
+                for term in (*required, "PNG", "HTML", "A4",
+                             "python3 scripts/render_chat_sheet.py sheet.json sheet.png"):
+                    self.assertIn(term, page)
+                for obsolete in ("five or six frameworks", "五つか六つ", "ask for the town",
+                                 "Between skills you stop", "スキルの合間では必ず止まって",
+                                 "japanese-x-channel", "x-hook-and-post-scorer-ja"):
+                    self.assertNotIn(obsolete, page)
+
+    def test_render_instructions_match_across_editions(self):
+        for name in ("SKILL.md", "SKILL.en.md"):
+            page = (ROOT / name).read_text(encoding="utf-8")
+            for skill in ("brand-holotype", "perception-flow"):
+                self.assertIn("python3 skills/" + skill + "/template/render_sheet.py", page)
+            self.assertIn(LIBRARY + "main/scripts/render_chat_sheet.py", page)
+            for key in ("title", "fields", "source", "reason", "rejected", "impact"):
+                self.assertIn(f"`{key}`", page)
+            self.assertRegex(page, r"!\[[^\]]+\]\(sandbox:/mnt/data/sheet\.png\)")
+
     @unittest.skipUnless(shutil.which("node"), "Node is needed to exercise the copy handler")
     def test_copy_result_matches_actual_write(self):
         page = FirstRun()
