@@ -91,7 +91,7 @@ Don't start from your own ideas. First find and read posts, articles, accounts, 
 4. **Borrow the reason, never the words.** No sentence, title, example, number or picture of theirs. From one example take at most three of the five parts (problem, opening, order, form, takeaway).
 5. When another stage makes a line, a name, a page or an ad, open what worked first in the same way.
 
-### Make the titles from a bank of finds (content and campaigns; start before the strategy sheets)
+### Make the titles from a bank of finds (content and campaigns; start before the strategy sheets) When approved sheets already exist, keep them, add only the bank and go on.
 
 The order is: collect the bank, write titles from it, then pick and order. Never the reverse: do not decide what to teach and then look for an example.
 
