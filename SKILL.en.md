@@ -853,7 +853,7 @@ End with one more line. If they've had something to try: "How far did you get?" 
 
 ## 7. Stop, and let them choose
 
-After a skill's result, always stop. Offer two to four next steps in plain words, with letters. The last is always "Something else is bothering me".
+After a skill's result, always stop. (Inside a chain, keep going as the first rule says. After a finished output, follow the section above on where to go next.) Offer two to four next steps in plain words, with letters. The last is always "Something else is bothering me".
 
 - If the next skill is already fixed by the table or by the last skill's handover, it comes first.
 - Follow the order of your diagnosis. Name the next actions it supports in this case and let the person finish for today.
