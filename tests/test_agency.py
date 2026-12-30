@@ -1,0 +1,15 @@
+import unittest
+from test_front_door import FirstRun, ROOT, LIBRARY
+
+
+class AgencyEntry(unittest.TestCase):
+    def test_all_paste_routes_choose_work_not_sources(self):
+        md = (ROOT / "README.md").read_text()
+        prompts = md.split("## How to use it", 1)[1].split("## What you get back", 1)[0].split("```")[1::2]
+        self.assertEqual(len(prompts), 6)
+        for text in prompts + [FirstRun().text, (ROOT/"SKILL.md").read_text(), (ROOT/"SKILL.en.md").read_text()]:
+            with self.subTest(surface=text[:24]):
+                self.assertIn(LIBRARY+"main/docs/ad-production.md", text)
+                self.assertIn(LIBRARY+"main/docs/creative-decisions.md", text)
+                self.assertTrue("完成案の選択" in text or "finished alternatives" in text or "実例の選択は聞きません" in text)
+                self.assertTrue("未承認" in text or "unapproved" in text)

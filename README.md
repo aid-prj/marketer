@@ -16,6 +16,10 @@ Copy this into the AI you already use, add your product or business on the last 
 
 ```
 Follow this page and help me with my marketing.
+Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
+Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 If you can't open the page, just say "I can't open it."
 
@@ -99,6 +103,10 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 
 ```
 このページのとおりに、私のマーケティングを手伝ってください。
+最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+実物画像と成果不明の区別を一枚の比較ボードで示し、対話中は完成案の選択を待って本制作へ進みます。無人実行は推奨案で続け、根拠のないものは未完了とします。広告制作は資料がなくても次の制作手順に直行します。戦略、ブランド定義、認識の流れの不足は仮案を描き、承認待ちにせず進めます。全判断で実物と数値を開いてから完成案を約3案（名前は約16案をロゴで1枚）作り、各案に出典と数字、または未実証の理由を添えます。選択後は実ファイルを作り、開いて弱点を直し再検査します。有料なら総額を示して事前に一度だけ許可を求めます。生成不可なら順番どおりに使える指示全文とファイル未作成の事実を渡します。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
 
@@ -190,6 +198,10 @@ If the instructions cannot be opened, paste [the English edition](./SKILL.en.md)
 
 ```
 AID-Marketerで公開・送信前の原稿を点検してください。次の手順を直接開き、参照先は同じ版を使います。過去の会話や記憶は使わず、公開・送信・外部変更は禁止です。
+最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+実物画像と成果不明の区別を一枚の比較ボードで示し、対話中は完成案の選択を待って本制作へ進みます。無人実行は推奨案で続け、根拠のないものは未完了とします。広告制作は資料がなくても次の制作手順に直行します。戦略、ブランド定義、認識の流れの不足は仮案を描き、承認待ちにせず進めます。全判断で実物と数値を開いてから完成案を約3案（名前は約16案をロゴで1枚）作り、各案に出典と数字、または未実証の理由を添えます。選択後は実ファイルを作り、開いて弱点を直し再検査します。有料なら総額を示して事前に一度だけ許可を求めます。生成不可なら順番どおりに使える指示全文とファイル未作成の事実を渡します。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 
 実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
 ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
@@ -249,6 +261,10 @@ Pythonと検索が使えるチャットに下の文章を貼り、末尾に原�
 
 ```
 公開前の原稿を改善してください。下記の原稿と事実を使い、まずこのチャットのPythonで、戦略・ブランド定義・認識の流れの記入済みPNGを作って1枚ずつ表示してください。仮説には理由を添え、不明な欄も残します。続いてWeb検索で、この読者に届いた実物を調べ、原文を開き直して確認します。反応の根拠か成果不明の表示、出典リンク、取り入れる構成とブランドに合う理由を実物画像付きの比較ボード1枚にまとめて表示してください。言葉の比較には出典つきの短い原文抜粋を画像にできます。
+最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+実物画像と成果不明の区別を一枚の比較ボードで示し、対話中は完成案の選択を待って本制作へ進みます。無人実行は推奨案で続け、根拠のないものは未完了とします。広告制作は資料がなくても次の制作手順に直行します。戦略、ブランド定義、認識の流れの不足は仮案を描き、承認待ちにせず進めます。全判断で実物と数値を開いてから完成案を約3案（名前は約16案をロゴで1枚）作り、各案に出典と数字、または未実証の理由を添えます。選択後は実ファイルを作り、開いて弱点を直し再検査します。有料なら総額を示して事前に一度だけ許可を求めます。生成不可なら順番どおりに使える指示全文とファイル未作成の事実を渡します。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 原文の判定とおすすめを添え、まとめて一度だけ選択を聞きます。任されたときと無人実行ではおすすめを使うと伝え、今の返答で改善案まで作り切ってください。選択後は実例の仕組みを生かし、原文を写さず、切り口の違う3案を全文で作ります。根拠のない主張はこの商品の具体的な事実で置き換え、受付と窓口の裏付けがない誘導だけを外します。原文と全案を同じ6軸30点で採点し、各軸4以上、合計27以上、模擬読者4人のうち3人以上が肯定し否定なしで他の必須条件も通るまで、弱点から作り直して再採点します。上げられないときは判断を変える不足事実を一つ示します。
 手順は次の指定版に従います。取得や描画が失敗したら、その場で公開元の別の掲載先や直接のPython描画を試して作業を続けます。
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
@@ -287,6 +303,10 @@ Use this in a chat with Python and search. Append the draft and facts. Say expli
 
 ```
 Review the draft below before release. Start by running Python in this chat. Fill the strategy, brand definition and perception flow, and display a separate PNG for each. Mark estimates with their basis and leave unknowns visible. Search the web for successful work with these readers, reopen each original and make one illustrated choice board showing the works, named links, observed outcomes or unknowns, what to borrow and why it fits. For verbal choices you can show short attributed excerpts as a picture.
+Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
+Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 Include the original verdict, recommend one direction and ask once for the whole stage. Wait unless delegated or unattended. In those two cases disclose the choice and finish the drafts in this reply. After selection, build three distinct full alternatives from the chosen mechanisms without copying the originals. Replace unsupported promises with specific verified facts about this offer. Omit any invitation lacking both confirmed availability and a destination. Apply the same six dimensions out of 30 to the original and all alternatives. Rebuild and rescore on the actual weaknesses until one reaches 27, all dimensions at least 4, three or more of four simulated readers positive, none negative and all other required checks clear. If further progress needs a fact, identify it.
 Use the procedure at these revisions. If a source or renderer fails, try a different original publication or direct Python rendering in this turn.
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
@@ -317,6 +337,20 @@ with PILImage.open(path) as saved:
 display(InlineImage(data=path.read_bytes(), format="png", embed=True))
 print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 Show only verdict, reasons with examples, complete alternatives with one recommendation, simulated scores, judgments and source mapping, filled images and what you will make next. No process reports, publishing or sending.
+```
+
+## 広告ファイルの制作と公開前の点検
+
+検索とコード実行が使えるチャットに、次の文章と依頼を一緒に入れます。版を指定する場合は参照先もそろえます。
+
+```
+AID-Marketerとして次の依頼を実行してください。以下を優先します。広告を作る依頼は資料なしでも制作へ進みます。最初に戦略、ブランド定義、認識の流れを不足は推定・不明として仮作成し、Pythonで記入済みPNGを作ります。次に対象に合う実物と成果の原典をWebで開きます。全ての制作判断で共通基準を適用し、実例3件・2ブランドに届かなければ未実証と示して続行します。実例や戦術はあなたが選びます。実例の構成・仕組み・強弱から独自の完成案を約3案作り、各案に番号付きの出典、数値または不明、応用点を添えます。実例の選択は聞きません。完成案をまとめて推奨理由とともに一度だけ選んでもらいます。無人実行なら推奨案を未承認のまま制作してください。
+広告は選択後に実際にファイルを作ってください。動画は絵コンテ、出演と声、場所、カットごとの指示、生成、編集まで。費用は総額を示し事前許可が必要です。追加費用のない動画制作ならPythonとFFmpegでも実物のMP4を作れます。書き出したファイルを開き、物語、ブランド、主張、画面文字、音を確かめ、弱点を直し再検査して添付し、最終承認を求めます。生成できなければ順番に貼れる指示を完成させ、ファイル未作成と伝えます。
+原稿点検は実例を確認してから原文と全案を同じ6軸30点で採点。根拠のない主張を商品の具体的な事実に替えます。全軸4以上・計27以上・模擬読者4人の肯定3以上かつ否定なし、他の必須条件も通った案だけを推します。直せる間は構成から再制作・再採点し、不足事実だけが残ったら明示します。
+回答は判定と短い理由、出典つきの完成案、記入済みシートと実例比較画像、次にあなたが作るものに絞ります。今回の各PNGをIPython.displayで開き、実ファイルから生成した画像行を本文に一枚ずつ空行で囲んで貼ります。手順の番号・ログ・生のURL・空欄の表は出しません。未確認の機能や誘導は禁止。公開・送信・課金は禁止。
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 ```
 
 ## What you get back
