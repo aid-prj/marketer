@@ -27,6 +27,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evi
 
 For any pre-release draft review, open the following rebuild procedure at the selected library revision first. Research comparable live work and verify audience response before scoring.
 Before composing a review response, invoke the code tool now. Run render_and_display from the opening of run-evidence.md in this chat's Python environment on the first real filled sheet, then each in turn. Embed each PNG. Summary diagrams and inventories do not count.
+Attach the saved PNGs to the final reply too. On ChatGPT with a sandbox attachment folder, save each under /mnt/data with a fresh alphanumeric stem. In a user-visible notebook, emit each inspected file with display(Image(data=path.read_bytes(), format="png", embed=True)). From that same path, use print(f"![{label}](sandbox:{path.as_posix()})") and copy each returned line unchanged into its own paragraph with blank lines around it. Use the checked labels, no manual edits, links or fences. Match the number of lines with the actual pages. Keep delivery procedure and validation logs private.
 Separate release blockers from fixable writing. If the first set all fail and writing can improve, do the second rebuild and rescore now even when placement or an action route is unknown. Put a plain verdict and total beside each final text. Omit progress reports. On hold include one decisive missing fact in the reasons.
 Read every title and subject without its caveats. Replace unsupported quantities, units, formats and outcomes inside each option and rescore before showing it.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
@@ -69,6 +70,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evi
 
 公開・配信・送信前の原稿点検は、媒体を問わず、まず下の再制作手順を同じ指定版で開きます。依頼に問題が書かれていれば再質問しません。採点前に、同じ読者に届いた実物と反応の根拠を調べます。
 点検では、最初の返信を書き始める前にコード実行機能を起動します。画像生成機能は不要です。run-evidence.md 冒頭の render_and_display をこの会話の Python で使い、最初の型から実際の欄を埋めた PNG を一枚ずつ出力し、本文にも貼ります。図の要約、型名や点数の一覧で代用しません。
+画像は最終返信にも実ファイルを添付します。ChatGPTでは各PNGを /mnt/data 直下に今回固有の英数字名で保存し、利用者に見えるPythonで1枚ずつ display(Image(data=path.read_bytes(), format="png", embed=True)) を実行します。次に同じPythonで print(f"![{label}](sandbox:{path.as_posix()})") を実行し、出力された画像行を一字も変えず、前後に空行を入れて返信に移します。パスやラベルを手で書き直さず、通常のリンクやコード枠にしません。画像を含む返信を出す前に、画像行の数と実ファイルの数を照合します。作業手順・検査報告は返答に入れません。
 公開を止める条件と文章を直せる余地を分けます。初回の全案が不合格で文章に直せる点があれば、媒体や窓口が未確認でも、この返答の前に二回目の再制作と再採点を実行します。最後の各案のそばに点数と判定を普通の文字で置きます。途中経過の報告は省き、保留なら判断を変える事実を一つだけ理由に含めます。
 各案の見出しや件名も一行ずつ、注釈を隠して照合します。数量・単位・形式・成果を勝手に補いません。裏付けのない語はその場で置き換えて再採点し、未確認のまま案に残しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
@@ -114,6 +116,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflig
 採点の前に、この読者に届いた実物と反応が分かる資料を調べます。原稿が弱ければ、読者が手を止める発見を一つ選び、裏付けのある具体的な内容で切り口も構成も違う約3案を全文で作ります。全案の件名や見出しも注釈を隠して読み、数量・単位・形式・効果・誘導を事実と照合します。根拠のないものは案から外します。
 原文と各案を同じ6軸30点で採点します。27点以上、全軸4点以上、4人中3人以上が肯定、否定なし、他の必須検査も満たすまで、規定の範囲で再制作・再採点します。初回で全案不合格なら、直せる弱点を今直して再採点します。保留なら判断を変える不足事実を一つ示します。
 返答は判定、理由、点数と判定を添えた改善案とおすすめ一つ、記入済み画像、次にそちらで作るものだけです。模擬評価と実測は区別し、版、連鎖、ログ、生のURL、空欄の表を出しません。本人しか持たないものだけ必要なら求めてください。
+画像は最終返信にも実ファイルを添付します。ChatGPTでは各PNGを /mnt/data 直下に今回固有の英数字名で保存し、利用者に見えるPythonで1枚ずつ display(Image(data=path.read_bytes(), format="png", embed=True)) を実行します。次に同じPythonで print(f"![{label}](sandbox:{path.as_posix()})") を実行し、出力された画像行を一字も変えず、前後に空行を入れて返信に移します。パスやラベルを手で書き直さず、通常のリンクやコード枠にしません。画像を含む返信を出す前に、画像行の数と実ファイルの数を照合します。作業手順・検査報告は返答に入れません。
 ```
 
 ## What you get back
