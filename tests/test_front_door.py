@@ -170,6 +170,7 @@ class FrontDoorTest(unittest.TestCase):
         for prompt in (*starts, FirstRun().text):
             self.assertLess(prompt.index("strategic-syntax-model/"), prompt.index("ficc-strategy-quadrant/"))
             self.assertLess(prompt.index("brand-holotype/"), prompt.index("perception-flow/"))
+            self.assertIn("--draft draft.md", prompt)
             self.assertIn("display_sheet(path)", prompt)
             self.assertIn("embed=True", prompt)
             self.assertTrue("回答済みです" in prompt or "counts as answered" in prompt)

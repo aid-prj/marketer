@@ -33,6 +33,8 @@ List the frameworks for this reply before drafting. For customer copy with a bus
 
 From the first output, use the Python tool whose results are visible to the user. With IPython.display.Image and display, show each filled PNG directly in the chat. Embed each picture in the reply as well. Repeat this on recovery. An internal preview cannot confirm delivery.
 
+Save the requested output when asking the problem question. The answer itself means continue drafting now. Run the renderer and return the actual draft in this response. Never end with a plan or status alone, even if pictures fail. Claim display only when the image is confirmed visible in the reply. For copy, check the claims and include --draft draft.md with the images. This grants no permission to act externally.
+
 Before giving the draft, run display_sheet(path) for each PNG in a user-visible Python notebook. A filename alone leaves delivery open. If the helper is unavailable, import Path from pathlib and Image and display from IPython.display. Run display(Image(data=Path(path).read_bytes(), format="png", embed=True)) in that notebook.
 
 Give each picture its own paragraph with blank lines around it. If only a label appears, follow “Recover a missing picture” in run-evidence.md. Add space outside the affected sheet, preserve every original pixel and save under a fresh name. Reattach it and check initial display and recovery separately.

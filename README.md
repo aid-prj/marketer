@@ -33,6 +33,8 @@ If the runtime cannot reach GitHub, start the answer turn by running the Offline
 
 From the first output, use the Python tool whose results are visible to the user. With IPython.display.Image and display, show each filled PNG directly in the chat. Embed each picture in the reply as well. Repeat this on recovery. An internal preview cannot confirm delivery.
 
+Save the requested output when asking the problem question. The answer itself means continue drafting now. Run the renderer and return the actual draft in this response. Never end with a plan or status alone, even if pictures fail. Claim display only when the image is confirmed visible in the reply. For copy, check the claims and include --draft draft.md with the images. This grants no permission to act externally.
+
 Before giving the draft, run display_sheet(path) for each PNG in a user-visible Python notebook. A filename alone leaves delivery open. If the helper is unavailable, import Path from pathlib and Image and display from IPython.display. Run display(Image(data=Path(path).read_bytes(), format="png", embed=True)) in that notebook.
 
 Give each picture its own paragraph with blank lines around it. If only a label appears, follow “Recover a missing picture” in run-evidence.md. Add space outside the affected sheet, preserve every original pixel and save under a fresh name. Reattach it and check initial display and recovery separately.
@@ -60,6 +62,8 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perce
 実行先からGitHubにつながらない場合は、回答後の最初の作業として、読み込んだ run-evidence.md の「Offline PNG renderer」をPythonで実行してください。日本語フォントで型ごとに全欄を埋めた会話用PNGを作り、表示して確認し、各画像を返答に埋め込んでから文案を示してください。専用A4の検証は別に扱います。
 
 最初の出力から、利用者に結果が見えるPythonの実行機能で、IPython.display.Image と display を使って記入済みのPNGをこの会話に直接表示してください。返信にも各画像を埋め込みます。再表示でも同じ手順を使い、内部での確認だけで表示済みとしません。
+
+困りごとを聞く時点で、頼まれた成果物を控えます。回答を受け取ったら「先へ進んで」も同時に頼まれたものとして、すぐに描画を実行し、同じ返答に依頼の下書きそのものを入れます。画像が未完でも方針や進捗だけで終えません。回答本文で画像が見えることを確認できるまでは「表示済み」と言いません。文案は根拠を照合してから --draft draft.md で画像と一緒に出力します。外部への実行は許可されません。
 
 下書きを出す前に、今回のPNGを利用者に見えるPythonで一枚ずつ display_sheet(path) に渡します。画像名の表示だけでは未完了です。関数が読めない場合は、pathlib の Path と IPython.display の Image、display を読み込み、同じ場所で display(Image(data=Path(path).read_bytes(), format="png", embed=True)) を使います。
 
