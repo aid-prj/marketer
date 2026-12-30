@@ -1,5 +1,5 @@
 ---
-name: marketing-reality-check
+name: marketing-proposal-reality-check
 description: Stress-test a marketing strategy, launch pitch, or founder deck before committing money, reputation, or team time. Check real alternatives, who decides and pays, why each would switch, and whether the offer can reach customers repeatedly. Use for go/no-go reviews, competitive positioning audits, and challenging a supposed blue ocean; not for routine copy edits or writing a campaign from scratch.
 ---
 # Marketing Reality Check

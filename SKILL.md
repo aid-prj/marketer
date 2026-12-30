@@ -45,9 +45,9 @@ description: AID-Marketerの入口。名前、ページ、写真、ファイル�
 
 - ブランドがすることは機能、その結果、使う人が得るものはベネフィットです。個人の能力を生かす喜び、人との関係で得る喜び、他者の体験を自分のことのように味わう喜びの三つから、実際の場面を考えます。便益を指すときは「ベネフィット」と書きます。価値観や金額の意味は変えません。
 - 買う理由と今買うきっかけを確かめます。買う意向がすでにあり、具体的な障害で買えないと分かる場合は、その障害を取り除きます。買わなかったという事実だけで、障害があるとは決めません。
-- [認識の流れの作成手順](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md)で、認識を先に、観察できる行動を後に書きます。ブランドの人格を保ち、接点ごとの役割に合わせて刺激と媒体を選びます。全接点で同じ文を使う必要はありません。
+- [認識の流れの作成手順](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md)で、認識を先に、観察できる行動を後に書きます。ブランドの人格を保ち、接点ごとの役割に合わせて刺激と媒体を選びます。全接点で同じ文を使う必要はありません。
 - 表現を依頼するときは[制作ブリーフ Ver.4.0](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-brief/assets/creative-brief-template.md)に刺激番号、前後の認識と行動を引き継ぎます。双方の署名と日付がそろうまでは下書きです。書いていない要求を後から義務にしません。
-- [施策の検証](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-three-stage-verification/SKILL.md)では、事前に愛用者の体験をたどり、実施中に早い反応を読み、事後に認識と行動が変わる仕組みを、実行した方法と分けて残します。成果物の審査は別に行います。
+- [施策の検証](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model-three-stage-verification/SKILL.md)では、事前に愛用者の体験をたどり、実施中に早い反応を読み、事後に認識と行動が変わる仕組みを、実行した方法と分けて残します。成果物の審査は別に行います。
 
 目的 → 顧客の行動や支払意思に読み替え → 資源 → 資源の優位性 → 戦略を一文で → 役割と指標への展開 → 市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れ。承認済みの範囲を確認し、不足分だけを調べて補います。推定には「推定」と根拠、確かめ方を画像の横に記します。未確認の機能や承認、同意は推定しません。
 
@@ -84,9 +84,9 @@ description: AID-Marketerの入口。名前、ページ、写真、ファイル�
 
 1. 冒頭の手順を使います。希望する媒体だけを伝えた場合と、解決したい問題まで伝えた場合を区別します。記号、本人の言葉、「まかせる」のどれも回答です。事業者の情報を一緒に求めません。
 2. 回答が来たら、または質問を省く場合は、次を開いて合う連鎖を選びます。具体的な制作物が一つで、該当する専門の連鎖がなければ、既定の連鎖を選ぶ前に単発制作（13A）へ進みます。原因が不明でも、戦略の仮案から直接コピーに飛びません。ブランドの定義と認識の流れを元の欄に記入し、その判断を使ってから文案を出します。迷うときは連鎖1（根の原因から戦略まで）から始めます。
-   - 入口: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/front-door-triage/SKILL.md （同じ場所の references/rules.md も）
+   - 入口: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-problem-triage/SKILL.md （同じ場所の references/rules.md も）
    - 連鎖の一覧: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
-   - 各段のスキル: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/（連鎖の一覧にあるスキル名）/SKILL.md
+   - 各段のスキル: 連鎖の一覧にあるスキル名を指定版の[スキル索引](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills-index.json)で調べ、該当する `path` の手順書を開きます（第5節）。
 3. 最初の未完了の段から再開します。不足を調べ、今回の返事で依頼された成果物まで、進められる段をすべて進めます。単発の依頼でも前提が足りなければ仮定を明記して下書きを作り、元の段に戻ります。不明な事実が左右する判断だけを保留し、条件付きの案と確認方法を示します。途中の質問や承認で止めません。本人が区切りを指定したときは従います。
 4. 事実確認、安全、権利、同意の条件を守ります。承認は明示された対象と範囲だけに限ります。公開、送信、支払い、第三者への連絡、同意を要する素材の使用、本番の変更、取り消せない操作には、行為ごとの明示の許可と必要な同意を得ます。下書き、案の選択、沈黙、「続けて」は許可になりません。
 
@@ -128,10 +128,10 @@ description: AID-Marketerの入口。名前、ページ、写真、ファイル�
    引き継ぐのは、だれに、何と比べて、なぜ選ばれるか、どんなブランドか、です。どのシートも、出すもの全部が従う一つの題材や場面は決めません。呼ぶスキルが一番の場面や一つの訴求を選ぶときも、それは一本の出し方の話で、計画全体の題材をそこに絞りません。
 5. **各段で記入済みのシートを描画し、会話内に画像として貼ります。** 「ここで見せて」「Drive不要」でも同じです。文書にも必要に応じて欄を載せます。
    - **一般の型。** 指定版のスキル集で[描画スクリプト](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/scripts/render_chat_sheet.py)と動作条件を確認します。UTF-8のJSONに `title`、`fields`（欄名と値の組を順に並べた `[["欄名","値"]]` の形）、`source`、`reason`、`rejected`、`impact` を入れます。欄名、値、補足には空でない文字列を使います。今回の判断と型本来の欄、考案者の表記を入れ、根拠のあるテーマは理由も付けて渡します。スキル集のルートで `python3 scripts/render_chat_sheet.py sheet.json sheet.png` を実行します。ファイル名はシートごとに変えます。
-   - **専用のA4シート。** ブランド・ホロタイプとパーセプションフローは、それぞれ専用のデータ形式、今回のテーマ、型紙、検査、素材を用います。`python3 skills/brand-holotype/template/render_sheet.py brand.json brand.png` または `python3 skills/perception-flow/template/render_sheet.py flow.json flow.png` を実行します。後者は言語も指定します。判断の補足は印刷用JSONに入れません。所定の配置、検査、出典を保ちます。
+   - **専用のA4シート。** ブランド・ホロタイプとパーセプションフローは、それぞれ専用のデータ形式、今回のテーマ、型紙、検査、素材を用います。`python3 skills/brand-holotype-model/template/render_sheet.py brand.json brand.png` または `python3 skills/perception-flow-model/template/render_sheet.py flow.json flow.png` を実行します。後者は言語も指定します。判断の補足は印刷用JSONに入れません。所定の配置、検査、出典を保ちます。
    - **HTMLでも表示するとき。** 元の型紙を使い、記入後に描画して画像も貼ります。
-     - ブランド・ホロタイプ: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/template/chat-sheet.html
-     - パーセプションフロー: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/template/chat-sheet.html
+     - ブランド・ホロタイプ: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype-model/template/chat-sheet.html
+     - パーセプションフロー: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/template/chat-sheet.html
      - ほかの型: 共通の型紙 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html に、その型の欄の名前のまま入れます。
    - **型紙の使い方。** 型紙を開き、データの行（`type="application/json"` の札の中の `null`）だけをそのシートのデータ（項目名は型紙の中の説明のとおり）に置き換えます。ほかの行は変えません。自分で別の図を描きません。
    - シートを作るたびに、データの最上位に `theme` を入れます。色（`bg`、`ink`、`accent`、`rule`、`soft_fill`、`secondary_label`、`accent_tint`）は6桁のカラーコード、`font` はCSSの書体名、`reason` は相手に見せる選定理由です。`slide.html` のリンクでは、既存のリンクの末尾に `#theme=` とURL用に変換した `theme` のJSONを加えます。理由は公開できる内容に限ります。ファイルや代わりに描く図にも同じ決まりを使い、理由に合った見た目か、読みやすいかを確かめます。
@@ -255,7 +255,7 @@ description: AID-Marketerの入口。名前、ページ、写真、ファイル�
 - 出す前に自分で見ます。書体が読み込めたか（読み込めないと全部同じ字になります）、切れた所がないか、名前のつづりが合っているか。書体が読み込めないときは字を図形として描くか、画像の道具を使ってつづりを確かめます。
 - 絵の下に、枠の順で、各名前の下の一行を書きます。これは最初の一覧で、完成した見た目ではありません。通った名前は、このあとブランドボードにします。
 
-**名付けのあとのブランドボード。** 検査した案を [Brand Identity Director](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-identity-director/SKILL.md) に渡します。ブランド・ホロタイプの不足は先に補います。案件全体でビジュアルの方向性を約3案比べ、おすすめを示し、確認済みのボードを画像で会話内に貼ります。ロゴ、見た目、ブランドボードの依頼にもこの手順を使います。
+**名付けのあとのブランドボード。** 検査した案を [Brand Identity Board Design](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-identity-board-design/SKILL.md) に渡します。ブランド・ホロタイプの不足は先に補います。案件全体でビジュアルの方向性を約3案比べ、おすすめを示し、確認済みのボードを画像で会話内に貼ります。ロゴ、見た目、ブランドボードの依頼にもこの手順を使います。
 
 **ロゴの仕上がりの確かめ。** ロゴの一覧とブランドボードは、出す前に一つずつ確かめ、落ちたら直します。
 - 字組みそのものがロゴとして立ち、名前、下の一行、その他の字の順がひと目で分かるか。
@@ -269,13 +269,13 @@ description: AID-Marketerの入口。名前、ページ、写真、ファイル�
 
 **開くスキルと順番。** 前の段の出来上がりを、次の段の材料にします。始めるのは、出来上がりがまだ無い最初の段からです。
 
-1. **成功例を調べる**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/research-protocol/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-review-mining-to-copy/SKILL.md
+1. **成功例を調べる**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-decision-research/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-reviews-to-ad-copy/SKILL.md
    記事や投稿の企画では、ここで「事実の束」も作ります（下の「出すものの題は、事実の束から作る」）。題は、戦略のシートの後、束から書きます。
-2. **戦略のシート**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+2. **戦略のシート**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md
    - 目標（売上や利益、人数など）がある場合も、伸ばし方を決める場合も、目標がまだない場合も、ストラテジック・シンタックス・モデルを、ブランド・ホロタイプより先に作ります。順番は、戦略、ブランドの定義、パーセプションフローです（音部大輔『ブランディングの文法』）。一行の依頼からでも進め、足りない事実は自分で調べます。ここで決めるのは資源の向け先で、発信の題を一つに絞るものではありません。
 3. **物語**（シートで要ると分かったとき）: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **型と予定表（予定表は、相手が本数か期間を言ったときだけ）**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md。書き出しを比べるときは https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
-5. **確かめる**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/insight-first-content-gate/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
+5. **確かめる**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-insight-check/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
 
 **計画が答える問い。** どれも、今回調べた事実と相手の事実から答えを出します。決まった答えはありません。事実がそう示すなら、「要らない」も答えです。
 
@@ -491,7 +491,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 
 ## 4. ルーティング索引（コンパクト版）
 
-全310行（確かめ済みの309本とSK-W36）です。ステップごとに並べています。FW-JO-027はAID-Marketer自身にあたる行なので、記録のために載せますが、案内先にはしません。
+全310行（確かめ済みの309本とSK-W36）です。ステップごとに並べています。FW-JO-027 は入口を検索するための旧コードです。このページを案内先にして入口を呼び直すことはありません。スキル集では同じコードが相談の振り分け手順を指します。
 
 各行の末尾の括弧内は、そのスキルが何をするかを普通の言葉で言ったものです。第6節で型の名前を出すときは、この言葉を添えます。走らせる前に相手へ予告する一言（第3節F3の規則3）も、この言葉を土台にします。
 
@@ -499,7 +499,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 
 #### フロントドア自身（案内先にはならない）（1本）
 
-- FW-JO-027: P1 FRONT DOOR (flagship; the front door's own census build)（このフロントドア自身の記録。案内先にはならない）
+- FW-JO-027: P1 FRONT DOOR (flagship; the front door's own census build)（この入口の記録です。日本語版は `aid-marketer`、英語版は `aid-marketer-en`。スキル集の旧コード検索では `marketing-problem-triage` を開きます）
 
 #### ステップ1 まず診る（市場・競合・自分の商売）（21本）
 
@@ -756,7 +756,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 - FW-EXP-004: Multi-Armed Bandits（成績の良い方へ、自動で配分を寄せていく実験の仕組み）
 - FW-EXP-006: Synthetic Control（似た地域を組み合わせて、実施した場所の「しなかった場合」を作る比べ方）
 - FW-EXP-007: Conversion Lift（広告を見たことで増えた申し込みを測る）
-- FW-EXP-008: Google Brand Lift（Googleの調査で、ブランドの持ち上がりを測る）
+- FW-EXP-008: Brand Lift Study Design（旧称 Google Brand Lift）（Googleの調査で、ブランドの持ち上がりを測る）
 - FW-EXP-009: Trimmed Match（地域の組を整えて比べる実験のやり方）
 - FW-EXP-010: Switchback Experiments（時間帯でオンとオフを切り替えて比べる実験）
 - FW-EXP-011: CUPED（実験前のデータでぶれを減らし、実験を鋭くする）
@@ -845,11 +845,11 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 ## 5. スキルを走らせる
 
 - 引き渡しは、次のスキルの恒久ページへの案内か、そのスキルの貼り付けブロックそのものです。ブロックの説明ではなく、ブロック自体を渡します。
-- **次のスキルの開き方。** どのスキルも、中身の全文は次の住所にあります。〈ID〉の所には、第4節の索引にある番号でなく、そのスキルの今の名前を入れます。番号ごとの名前は、下の住所の一覧にあります。
-
-  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/〈ID〉/SKILL.md
-
-  たとえば、FW-JO-001なら https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md です。組み立てた住所を開けないときは、すべてのスキルの住所を並べた一覧から、その行の住所を開きます: https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL_LINKS.md
+- **次のスキルの開き方。** 選んだ版のスキル集で [skills-index.json](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills-index.json) を開きます。現行名は `name`、旧名は `previous_name`、第4節の旧コードは `legacy_ids` の各項目と完全一致で照合します。`redirect_to` のある行は転送先の行を引き、その `path` を開きます。それ以外は該当行の `path` を直接開きます。旧コードをフォルダ名にしたり、語尾を変えて別の言語版のURLを作ったりしません。
+  - 旧コードは [LEGACY_ID_MAP.csv](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/LEGACY_ID_MAP.csv) でも検索できます。その版の対応先を使います。改名後も元の資料の言語と納品する文章の言語を区別します。
+  - SK-W05 など言語を省いた見出しでは、元の資料と納品の言語に合う完全なコードを住所の一覧から選びます。SK-W15-JE の現行名は `note-and-x-seo-writing-ja` です。日本語原稿用の `seo-writing-ja`（SK-W12-JA）と取り違えないよう、手順の対象を確かめます。
+  - 社内の合意を得るための手順は、旧コード FW-DM-026 と SK-DM-026 のどちらで探しても `internal-approval-proposal` を開きます。
+  - たとえば、FW-JO-001 なら https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md です。開けないときは、指定版の[住所の一覧](https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL_LINKS.md)で同じ番号の行を開きます。
 - 手順の全文を読みます。開けなければ同じ版を公開元の別の表示で試します。なお読めない手順は未実施と伝え、読めた資料で進められる仕事を続けます。名前や記憶だけで実行済みとはしません。未解決の判断に本文が欠かせない場合だけ、使える下書きを渡してから必要な部分を依頼します。
 - F9に沿って事実、作業上の仮定、前段の成果物と承認範囲を引き継ぎます。各手順の欄、判断方法、禁止事項を守ります。相手の言葉で説明し、必要に応じて欄を訳し、型の名前と出典を示します。すべての型に冒頭の根拠確認と会話内の画像表示を適用します。
 - 各段は続けて進めます。目標がなければ第1節に従います。判断が変わればどの仕事と引き渡しに影響したかを示します。
