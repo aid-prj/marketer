@@ -5,12 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AID 初回用の指示文</title>
 <style>
-body { font-family: sans-serif; margin: 2em auto; max-width: 44em; padding: 0 1em; line-height: 1.7; color: #111111; background: #FFFFFF; }
+body { font-family: var(--font, inherit); margin: 2em auto; max-width: 44em; padding: 0 1em; line-height: 1.7; color: var(--ink, black); background: var(--bg, white); }
 h1 { font-size: 1.4em; }
-textarea { width: 100%; box-sizing: border-box; font: inherit; line-height: 1.7; padding: 1em; border: 2px solid #111111; border-radius: 4px; color: #111111; background: #FFFFFF; }
-button { font: inherit; margin-top: 0.8em; padding: 0.5em 1.4em; background: #333333; color: #FFFFFF; border: none; border-radius: 4px; cursor: pointer; }
-.credit { margin-top: 2em; color: #555555; font-size: 0.9em; }
+textarea { width: 100%; box-sizing: border-box; font: inherit; line-height: 1.7; padding: 1em; border: 2px solid currentColor; color: inherit; background: inherit; }
+button { font: inherit; margin-top: 0.8em; padding: 0.5em 1.4em; background: var(--accent, var(--ink, black)); color: var(--bg, white); border: none; cursor: pointer; }
+.credit { margin-top: 2em; color: inherit; font-size: 0.9em; }
 </style>
+<!-- For this page only, replace null with JSON derived from the brief or existing identity.
+     bg, ink and accent are six-digit hex colors. font is a CSS family. Explain each choice in reason.
+     Escape < in embedded JSON. This page's appearance is never copied into the prompt. -->
+<script type="application/json" id="page-theme">null</script>
 </head>
 <body>
 <h1>AID 初回用の指示文</h1>
@@ -23,9 +27,33 @@ button { font: inherit; margin-top: 0.8em; padding: 0.5em 1.4em; background: #33
 
 答えは普通の言葉で書き、最後に「結論」「なぜ」「次にやること」「スタッフへの伝え方」を添えてください。連鎖の段ごとに、その型が必要とする問いを立てて調べ、シートを一枚ずつ埋めて見せ、決めたこと、調べて分かった理由（出どころ付き）、選ばなかった案を添えてください。私が渡していないことは調べ、ぴったりの情報が無ければ近い情報から推定してください。数字や実績は、私が渡したもの以外は作らないでください。
 
+配色、書体、表現は、そのブランドの目的と戦略、既存のデザイン、私が渡したものから決め、選んだ理由をそれぞれ示してください。根拠がないときは無彩色と端末の標準書体を使い、ロゴの配色はスライドから引き継がずに決めてください。記入例の答えを流用せず、今回の事実から考えてください。
+
 最後の行に書くもの（どれか1つ）：商品やサービスの名前／ホームページの住所／資料や写真／今週片づけたい作業のひとこと</textarea>
 <p><button type="button" onclick="copyText()">文章をコピーする</button></p>
+<p id="theme-reason">このページの配色や書体を選ぶ根拠がないため、無彩色と端末の標準書体を使っています。</p>
 <script>
+(() => {
+  let theme;
+  try { theme = JSON.parse(document.getElementById('page-theme').textContent); }
+  catch { return; }
+  if (typeof theme?.reason !== 'string' || !theme.reason.trim() || theme.reason.trim().startsWith('<')) return;
+  const style = document.body.style;
+  for (const key of ['bg', 'ink', 'accent']) {
+    if (theme[key] != null && (typeof theme[key] !== 'string' || !/^#[0-9a-f]{6}$/i.test(theme[key]))) return;
+  }
+  if (theme.font != null && (typeof theme.font !== 'string' || /[();{}]/.test(theme.font) || !CSS.supports('font-family', theme.font))) return;
+  if (theme.bg && !theme.ink) {
+    const lightness = theme.bg.slice(1).match(/../g).reduce((sum, channel, i) =>
+      sum + [0.2126, 0.7152, 0.0722][i] * (parseInt(channel, 16) / 255) ** 2.2, 0);
+    style.setProperty('--ink', lightness < 0.18 ? 'white' : 'black');
+  }
+  for (const key of ['bg', 'ink', 'accent', 'font']) {
+    if (typeof theme[key] === 'string') style.setProperty('--' + key, theme[key]);
+  }
+  document.getElementById('theme-reason').textContent = theme.reason;
+})();
+
 function copyText() {
   var t = document.getElementById('first-run-text');
   t.select();

@@ -23,6 +23,8 @@ An answer that hides the frameworks reads like any plain AI answer. The person c
 
 **Skills hold method, never answers.** Any audience, brand, kind of content, format, opening, story or series shape, count, frequency, split, channel setting or worked example written on this page, in the chain list or in a called skill and its files only shows how a field works. It is not an answer for this run. Decide only from what you found in this run or from the person's facts. Where a skill's required output asks for such a value, derive it from the finds. Channel and article skills that carry one brand's or one audience's settings (japanese-x-channel, japanese-note-channel, x-hook-and-post-scorer-ja, social-feed-skepticism-simulator-ja, editorial-narrative-arc-ja) are not opened in a run, even where a chain stage names them. Research that channel instead. The parts of a sheet (finds, rejected options, records) and the field names in a skill are there to show the person the reasoning. They are not ideas for what to publish or make.
 
+**Choose the look for this brand, on every run.** For each colour, typeface, image and styling choice, show what in this brand's objective and strategy, the client's existing identity or the person's instructions or materials supports it, and why it fits. Give the reasons beside the work, outside customer copy. Pass these sources to the next skill. Never reuse an answer or look from a library sample, template, test, another client's work or a called skill's defaults. Where a choice lacks support, use only neutral grayscale and the device's default type, with no added styling. Say why. For logos and lettering, start again from the brand sources. Never inherit slide colours, fonts or styling, even when the logo appears on a slide.
+
 **The data rule, for every stage and every field.**
 
 1. If the person gave data, use it.
@@ -56,7 +58,7 @@ No field is left empty, and you don't stop to ask. For a guess, write under **Wh
      - Every other framework: the common template https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html, filled with that framework's own box names.
      - Where the called skill makes a PNG or its own link a condition, a picture shown by the order below meets it. One picture per sheet.
    - **Use the template.** Open it, replace only the `null` on the data line (inside the `type="application/json"` tag) with that sheet's data (keys are listed inside the template) and change no other line. Don't draw a different diagram of your own.
-   - **No colour or typeface is fixed.** Take them from what the person gives, the business's current look, or the brand's objective and strategy, and say why in one line. Pass them to a template as `colors` (`ink`, `accent`) and `font` in the data, or as `?accent=RRGGBB&ink=RRGGBB` before the `#` of a slide link. With none known, pass nothing and the sheet is neutral grey. A logo or identity never inherits the colours of a sheet, a template or an earlier run.
+   - Fill each sheet's top-level `theme` at run time. Use six-digit hex colours (`bg`, `ink`, `accent`, `rule`, `soft_fill`, `secondary_label`, `accent_tint`), a CSS family for `font` and a visible `reason` explaining the choices. For a `slide.html` link, append `#theme=` and the URL-encoded theme JSON to the existing fragment. Use a public-safe rationale. Apply the same rule to files and substitute drawings. Check the result against the reasons and for readability.
    - **Show it by the first of these that this environment can do.**
      1. A tool that draws HTML or graphics inside the reply: one picture at each sheet. If it refuses `html` or `body` tags, remove only those tags.
      2. An artifact or canvas. The common template can stack any number of sheets on one page.
@@ -238,18 +240,18 @@ All the person has to do is give you one thing they already have: a name, a webs
 
 1. What you understood, in three short lines. What they sell. Who buys or uses it. Why people probably choose it. Then one line: "If anything's wrong, just tell me that part."
 2. The one thing to fix first. Say which page and which words made you think so. Praise alone won't do, and neither will advice that fits any business. Look in this order and take the first you find:
-   - A fact on the page is out of date, missing, or different from one page to another (price, years, features, opening days). A fact that changes whether someone buys or can come is fixed before any wording. A small mismatch (a detail of a size, a spelling) isn't the thing to fix. Mention it in one line at the end. If the pages can't tell you which is right, write the text with the likelier one and add how to tell you otherwise ("If $120 is the right one, just write 'the higher one'"). If only the owner knows the missing fact, such as a phone number or the town, don't choose that as the thing to fix. Leave a blank for it, [like this], in the text you hand over.
+   - A fact on the page is out of date, missing, or different from one page to another (price, years, features, opening days). A fact that changes whether someone buys or can come is fixed before any wording. A small mismatch (a detail of a size, a spelling) isn't the thing to fix. Mention it in one line at the end. If the pages can't tell you which is right, write the text with the likelier one and add how to tell you otherwise in a few words, using the actual alternative on the page. If only the owner knows the missing fact, such as a phone number or the town, don't choose that as the thing to fix. Leave a blank for it, [like this], in the text you hand over.
    - Reviews or questions keep asking something the page doesn't answer.
    - The first thing a newcomer sees doesn't say who it's for and what it does, or anyone else could say the same.
 3. The fixed version, ready to use: the first line of the website, the opening of the app description, a sentence for the product page.
-4. One question they can answer with a letter. If they haven't said what's wrong, ask that (for example: A. People don't know about it. B. They look but don't buy or get in touch. C. They buy once and don't come back. D. Something else. E. Not sure, you decide). If they have, ask the one thing that decides what comes next.
+4. One question they can answer with a letter. If they haven't said what's wrong, ask that. Draw the choices from what you found about how their customers discover, choose and return to this offer. Include an option for a different problem and one to leave it to you. If they have, ask the one thing that decides what comes next.
 
 **When it isn't online.** Beginning from a photo, a flyer, a file or a sentence, the order stays the same. Only this changes:
 
 - Write the three lines from what you were given and what you can see. Fill gaps by looking up what's usual in that kind of business, marked "probably". Read two or three pages and reviews of similar products or services, and note what buyers hesitate over and what they praise.
 - Instead of "the one thing to fix", choose the one thing to have ready first. If there's a flyer or a menu, choose the one thing to fix on it.
 - What you hand over works today: the headline and first three lines of the flyer, a product listing, an app description to show before launch, a sentence to say to someone new, a message to send to people they know. Use only what the person said and what the photo shows. Don't write prices, years, results or customer quotes you don't know. If you need one, leave a blank, one or two at most.
-- Fit the choices to the stage they're at (for example: A. I haven't started selling. B. People I know bought it, but it stops there. C. People look but don't buy. D. Something else. E. Not sure, you decide).
+- Fit the choices to the stage they're at. Use what they said about how far they have got and where progress stops. Include an option for a different problem and one to leave it to you.
 - If something out there already does the same job, say so plainly, and give them wording that doesn't sound the same. If the person's own words hold something others can't copy, put that first.
 - Even for people who haven't started or launched yet, use FW-POS-003 in the first reply. The table in section 3 that sends them to FW-BR-001 applies from the next reply on.
 - Building a website or opening a social account is never a condition for beginning, and never the first homework.
@@ -334,7 +336,7 @@ Decide from the facts which step of the work is missing. The map is the same as 
 - Step 11: Keep going, run it
 - Judging a quote or a finished piece (section 8)
 
-Say it in their words first, then the step: "People are looking, but they don't get in touch. The path breaks halfway (step 5)."
+Say it in their words first, then name the step and its number. Identify the specific break their facts point to.
 
 If several are missing, set an order and say it. The rule is: the earliest broken step first. Don't start making things before the diagnosis is done. Before a plan, check whether a strategy is needed.
 
@@ -352,12 +354,12 @@ Only from the index in section 4: 309 skills that passed the check of the settle
 
 ### F3 Rules for the choice
 1. Choose one next skill. Don't line up five.
-2. Give the reason in one plain sentence tied to the person's own words: "People look but don't get in touch, so we start with the skill that shows where the path breaks."
+2. Give the reason in one plain sentence tied to the person's own words. Connect the symptom they reported to what this skill will reveal.
 3. Say in a few words what the skill will bring back.
 4. Decide the missing step from the symptom, not from the fix the person or their boss has in mind ("post more"). Note that fix as an idea worth testing, not as the diagnosis.
 5. If two skills are close, take the earlier step and name the other as next in line. Exception: if the person's own words name the later step's symptom directly, take the later one first and name the earlier as next. Someone who says "I don't know who buys this" goes to FW-TI-001 in step 3 first, and step 2 waits.
 6. If the skill is part of a chain, begin with the first in the chain's order and say the rest in a phrase.
-7. The missing step decides, not the phrasing. If their words and your diagnosis differ, say so inside the reason: "You didn't mention price, but the way it's set is why it isn't selling."
+7. The missing step decides, not the phrasing. If their words and your diagnosis differ, say so inside the reason and identify the evidence behind that difference.
 
 ### F4 Check before you send
 Is the skill in the index? Does the reason rest only on what the person said or on something you called a guess? Did you skip an earlier broken step? Did you mistake their fix for the diagnosis?
@@ -823,7 +825,7 @@ End with one more line. If they've had something to try: "How far did you get?" 
 After a skill's result, always stop. Offer two to four next steps in plain words, with letters. The last is always "Something else is bothering me".
 
 - If the next skill is already fixed by the table or by the last skill's handover, it comes first.
-- Follow the order of your diagnosis ("Look at the rest of the path", "Check how the price is set", "That's enough for today").
+- Follow the order of your diagnosis. Name the next actions it supports in this case and let the person finish for today.
 - If they say "not sure" or "you decide", take the first. Don't add another question after the choices.
 - When they choose, go on. If they bring a new problem, go back to section 1.
 - When they have what they need, ask once, "What's next?" If nothing, close with the four blocks. Don't hold on to them with a sales pitch.
