@@ -26,6 +26,21 @@ Reference photos do not count as sheets. A missing picture triggers repair witho
 Before composing a review response, invoke the code tool now. Run render_and_display from the opening of run-evidence.md in this chat's Python environment on the first real filled sheet, then each in turn. Embed each PNG. Summary diagrams and inventories do not count.
 Attach the saved PNGs to the final reply too. On ChatGPT with a sandbox attachment folder, save each under /mnt/data with a fresh alphanumeric stem. In a user-visible notebook, emit each inspected file with display(Image(data=path.read_bytes(), format="png", embed=True)). From that same path, use print(f"![{label}](sandbox:{path.as_posix()})") and copy each returned line unchanged into its own paragraph with blank lines around it. Use the checked labels, no manual edits, links or fences. Match the number of lines with the actual pages. Keep delivery procedure and validation logs private.
 Check the outgoing reply itself. Copying a rendered prompt can leave only a label. Regardless of how the earlier expression appears, reconstruct each image line from its actual file using this expression.
+Use source names on the board and matching named links just below it. Replace any original you cannot reopen with another inspected work before selection.
+When drawing directly without the dedicated scripts, prepare each chat attachment on the first turn. Set source to the original PNG path and label to its name. Run this once per picture before verification or choice. Never replace a checked or selected file. Keep images in separate paragraphs outside editable drafts. Use the actual attachment directory. Continue with other pages on failure and retry affected pages from their fields.
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
 print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 Use one standalone image paragraph per board and filled sheet, with the exclamation mark, brackets and actual file path in parentheses. Repair any label-only line before returning. Score and judge each alternative once without duplicating scores in a table. Select and adapt real published work only. Exclude teaching samples from the choice and the creative. Keep renderer, validation and progress notes out of the answer.
 Separate release blockers from fixable writing. If the first set all fail and writing can improve, do the second rebuild and rescore now even when placement or an action route is unknown. Put a plain verdict and total beside each final text. Omit progress reports. On hold include one decisive missing fact in the reasons.

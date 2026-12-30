@@ -42,3 +42,47 @@ class RecoveryContract(unittest.TestCase):
             self.assertLess(prompt.index("Python"), prompt.index(terms[0]))
             for token in (*terms, "27", "IPython.display", 'print("!" + "["', "docs/preflight-rebuild.md"):
                 self.assertIn(token, prompt)
+
+    def test_direct_attachment_recipe_is_executable_and_preserves_pixels(self):
+        import base64
+        import re
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        try:
+            from PIL import Image
+            from IPython.utils.capture import capture_output
+            from IPython.core.interactiveshell import InteractiveShell
+        except ImportError:
+            self.skipTest("Direct attachment requires Pillow and IPython")
+        pages = [(ROOT / n).read_text(encoding='utf-8') for n in
+                 ('README.md', 'SKILL.md', 'SKILL.en.md')] + [FirstRun().text]
+        recipe = r'from pathlib import Path\nfrom uuid import uuid4\nfrom PIL import Image as PILImage, ImageOps\n.*?\nprint\("!".*?\n'
+        blocks = [re.findall(recipe, page, re.S) for page in pages]
+        self.assertEqual([5, 1, 1, 1], list(map(len, blocks)))
+        code = blocks[0][0]
+        self.assertEqual({code}, {item for group in blocks for item in group})
+        InteractiveShell.instance()
+        with TemporaryDirectory() as directory:
+            src = Path(directory) / "source.png"
+            picture = Image.new("RGBA", (30, 20), "white")
+            picture.putpixel((0, 0), (0, 0, 0, 255))
+            picture.save(src)
+            state = dict(source=src, label="L", Image=Image)
+            run = code.replace('"/mnt/data"', repr(directory))
+            files = set()
+            for _ in range(2):
+                with capture_output() as trial:
+                    exec(run, state)
+                self.assertIs(state["Image"], Image)
+                path = state["path"]
+                files.add(path)
+                self.assertEqual(trial.stdout.strip(), f"![L](sandbox:{path.as_posix()})")
+                self.assertEqual(len(trial.outputs), 1)
+                self.assertEqual(base64.b64decode(trial.outputs[0].data["image/png"]), path.read_bytes())
+                with Image.open(path) as result:
+                    self.assertEqual(result.size, (158, 148))
+                    self.assertEqual(result.crop((64, 64, 94, 84)).tobytes(), picture.tobytes())
+            self.assertEqual(len(files), 2)
+            Image.new("RGBA", (30, 20), "white").save(src)
+            with self.assertRaises(AssertionError):
+                exec(run, state)

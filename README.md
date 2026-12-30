@@ -43,6 +43,21 @@ For any pre-release draft review, open the following rebuild procedure at the se
 Before composing a review response, invoke the code tool now. Run render_and_display from the opening of run-evidence.md in this chat's Python environment on the first real filled sheet, then each in turn. Embed each PNG. Summary diagrams and inventories do not count.
 Attach the saved PNGs to the final reply too. On ChatGPT with a sandbox attachment folder, save each under /mnt/data with a fresh alphanumeric stem. In a user-visible notebook, emit each inspected file with display(Image(data=path.read_bytes(), format="png", embed=True)). From that same path, use print(f"![{label}](sandbox:{path.as_posix()})") and copy each returned line unchanged into its own paragraph with blank lines around it. Use the checked labels, no manual edits, links or fences. Match the number of lines with the actual pages. Keep delivery procedure and validation logs private.
 Check the outgoing reply itself. Copying a rendered prompt can leave only a label. Regardless of how the earlier expression appears, reconstruct each image line from its actual file using this expression.
+Use source names on the board and matching named links just below it. Replace any original you cannot reopen with another inspected work before selection.
+When drawing directly without the dedicated scripts, prepare each chat attachment on the first turn. Set source to the original PNG path and label to its name. Run this once per picture before verification or choice. Never replace a checked or selected file. Keep images in separate paragraphs outside editable drafts. Use the actual attachment directory. Continue with other pages on failure and retry affected pages from their fields.
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
 print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 Use one standalone image paragraph per board and filled sheet, with the exclamation mark, brackets and actual file path in parentheses. Repair any label-only line before returning. Score and judge each alternative once without duplicating scores in a table. Select and adapt real published work only. Exclude teaching samples from the choice and the creative. Keep renderer, validation and progress notes out of the answer.
 Separate release blockers from fixable writing. If the first set all fail and writing can improve, do the second rebuild and rescore now even when placement or an action route is unknown. Put a plain verdict and total beside each final text. Omit progress reports. On hold include one decisive missing fact in the reasons.
@@ -105,6 +120,21 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evi
 点検では、最初の返信を書き始める前にコード実行機能を起動します。画像生成機能は不要です。run-evidence.md 冒頭の render_and_display をこの会話の Python で使い、最初の型から実際の欄を埋めた PNG を一枚ずつ出力し、本文にも貼ります。図の要約、型名や点数の一覧で代用しません。
 画像は最終返信にも実ファイルを添付します。ChatGPTでは各PNGを /mnt/data 直下に今回固有の英数字名で保存し、利用者に見えるPythonで1枚ずつ display(Image(data=path.read_bytes(), format="png", embed=True)) を実行します。次に同じPythonで print(f"![{label}](sandbox:{path.as_posix()})") を実行し、出力された画像行を一字も変えず、前後に空行を入れて返信に移します。パスやラベルを手で書き直さず、通常のリンクやコード枠にしません。画像を含む返信を出す前に、画像行の数と実ファイルの数を照合します。作業手順・検査報告は返答に入れません。
 最終確認は本人が読む返信そのものに対して行います。画像記法がコピー時にラベルだけに変わる場合もあるため、上の式がどう見えても各実ファイルから必ず次の式で画像行を作ります。
+比較画像の出典欄にはURLを書かず、出典名を記し、画像のすぐ下に同じ名前のリンクを置きます。原文を再確認できなければ、選ぶ前に開ける別の実物に替えます。
+専用コードを取得できず直接描画するときも、初回の添付から次を実行します。sourceに元のPNGのパス、labelに画像名を入れ、確認や選択の前に、画像ごとに一度だけ下の処理で会話用ファイルを作ります。選択済みの画像や専用の検査対象は差し替えません。画像は本文中の独立した段落に置き、文案の編集枠に入れません。保存先は実際の添付先に合わせます。失敗時もほかの画像を続け、失敗分は元の欄から直して再実行します。
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
 print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 比較ボードと記入済みの各シートに、感嘆符・角括弧・丸括弧内の実ファイルのパスがそろった画像行を一つずつ入れます。各行は空行で囲みます。見出しだけになっていれば直してから返します。点数と判定は各案に一度ずつ添え、採点表は重ねません。制作に使う実例は実際に世に出た作品に限り、解説用の例文は選択や制作に混ぜません。回答には描画環境・検査の実施状況・作業の説明を一行も加えません。
 公開を止める条件と文章を直せる余地を分けます。初回の全案が不合格で文章に直せる点があれば、媒体や窓口が未確認でも、この返答の前に二回目の再制作と再採点を実行します。最後の各案のそばに点数と判定を普通の文字で置きます。途中経過の報告は省き、保留なら判断を変える事実を一つだけ理由に含めます。
@@ -170,6 +200,21 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflig
 返答は判定、理由、点数と判定を添えた改善案とおすすめ一つ、記入済み画像、次にそちらで作るものだけです。模擬評価と実測は区別し、版、連鎖、ログ、生のURL、空欄の表を出しません。本人しか持たないものだけ必要なら求めてください。
 画像は最終返信にも実ファイルを添付します。ChatGPTでは各PNGを /mnt/data 直下に今回固有の英数字名で保存し、利用者に見えるPythonで1枚ずつ display(Image(data=path.read_bytes(), format="png", embed=True)) を実行します。次に同じPythonで print(f"![{label}](sandbox:{path.as_posix()})") を実行し、出力された画像行を一字も変えず、前後に空行を入れて返信に移します。パスやラベルを手で書き直さず、通常のリンクやコード枠にしません。画像を含む返信を出す前に、画像行の数と実ファイルの数を照合します。作業手順・検査報告は返答に入れません。
 最終確認は本人が読む返信そのものに対して行います。画像記法がコピー時にラベルだけに変わる場合もあるため、上の式がどう見えても各実ファイルから必ず次の式で画像行を作ります。
+比較画像の出典欄にはURLを書かず、出典名を記し、画像のすぐ下に同じ名前のリンクを置きます。原文を再確認できなければ、選ぶ前に開ける別の実物に替えます。
+専用コードを取得できず直接描画するときも、初回の添付から次を実行します。sourceに元のPNGのパス、labelに画像名を入れ、確認や選択の前に、画像ごとに一度だけ下の処理で会話用ファイルを作ります。選択済みの画像や専用の検査対象は差し替えません。画像は本文中の独立した段落に置き、文案の編集枠に入れません。保存先は実際の添付先に合わせます。失敗時もほかの画像を続け、失敗分は元の欄から直して再実行します。
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
 print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 比較ボードと記入済みの各シートに、感嘆符・角括弧・丸括弧内の実ファイルのパスがそろった画像行を一つずつ入れます。各行は空行で囲みます。見出しだけになっていれば直してから返します。点数と判定は各案に一度ずつ添え、採点表は重ねません。制作に使う実例は実際に世に出た作品に限り、解説用の例文は選択や制作に混ぜません。回答には描画環境・検査の実施状況・作業の説明を一行も加えません。
 ```
@@ -185,6 +230,21 @@ Pythonと検索が使えるチャットに下の文章を貼り、末尾に原�
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
 最後に必ずPythonで各画像をIPython.displayで開き、次の式で作った各画像行を空行で囲んでそのまま返信に貼ってください。
+比較画像の出典欄にはURLを書かず、出典名を記し、画像のすぐ下に同じ名前のリンクを置きます。原文を再確認できなければ、選ぶ前に開ける別の実物に替えます。
+専用コードを取得できず直接描画するときも、初回の添付から次を実行します。sourceに元のPNGのパス、labelに画像名を入れ、確認や選択の前に、画像ごとに一度だけ下の処理で会話用ファイルを作ります。選択済みの画像や専用の検査対象は差し替えません。画像は本文中の独立した段落に置き、文案の編集枠に入れません。保存先は実際の添付先に合わせます。失敗時もほかの画像を続け、失敗分は元の欄から直して再実行します。
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
 print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 返信は判定、理由と実例、おすすめを含む各案の全文・点数・判定・使った実例、記入済みの画像、次にあなたが作るものだけ。点数は模擬評価と明記します。検査状況やログは省きます。公開・送信は禁止です。
 ```
@@ -200,6 +260,21 @@ Use the procedure at these revisions. If a source or renderer fails, try a diffe
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
 Open each saved image with IPython.display and include the exact image lines in separate paragraphs using this expression.
+Use source names on the board and matching named links just below it. Replace any original you cannot reopen with another inspected work before selection.
+When drawing directly without the dedicated scripts, prepare each chat attachment on the first turn. Set source to the original PNG path and label to its name. Run this once per picture before verification or choice. Never replace a checked or selected file. Keep images in separate paragraphs outside editable drafts. Use the actual attachment directory. Continue with other pages on failure and retry affected pages from their fields.
+from pathlib import Path
+from uuid import uuid4
+from PIL import Image as PILImage, ImageOps
+from IPython.display import Image as InlineImage, display
+path = Path("/mnt/data") / (uuid4().hex + ".png")
+with PILImage.open(source, formats=["PNG"]) as original:
+    page = original.convert("RGBA")
+    assert PILImage.alpha_composite(PILImage.new("RGBA", page.size, "white"), page).getcolors(1) is None
+    with path.open("xb") as output:
+        ImageOps.expand(page, border=64, fill="white").save(output, format="PNG")
+with PILImage.open(path) as saved:
+    assert saved.crop((64, 64, 64 + page.width, 64 + page.height)).tobytes() == page.tobytes()
+display(InlineImage(data=path.read_bytes(), format="png", embed=True))
 print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 Show only verdict, reasons with examples, complete alternatives with one recommendation, simulated scores, judgments and source mapping, filled images and what you will make next. No process reports, publishing or sending.
 ```
