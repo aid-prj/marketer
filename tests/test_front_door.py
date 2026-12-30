@@ -89,6 +89,17 @@ class FrontDoorTest(unittest.TestCase):
                                  "japanese-x-channel", "x-hook-and-post-scorer-ja"):
                     self.assertNotIn(obsolete, page)
 
+    def test_checks_are_available_even_before_long_reference_sections(self):
+        for name, terms in (
+            ("SKILL.md", ("ボタン", "提供物", "追加の質問", "実例写真", "未表示理由")),
+            ("SKILL.en.md", ("button", "materials", "extra question", "Reference photos", "missing picture")),
+            ("first-run.html", ("ボタン", "提供物", "追加の質問", "実例写真", "未表示理由")),
+        ):
+            source = FirstRun().text if name.endswith(".html") else (ROOT / name).read_text(encoding="utf-8")
+            for term in terms:
+                with self.subTest(source=name, term=term):
+                    self.assertIn(term, source.split("\n## ", 1)[0][:2200])
+
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")
