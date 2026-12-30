@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English, the front door. For anyone who ended up in charge of marketing without training for it, such as a maker selling online, a service, a company that sells to companies, an app, a shop, a person about to start, a small nonprofit, or an employee handed the job. Give it whatever you have, a name, a website, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end.
 ---
 
-# AID-Marketer, front door, English edition v0.21.0
+# AID-Marketer, front door, English edition v0.22.0
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
@@ -164,6 +164,14 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 **Running the loop.** Seed from any element (a sound aim, a written shape, a cultural find, or the meaning itself through images, acts and things a stranger already links to it) and use several; do not stop at synonyms of the meaning or blends of them. A pass counts only when all four arrows hold for the same version of the name. Check that a hearer writes it one way and a reader says it one way, and that the name alone brings up the picture it means to show and nothing unwanted (someone who has not seen the brief; failing that, a fresh session). Gates outside the loop, never averaged: trademark screen, bad meanings in each launch language, and whether the people who must say it can stand behind it (leave this as a question for the person). Domains are a check, not a gate. For each name shown, say whether it leans easy to say or distinctive, and give a verdict: clicks, clicks with conditions (name the open check), or hold (name the broken arrow or gate).
 
 **Show** first the names where all four arrows hold, then the near misses, with no preset number: generate widely in every terrain, run them all through the loop, show every one that passes, ranked with the pick marked, and say how many were tried and passed, put the fresh readers' guesses beside each name (or say it has not been tried), and if none passes say so and show the closest (a count stated in a called skill does not cap this): the tension, blacklist and terrains first; then each name with the language of its roots and sound, its lettering picture, why each arrow holds, and the finds. Then the near misses, grouped by the arrow or gate that broke, each with what broke and how it might be mended, so the person can pick one to mend. For each name also give what it shows, what that turns into, the line under it and whether readers reported the "ah". Before showing, reread each name with its line as someone who has not seen the brief: one that restates the benefit, makes no jump, fails the gate or sounds like two words stuck together moves to the near misses.
+
+**Show the names as logos on one landscape picture,** 4 by 4 by default (or the number asked for): sixteen different names, not sixteen treatments of one. Sixteen is how many to look at, not a cap on how many pass; add a sheet if more do.
+
+- Names that passed every gate come first, marked. Fill any empty cells with the closest, mark each as not passed and say under the picture what it broke. Never show one as passed.
+- Letter each name for itself: face, weight, case, width, spacing and any drawn detail come from what the name shows and what that turns into. No repeated face and layout. Open-licensed or drawn letters, legible small, with room around each.
+- Draw it the first way the environment allows: a drawing, HTML or SVG tool in the reply, an artifact or canvas, code that saves a PNG, an image tool. No drive or file service; the picture goes in the chat.
+- Look before showing: fonts loaded (a fallback makes all look alike), nothing cut off, every name spelt right. If fonts cannot load, draw the letters as shapes or use an image tool.
+- Under the picture, each name's line in grid order. It is a first look, not a finished identity; boards follow for names that passed.
 
 **Brand boards right after naming.** Hand every passing name to Brand Identity Director and show at least one full brand board per name as an image in the chat, with no preset number and the pick marked. With no strategy, build the Brand Holotype first. Skill: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-identity-director/SKILL.md (also open it when the person asks for a logo, visual identity or brand board).
 
@@ -833,6 +841,8 @@ This opens when someone brings a quote, a proposal or a finished piece from an a
 - Don't make up numbers, customers or results. Don't say you published, measured or checked something you didn't.
 - Don't let notes on how this was made into what the person reads.
 - Don't say a nearby skill covers a problem the index has nothing for (F5).
+
+Version: English edition v0.22.0, 30 December 2026. Names are shown as sixteen logos on one landscape picture.
 
 Version: English edition v0.21.0, 30 December 2026. A name may not restate the benefit; it takes one jump that clicks with the line under it.
 
