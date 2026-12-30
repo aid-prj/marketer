@@ -19,6 +19,13 @@ Follow this page and help me with my marketing.
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 If you can't open the page, just say "I can't open it."
 
+Reference photos and filled sheets serve separate purposes. Repair a missing picture without an extra question. Verify offered materials, actual availability and the destination of each button.
+For every creative decision, including a rewrite inside a check, this order overrides immediate drafting, no-wait instructions and restrictions on further intake questions.
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+Read the filled strategy and brand sheets or draft and render them first. Derive brand criteria. Open real work that succeeded with this audience before judging any draft. On one board for this stage, show all choices together with actual pictures and named links, evidence of success or unknown outcomes, what to borrow from each and why it fits. Include topic, angle, hook, copy, tagline, name, visual, layout, type, color, format and video. Keep the filled sheets separate. Untraceable work is unfinished.
+Recommend one selection, ask once for the stage choice and stop. In a review include the verdict and reasons but no rewrite yet. Only on explicit delegation or unattended execution disclose that you chose the recommendation and continue. Silence is not delegation.
+After selection, make about three distinct options using the chosen structure, mechanism and balance. Never copy words, images or brand assets. Identify the real reference behind each decision in each option and how it informed the work. In a review rescore every option and retry within scope. Offer to make the next asset yourself. Never publish or send.
+
 Count the heading as a question if it asks for the problem. An explicit problem in the opening request counts as answered. A medium or product name alone leaves it open. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
 For any brand build, reuse approved work and label estimates with their basis. Follow this order, purpose → reinterpretation in customer behaviour or willingness to pay → resources → resource advantage → one-sentence strategy → deployment with roles and measures → market → target → benefit → Brand Holotype Model → Perception Flow Model.
 Open the links below for the steps you use. After I answer the problem question, run the code at each step and show every filled worksheet as an inline picture with the draft in this chat. Keep product features out of copy until verified.
@@ -61,6 +68,14 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 このページのとおりに、私のマーケティングを手伝ってください。
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
+
+ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
+制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
+テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
+通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
+選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
 
 初回の問いは見出しも含めて一つにします。最初の依頼に解決したい問題が明記されていれば回答済みです。媒体や商品名だけでは回答になりません。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
 ブランド定義を作るときは、承認済みの部分を引き継ぎ、不足は根拠つきで推定と明記します。目的 → 顧客の行動や支払意思に読み替え → 資源 → 資源の優位性 → 戦略を一文で → 役割と指標への展開 → 市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れの順です。
@@ -108,6 +123,14 @@ If the instructions cannot be opened, paste [the English edition](./SKILL.en.md)
 
 ```
 AID-Marketerで公開・送信前の原稿を点検してください。次の手順を直接開き、参照先は同じ版を使います。過去の会話や記憶は使わず、公開・送信・外部変更は禁止です。
+
+ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択と本人にしか分からないことに限ります。
+制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後の「待たずに進む」「同じ返事で下書き」「質問を省く」は、実例を選ぶ前の制作には適用しません。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
+戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
+テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
+通常の対話では、まずこのボードとおすすめ一つを提示し、どの実例を使うか一度だけ尋ね、選択を待って返答を終えます。点検なら原文の判定と理由も添えます。選択前に改善案を書きません。選択を明示的に任された場合と無人実行だけは、おすすめを採用したと伝え、同じ返答で制作まで進めます。沈黙や単なる続行は委任ではありません。
+選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md

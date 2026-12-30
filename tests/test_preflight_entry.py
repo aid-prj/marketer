@@ -39,3 +39,18 @@ class PreflightEntry(unittest.TestCase):
             self.assertIn("/mnt/data", page)
             self.assertIn('display(Image(data=path.read_bytes(), format="png", embed=True))', page)
             self.assertIn('print(f"![{label}](sandbox:{path.as_posix()})")', page)
+
+    def test_decision_precedes_automatic_drafting_on_all_surfaces(self):
+        md = (ROOT / 'README.md').read_text(encoding='utf-8')
+        prompts = md.split('## How to use it', 1)[1].split('```')[1:6:2]
+        for text in prompts + [FirstRun().text] + [
+            (ROOT / name).read_text(encoding="utf-8") for name in ('SKILL.md', 'SKILL.en.md')
+        ]:
+            start = text[:1700]
+            self.assertIn(LIBRARY + "main/docs/creative-decisions.md", start)
+            if '実例' in start:
+                for term in ('一枚の比較ボード', '実物画像', '成果不明', '選択を待って', '無人実行', '約3案', '未完了'):
+                    self.assertIn(term, start)
+            else:
+                for term in ('one board', 'pictures', 'ask once', 'unattended', 'Untraceable'):
+                    self.assertIn(term, start)
