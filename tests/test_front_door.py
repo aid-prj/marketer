@@ -107,6 +107,9 @@ class FrontDoorTest(unittest.TestCase):
                 self.assertIn(LIBRARY + "main/scripts/chat_reply.py", page)
                 for term in ("python3 scripts/chat_reply.py record.json", "--images", "--reply reply.md"):
                     self.assertIn(term, page)
+                for term in (("acceptance and destination", "13A") if name == "SKILL.en.md"
+                             else ("受付の事実と窓口", "13A")):
+                    self.assertIn(term, page)
                 opening = page.split("\n## ", 1)[0]
                 for term in (("supplied", "going forward", "outside code", "pending approval")
                              if name == "SKILL.en.md" else

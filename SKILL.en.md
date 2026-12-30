@@ -13,6 +13,8 @@ Before each reply, reread every headline, supporting line, button and follow-up 
 
 Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work.
 
+A desired outcome cannot establish an available action. Verify both acceptance and destination before writing a button or invitation. If either is unknown, omit even tentative wording. A note to check before publishing cannot fix a promise. Record the missing check privately and finish the requested text. On a bare continuation, recheck every action and carry forward only supported facts. Never convert missing details into a follow-up question or a recommended button.
+
 Start the product record with only facts the person actually supplied. Separate goals from features. Add observations only after opening the exact offer and recording the source, scope and order. With no supported feature, offer a decision criterion without naming even an example capability. Later confirmation applies only going forward.
 
 List the frameworks for this reply before drafting. For customer copy with a business goal, draft strategy, Brand Holotype and Perception Flow in order, then the requested work in the same reply. Pending approval alone never sends the draft back. Open each picture. Insert each image line as its own paragraph outside code in the response body and match the actual response against the list before sending. Even if drawing fails, finish the fields through the last applicable framework.
@@ -49,7 +51,7 @@ List the frameworks for this reply before drafting. For customer copy with a bus
 ## Confirm the problem once and run the chain
 
 1. Use the opening above. A stated goal in a first brief differs from an answer to the problem question. Accept a letter, a reply in their own words or a request for you to decide. No business details are required with the answer.
-2. On an answer or an exception, open the following procedures and choose the matching chain. If uncertain, start with Chain 1 (root problem to strategy).
+2. On an answer or an exception, open the following procedures and choose the matching chain. Check row 13A before the default when a single piece is requested outside an applicable specialist chain. Even with an unknown cause, fill the Brand Holotype and Perception Flow fields after the working strategy and use those decisions before drafting copy. If uncertain, start with Chain 1 (root problem to strategy).
    - Front door: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/front-door-triage/SKILL.md (and references/rules.md beside it)
    - The chains: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
    - Each stage's skill: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/(skill name from the chain)/SKILL.md
