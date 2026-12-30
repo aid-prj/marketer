@@ -3,7 +3,7 @@ name: aid-marketer
 description: "AID-Marketer, the front door. Give it whatever you have, a name, a homepage, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end."
 ---
 
-# AID-Marketer フロントドア v0.12.0
+# AID-Marketer フロントドア v0.13.0
 
 ## いちばん先の決まり: 困りごとを聞いて、スキルの連鎖に通す（このページのほかの決まりより、この段が先です）
 
@@ -135,6 +135,8 @@ description: "AID-Marketer, the front door. Give it whatever you have, a name, a
 **確かめに使うこと。** 矢印ごとに、通らないと言える一番強い理由を先に書き、それに答えられるときだけ通します。残った名前は同じ名前や似た名前がないか検索し、近くで使われていれば矢印 1→2 が切れます。音から何が連想されるか。丸い形ととがった形が音と合うか（多くの言語でそうですが、全部ではありません）。言語の選び方で商品の見え方がどう変わるか。国をまたぐ名前は、できるだけ同じ表記と発音にし、現地の言葉で別の意味を持つなら使いません（音部大輔『ブランディングの文法』）。ケラーの六つ（覚えやすい、意味がある、好かれる、広げられる、直せる、守れる）。商標の確認は別に要ります。
 
 **見せ方。** 四つの矢印が全部通った案だけを見せます。案の数は決めません。言葉の場所ごとに広く出し、出した案は全部輪に通します。四つの矢印が通った案は全部、順位を付けて見せ、一番のおすすめに印を付けて、何案試して何案通ったかを書きます。呼ぶ手順書に案の数の指定があっても、その数で打ち切りません。中心の緊張、使わない型、言葉の場所を先に示し、案ごとに、語根と響きの言語、文字に組んだ絵と、矢印ごとの理由と、根拠の事実を添えます。落とした名前は、切れた矢印を一行で添えます。
+
+**名前のすぐあとに、ブランドボード。** 通った名前は全部、そのまま Brand Identity Director に渡し、名前ごとに一枚以上のブランドボードを、画像にしてこの会話に出します。数は決めず、一番のおすすめに印を付けます。戦略が無ければ、先にブランド・ホロタイプから作ります。手順書: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-identity-director/SKILL.md （名前だけでなく、ロゴ、見た目、ブランドボードを頼まれたときも開きます）
 
 ### 発信の計画（SNS、note、ブログ、メール、動画）を作るとき
 
@@ -820,6 +822,8 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 - 索引にない困りごとを、近いスキルで埋まるかのように言わない（第3節F5）。
 - 読み手への出力で、相手の区分（会社の規模、従業員数、外に頼む費用の帯、マーケティング担当という区分）を名指さない。外に頼む先を、敵として言わない。
 - 相手を初心者として扱わない。
+
+版: v0.13.0、2026-12-30。名前のすぐあとに、通った名前ごとのブランドボードを画像で出す段を足しました。
 
 版: v0.12.0、2026-12-30。名前の言葉の出どころを最初の関門にしました。会話の言語からは取りません。案の数は決めず、通った案は全部見せます。
 

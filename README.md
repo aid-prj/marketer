@@ -47,6 +47,8 @@ When one step is done, AID-Marketer asks what is next and runs the next proven s
 
 ## Version and updates
 
+Version 0.13.0 (30 December 2026): passing names go straight on to full brand boards, shown as images.
+
 Version 0.12.0 (30 December 2026): names never take their words from the language of the chat unless the product belongs to that culture, and there is no preset number of names.
 
 Version 0.11.0 (30 December 2026): content plans start from a bank of real, sourced finds; titles come from the bank, ranked, with no set number of posts.
