@@ -21,3 +21,12 @@ class AgencyEntry(unittest.TestCase):
             self.assertIn("Midjourney V9", page)
             self.assertIn("Muse Video", page)
             self.assertTrue("接続をまとめて" in page or "missing connections" in page)
+
+    def test_direct_private_generation_including_the_short_entry(self):
+        prompts = (ROOT / "README.md").read_text().split("## How to use it", 1)[1]
+        routes = prompts.split("## What you get back", 1)[0].split("```")[1::2]
+        self.assertEqual(len(routes), 6)
+        for page in routes + [FirstRun().text, (ROOT / "SKILL.md").read_text(), (ROOT / "SKILL.en.md").read_text()]:
+            self.assertIn(LIBRARY + "main/docs/ad-models.md", page)
+            self.assertTrue(("仲介サービス" in page and "非公開" in page) or
+                            ("intermediaries" in page and "private handling" in page))
