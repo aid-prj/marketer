@@ -26,8 +26,8 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Markete
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
-https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
-https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype-model/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md
 
 If the runtime cannot reach GitHub, start the answer turn by running the Offline PNG renderer from the opened run-evidence.md in Python. Fill all fields using a local font, display and check each chat PNG, and embed the pictures before presenting the copy. Check the dedicated A4 separately.
 
@@ -56,8 +56,8 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Markete
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
-https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
-https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype-model/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md
 
 実行先からGitHubにつながらない場合は、回答後の最初の作業として、読み込んだ run-evidence.md の「Offline PNG renderer」をPythonで実行してください。日本語フォントで型ごとに全欄を埋めた会話用PNGを作り、表示して確認し、各画像を返答に埋め込んでから文案を示してください。専用A4の検証は別に扱います。
 
@@ -75,6 +75,12 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perce
 Your AI checks the material before suggesting anything. On a new consultation it gives useful help and asks which problem to solve only if you have left it open. You can reply in your own words or let it choose. No business name or location is required. If you already answered, are continuing a project or need urgent help, the work proceeds directly.
 
 If the instructions cannot be opened, paste [the English edition](./SKILL.en.md) or [the Japanese edition](./SKILL.md) into chat. The [procedure list](./SKILL_LINKS.md) helps find individual stages. For a review, provide the links to both revisions and use those versions throughout.
+
+### Finding a renamed skill
+
+The entry points remain [aid-marketer](./SKILL.md) and [aid-marketer-en](./SKILL.en.md). Search the library's [index](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills-index.json) by current name, previous name or full legacy code. Open the listed path, following `redirect_to` where present. The [code map](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/LEGACY_ID_MAP.csv) also lists destinations. FW-JO-027 remains searchable in both entry documents and resolves to `marketing-problem-triage` in the library.
+
+旧コードや旧名は[スキル集の索引](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills-index.json)で検索できます。たとえば FW-JO-001 の現在の名前は `perception-flow-model` です。旧コードをURLに入れず、対応する行の `path` を開いてください。
 
 ## What you get back
 

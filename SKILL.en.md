@@ -45,9 +45,9 @@ Credit 音部大輔 (Daisuke Otobe), 『ブランディングの文法』, for t
 
 - Distinguish what the brand does (function) from what the person gains (benefit). Consider personal enjoyment through using, conserving or building abilities, social enjoyment in relationships and vicarious enjoyment through another person's experience. Ground the benefit in the actual occasion. Use “benefit” for that gain and retain distinct meanings such as principles and monetary value.
 - Identify a positive reason to choose and a reason to act now. Remove a barrier when both existing intent and a specific obstacle are supported. Non-purchase alone establishes neither.
-- In the [Perception Flow Model](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md) draft perceptions before observable actions. Keep the brand personality consistent. Select stimuli and carriers per transition without forcing identical wording across touchpoints.
+- In the [Perception Flow Model](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md) draft perceptions before observable actions. Keep the brand personality consistent. Select stimuli and carriers per transition without forcing identical wording across touchpoints.
 - Commission creative work through the [creative brief Ver.4.0](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-brief/assets/creative-brief-template.md). Carry forward the stimulus number, perceptions and actions on each side. It remains unapproved until both leads sign and date it. Unbriefed requests create no automatic obligation.
-- For [campaign verification](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-three-stage-verification/SKILL.md) reconstruct loyal users' experience before launch, read early signals during the activity and separate the underlying mechanism from the team's intervention afterwards. Inspect the artifact separately.
+- For [campaign verification](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model-three-stage-verification/SKILL.md) reconstruct loyal users' experience before launch, read early signals during the activity and separate the underlying mechanism from the team's intervention afterwards. Inspect the artifact separately.
 
 purpose → reinterpretation in customer behaviour or willingness to pay → resources → resource advantage → one-sentence strategy → deployment with roles and measures → market → target → benefit → Brand Holotype Model → Perception Flow Model. Reuse approved work within scope. Research gaps and label estimates with grounds and a check beside the picture. Never assume a feature, approval or consent.
 
@@ -84,9 +84,9 @@ purpose → reinterpretation in customer behaviour or willingness to pay → res
 
 1. Use the opening above. Distinguish a requested medium from an explicit statement of the problem. Accept a letter, a reply in their own words or a request for you to decide. No business details are required with the answer.
 2. On an answer or an exception, open the following procedures and choose the matching chain. Check row 13A before the default when a single piece is requested outside an applicable specialist chain. Even with an unknown cause, fill the Brand Holotype and Perception Flow fields after the working strategy and use those decisions before drafting copy. If uncertain, start with Chain 1 (root problem to strategy).
-   - Front door: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/front-door-triage/SKILL.md (and references/rules.md beside it)
+   - Front door: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-problem-triage/SKILL.md (and references/rules.md beside it)
    - The chains: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
-   - Each stage's skill: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/(skill name from the chain)/SKILL.md
+   - Each stage's skill: Look up each stage named in the chain in the selected revision of the [skill index](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills-index.json) and open the exact `path` given there (section 5).
 3. Resume at the first unfinished stage. Research gaps and complete all feasible stages through the requested output in this reply. Even for a standalone task, draft missing prerequisites, mark assumptions and return to the requested stage. A missing fact blocks only the judgment it controls. Give a conditional draft and what would settle the issue. Do not wait at handoffs or require interim approval. Honour an explicit request to pause.
 4. Keep factual checks, safety, rights and consent intact. Approval applies only to the exact item and scope approved. Publishing, sending, spending, contacting others, using material that requires consent, changing live systems and irreversible actions require explicit authority for that act and applicable consent. Never infer permission from a draft, a choice, silence or “continue”.
 
@@ -128,10 +128,10 @@ Apply this to every framework used, in chains and direct work. Show the framewor
    What passes on is who, against what, why they choose and what the brand is. No sheet picks one topic or scene that everything published must follow. Where a called skill picks a first scene or a single message, that is about one piece, not the subject of the whole plan.
 5. **Render and attach each filled sheet in the conversation.** Do this while drafting each stage. “Show it here” and “no Drive” still need pictures. A document may also carry the fields.
    - **General sheets.** From the selected library revision, open [the renderer](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/scripts/render_chat_sheet.py) and its requirements. Write UTF-8 JSON for this run with `title`, `fields` (ordered pairs of label and value, e.g. `[["label","value"]]`), `source`, `reason`, `rejected` and `impact`. Use nonempty strings for labels, values and notes. Include the actual decision, framework fields and author credit. Pass the supported theme and its reason if applicable. Run `python3 scripts/render_chat_sheet.py sheet.json sheet.png` from the library root. Use separate paths per sheet.
-   - **Dedicated A4 sheets.** For Brand Holotype and Perception Flow, use their own schema, run theme, templates, validators and assets. Run `python3 skills/brand-holotype/template/render_sheet.py brand.json brand.png` or `python3 skills/perception-flow/template/render_sheet.py flow.json flow.png`. Include the required language for the flow sheet. Keep decision notes outside print JSON. Preserve the locked layout, checks and credit.
+   - **Dedicated A4 sheets.** For Brand Holotype and Perception Flow, use their own schema, run theme, templates, validators and assets. Run `python3 skills/brand-holotype-model/template/render_sheet.py brand.json brand.png` or `python3 skills/perception-flow-model/template/render_sheet.py flow.json flow.png`. Include the required language for the flow sheet. Keep decision notes outside print JSON. Preserve the locked layout, checks and credit.
    - **For an additional HTML view**, use the original template. Render and embed the actual image too.
-     - Brand Holotype Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/template/chat-sheet.html
-     - Perception Flow Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/template/chat-sheet.html
+     - Brand Holotype Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype-model/template/chat-sheet.html
+     - Perception Flow Model: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/template/chat-sheet.html
      - Every other framework: the common template https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html, filled with that framework's own box names.
    - **Use the template.** Open it, replace only the `null` on the data line (inside the `type="application/json"` tag) with that sheet's data (keys are listed inside the template) and change no other line. Don't draw a different diagram of your own.
    - Fill each sheet's top-level `theme` at run time. Use six-digit hex colours (`bg`, `ink`, `accent`, `rule`, `soft_fill`, `secondary_label`, `accent_tint`), a CSS family for `font` and a visible `reason` explaining the choices. For a `slide.html` link, append `#theme=` and the URL-encoded theme JSON to the existing fragment. Use a public-safe rationale. Apply the same rule to files and substitute drawings. Check the result against the reasons and for readability.
@@ -255,7 +255,7 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 - Look before showing: fonts loaded (a fallback makes all look alike), nothing cut off, every name spelt right. If fonts cannot load, draw the letters as shapes or use an image tool.
 - Under the picture, each name's line in grid order. It is a first look, not a finished identity; boards follow for names that passed.
 
-**Brand boards after naming.** Pass the screened names to [Brand Identity Director](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-identity-director/SKILL.md). Build missing Brand Holotype work first. Compare about 3 visual directions across the brief, recommend the best fit and show the boards as checked inline images. Also use this skill for a logo, identity or board request.
+**Brand boards after naming.** Pass the screened names to [Brand Identity Board Design](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-identity-board-design/SKILL.md). Build missing Brand Holotype work first. Compare about 3 visual directions across the brief, recommend the best fit and show the boards as checked inline images. Also use this skill for a logo, identity or board request.
 
 **Check each logo before showing it.** Do this for the logo sheet and the brand boards, and fix what fails.
 - The lettering itself works as the logo, and the order of reading (name, the line under it, the rest) is clear at a glance.
@@ -269,13 +269,13 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 
 **Skills to open, in order.** Each stage works from what the one before produced. Start at the first stage whose result is not already in hand.
 
-1. **Study what worked**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/research-protocol/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-review-mining-to-copy/SKILL.md
+1. **Study what worked**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-decision-research/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-reviews-to-ad-copy/SKILL.md
    For content and campaigns, also build the bank of finds here (see "Make the titles from a bank of finds"); titles are written from it after the sheets.
-2. **Strategy sheets**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+2. **Strategy sheets**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md
    - Whether a goal is given (sales, profit, numbers of people), the job decides how to grow, or a goal is still missing, make the Strategic Syntax Model before the Brand Holotype Model: strategy, then brand definition, then Perception Flow (音部大輔『ブランディングの文法』). Run it from even a one-line request and research what is missing. It decides where resources go; it does not narrow what gets published to one topic.
 3. **Story** (when the sheets show one is needed): https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **Kinds and calendar (a calendar only when the person gave a number or period)**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md. To compare openings: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
-5. **Check**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/insight-first-content-gate/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
+5. **Check**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-insight-check/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
 
 **The questions a plan answers.** Each is answered from this run's finds and the person's facts. There is no set answer, and "none needed" is an answer when the finds say so.
 
@@ -474,11 +474,11 @@ These are starting points after intake. Use the actual diagnosis, chain and prio
 
 ## 4. The index
 
-310 rows: the 309 proven skills and SK-W36, by step. FW-JO-027 is this front door itself. It's listed for the record and is never a destination. After each name stands what the skill does. When you name a framework to the person, or announce what will come back, build on these words.
+310 rows: the 309 proven skills and SK-W36, by step. FW-JO-027 is a search alias in this front-door index. It does not direct a chain back to this page. The library resolves that code to the triage skill. After each name stands what the skill does. When you name a framework to the person, or announce what will come back, build on these words.
 
 #### The front door itself (never a destination)
 
-- FW-JO-027: the record of this front door itself
+- FW-JO-027: the record of this front door itself, `aid-marketer-en` in English and `aid-marketer` in Japanese. In the library, the same code opens `marketing-problem-triage`.
 
 #### Step 1: Look at the situation
 
@@ -730,7 +730,7 @@ These are starting points after intake. Use the actual diagnosis, chain and prio
 - FW-EXP-004: Multi-Armed Bandits. Plan a test that shifts traffic to better versions while it runs, after Scott and Russo.
 - FW-EXP-006: Synthetic Control. Estimate the effect on one treated area or shop by weighting untreated ones into a comparison, after Abadie and co-authors.
 - FW-EXP-007: Conversion Lift. Design or read a conversion lift study with random test and control groups, after Gordon and co-authors.
-- FW-EXP-008: Google Brand Lift. Design or read a Google Brand Lift study: exposed and baseline groups, lift in awareness, recall or intent, and enough responses.
+- FW-EXP-008: Brand Lift Study Design (Google Brand Lift, legacy alias). Design or read a Google Brand Lift study: exposed and baseline groups, lift in awareness, recall or intent, and enough responses.
 - FW-EXP-009: Trimmed Match. Estimate return on ad spend from paired areas with the trimmed match method of Chen and Au, which drops the most unusual pairs.
 - FW-EXP-010: Switchback Experiments. Design a test that switches one unit on and off over time, after Bojinov, Simchi-Levi and Zhao.
 - FW-EXP-011: CUPED. Make an A/B test more precise with data from before it began, by the CUPED method of Deng, Xu, Kohavi and Walker.
@@ -828,11 +828,11 @@ These are starting points after intake. Use the actual diagnosis, chain and prio
 ## 5. Running a skill
 
 - Handing over means opening the skill itself, or the skill's own text. Never a description of it.
-- **How to open it.** The full text of every skill is at this address. Put the skill's current name in place of <ID>, not its ID from section 4. The list of addresses below gives the name for each ID.
-
-  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/<ID>/SKILL.md
-
-  FW-JO-001, for example, is at https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md . If you can't open an address you put together yourself, open it from the list of all addresses: https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL_LINKS.md (its headings are in Japanese, but the IDs, names and addresses are the same).
+- **How to open it.** Match the current name, previous name or full code from section 4 against `name`, `previous_name` or an entry in `legacy_ids` in [skills-index.json](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills-index.json). Use the library revision selected for this run. For a record with `redirect_to`, look up its destination and open the destination's `path`. For all other records, open the listed `path` directly. Never use a code as a folder name or guess a URL from a language suffix.
+  - You can also look up an old code in [LEGACY_ID_MAP.csv](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/LEGACY_ID_MAP.csv). Use the mapped path at that revision. Preserve the distinction between source and delivery languages even if a name has changed.
+  - For a group heading such as SK-W05, use the procedure list to select the full code for the source and delivery languages. SK-W15-JE now has the name `note-and-x-seo-writing-ja`. Check the scope to distinguish it from `seo-writing-ja` (SK-W12-JA) for native Japanese copy.
+  - For an internal approval proposal, the old codes FW-DM-026 and SK-DM-026 both resolve to `internal-approval-proposal`.
+  - For example, FW-JO-001 opens https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-model/SKILL.md . If that location cannot be opened, use the matching row of [the procedure list](https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL_LINKS.md) at the selected front-door revision. Its headings are in Japanese, but the codes, names and addresses are the same.
 - Read the complete procedure. Retry inaccessible links using the publisher's other view of the same revision. If still unavailable, identify the unread method and continue with the work supported by accessible sources. Never claim execution from a name or memory. Only request missing text if essential to an unresolved decision, after supplying the usable draft.
 - Carry facts, working assumptions, prior outputs and their approval scope through F9. Use each method's fields, judgment and prohibitions. Explain the result in the reader's language. Translate labels as appropriate and keep framework names and source credits visible. Follow the opening evidence and inline image steps for every framework.
 - Run consecutive stages without a pause. On a missing goal use section 1. If a finding changes, indicate the revised work and dependencies.

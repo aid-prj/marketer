@@ -58,13 +58,50 @@ class FrontDoorTest(unittest.TestCase):
         variants = re.findall(r"^- (SK-W\d+)-(JE|EN):[^\n]+\n +"
                               + re.escape(LIBRARY) + r"[^\n]+/skills/([^/]+)/SKILL.md", links, re.M)
         self.assertTrue(variants)
+        # Look up the approved Japanese-source routes explicitly. Legacy JE
+        # codes remain searchable even where the new name has a different suffix.
+        japanese_source = {
+            "SK-W05": "article-outline-ja-to-en",
+            "SK-W08": "x-single-posts-ja-to-en",
+            "SK-W11": "substack-post-ja-to-en",
+            "SK-W13": "line-editing-ja-to-en",
+            "SK-W14": "fact-checking-ja-to-en",
+            "SK-W15": "note-and-x-seo-writing-ja",
+            "SK-W19": "framework-explainer-ja-to-en",
+        }
         by_job = {}
         for job, language, folder in variants:
-            self.assertTrue(folder.endswith("-" + language.lower()), (job, folder))
+            if language == "JE":
+                self.assertEqual(folder, japanese_source[job], (job, folder))
+            else:
+                self.assertTrue(folder.endswith("-" + language.lower()), (job, folder))
             by_job.setdefault(job, {})[language] = folder
+        self.assertEqual(set(by_job), set(japanese_source))
         for job, folders in by_job.items():
             self.assertEqual(set(folders), {"JE", "EN"}, job)
             self.assertNotEqual(folders["JE"], folders["EN"], job)
+
+    def test_front_door_aliases_and_current_routes(self):
+        for filename, name in (("SKILL.md", "aid-marketer"), ("SKILL.en.md", "aid-marketer-en")):
+            page = (ROOT / filename).read_text(encoding="utf-8")
+            self.assertIn("\nname: " + name + "\n", page)
+            self.assertIn(LIBRARY + "main/skills/marketing-problem-triage/SKILL.md", page)
+            self.assertNotRegex(page, r"skills/(?:<ID>|〈ID〉|FW-[A-Z0-9-]+)/SKILL\.md")
+        for filename in ("SKILL.md", "SKILL.en.md", "SKILL_LINKS.md", "README.md"):
+            page = (ROOT / filename).read_text(encoding="utf-8")
+            for term in ("FW-JO-027", "marketing-problem-triage", "skills-index.json",
+                         "LEGACY_ID_MAP.csv", "redirect_to", "aid-marketer-en"):
+                self.assertIn(term, page, (filename, term))
+        links = (ROOT / "SKILL_LINKS.md").read_text(encoding="utf-8")
+        for code, skill in (("FW-JO-001", "perception-flow-model"),
+                            ("FW-BR-001", "brand-holotype-model"),
+                            ("FW-EXP-008", "brand-lift-study-design"),
+                            ("FW-DIA-010", "marketing-reality-check")):
+            self.assertRegex(links, rf"(?m)^- {code}:[^\n]+\n +"
+                             + re.escape(LIBRARY + "main/skills/" + skill + "/SKILL.md") + "$")
+        helper = (ROOT / "references/marketing-reality-check.md").read_text(encoding="utf-8")
+        self.assertIn("\nname: marketing-proposal-reality-check\n", helper)
+        self.assertIn(LIBRARY + "main/skills/marketing-reality-check/SKILL.md", helper)
 
     def test_opening_and_sheet_delivery_survive_copy(self):
         english = (ROOT / "SKILL.en.md").read_text(encoding="utf-8")
@@ -86,7 +123,8 @@ class FrontDoorTest(unittest.TestCase):
                     self.assertIn(term, page)
                 for obsolete in ("five or six frameworks", "五つか六つ", "ask for the town",
                                  "Between skills you stop", "スキルの合間では必ず止まって",
-                                 "japanese-x-channel", "x-hook-and-post-scorer-ja"):
+                                 "japanese-x-channel", "x-hook-and-post-scorer-ja",
+                                 "note-article-to-x-posts-ja", "x-post-openings-and-scoring-ja"):
                     self.assertNotIn(obsolete, page)
 
     def test_checks_are_available_even_before_long_reference_sections(self):
@@ -141,8 +179,8 @@ class FrontDoorTest(unittest.TestCase):
         self.assertEqual(len(starts), 2)
         for prompt in (*starts, FirstRun().text):
             for path in ("docs/run-evidence.md", "docs/Marketer_Problem_Spectrum_Chain_Router_v6.md",
-                         "skills/ficc-strategy-quadrant/SKILL.md", "skills/brand-holotype/SKILL.md",
-                         "skills/perception-flow/SKILL.md"):
+                         "skills/ficc-strategy-quadrant/SKILL.md", "skills/brand-holotype-model/SKILL.md",
+                         "skills/perception-flow-model/SKILL.md"):
                 self.assertIn(LIBRARY + "main/" + path, prompt)
         for prompt in starts:
             self.assertIn("Offline PNG renderer", prompt)
@@ -169,7 +207,7 @@ class FrontDoorTest(unittest.TestCase):
         starts = readme.split("## How to use it", 1)[1].split("```")[1:4:2]
         for prompt in (*starts, FirstRun().text):
             self.assertLess(prompt.index("strategic-syntax-model/"), prompt.index("ficc-strategy-quadrant/"))
-            self.assertLess(prompt.index("brand-holotype/"), prompt.index("perception-flow/"))
+            self.assertLess(prompt.index("brand-holotype-model/"), prompt.index("perception-flow-model/"))
             self.assertIn("--draft draft.md", prompt)
             self.assertIn("display_sheet(path)", prompt)
             self.assertIn("embed=True", prompt)
@@ -177,7 +215,7 @@ class FrontDoorTest(unittest.TestCase):
         for name, order in (("SKILL.md", "市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れ"),
                             ("SKILL.en.md", "market → target → benefit → Brand Holotype Model → Perception Flow Model")):
             page = (ROOT / name).read_text(encoding="utf-8")
-            for term in ("音部大輔", "Ver.4.0", "perception-flow-three-stage-verification/", order):
+            for term in ("音部大輔", "Ver.4.0", "perception-flow-model-three-stage-verification/", order):
                 self.assertIn(term, page)
             self.assertNotIn("infer a working problem", page)
             self.assertNotIn("最初の問いには、受け取った内容から自分で答えます", page)
@@ -185,7 +223,7 @@ class FrontDoorTest(unittest.TestCase):
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")
-            for skill in ("brand-holotype", "perception-flow"):
+            for skill in ("brand-holotype-model", "perception-flow-model"):
                 self.assertIn("python3 skills/" + skill + "/template/render_sheet.py", page)
             self.assertIn(LIBRARY + "main/scripts/render_chat_sheet.py", page)
             for key in ("title", "fields", "source", "reason", "rejected", "impact"):
