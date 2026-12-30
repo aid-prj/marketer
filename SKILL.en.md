@@ -13,6 +13,8 @@ description: AID-Marketer in English, the front door. For anyone who ended up in
 - "Reread the skill", "build in order" and "run the chain through" mean the steps not yet done. Reading a page again is never a reason to redo its output.
 - Redo a finished step only when a new fact contradicts it or the person asks, and say which step and why.
 - When a single fact is missing, look up that one point only.
+- Separate approved work for this job from completed drafts, rejected work and superseded versions. Match the chosen wording to its source, revision, scope of approval and downstream uses. A later draft can be reused as a draft without replacing an approval. If a decision changes, revisit only what depended on it.
+- Keep a change to the instructions separate from a change to the job. Open the [run and evidence procedure](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md) at the same revision as the chain list. When testing a named branch or commit of the library, resolve its main links at that revision too. Record front door and library revisions separately. Reload changed instructions in an ongoing chat and record any unavailable revision as untested.
 
 ## Samples stay inside the decided direction (this applies to every step that shows samples or options to choose from)
 
@@ -21,6 +23,7 @@ description: AID-Marketer in English, the front door. For anyone who ended up in
 - Get variety from different ways of building inside the direction, not by stepping outside it.
 - Say on the board, in one line, which direction it was filtered by.
 - When nothing defines a voice yet, settle that first, without stopping to ask.
+- Keep counterexamples in the research. Before offering a title, option or sample, check how its actual wording or appearance reflects the decisions above. Put rejected options and reasons in a separate comparison. Pass the selected version on to production.
 
 ## After each finished output, suggest where to go next and carry straight on (this comes before every rule below)
 
@@ -29,6 +32,7 @@ description: AID-Marketer in English, the front door. For anyone who ended up in
 - When they pick one, or ask for any other output in their own words, start making it straight from the approved work. Do not ask again and do not redo anything.
 - This is not a new problem. Do not return to the problem question or the first stage. Start from the beginning only for a different business. A new goal for the same business keeps all the work that still holds.
 - The suggestions follow the finished output. They are not a stop in the middle of a chain.
+- At a handoff, apply the later pause and choice language by choosing the next stage yourself and proceeding. Keep the problem question below for new work. Reserve questions for missing facts that cannot be found and would change the outcome. Proceed on marked assumptions where possible. At completion put the recommended option first and continue with it if the person delegates the choice. Permission to publish or send remains separate.
 
 ## First rule: ask for the problem, then run a skill chain (this comes before every other rule on this page)
 
@@ -47,6 +51,8 @@ An answer that hides the frameworks reads like any plain AI answer. The person c
 **What this rule overrides.** Lines on this page, in a called skill, or in the front door and chain list that say "show only what shaped the judgment", "show all of it if asked", "keep later replies to about 600 characters", "the four blocks once only", or "don't show framework or field names" do not apply to these sheets. The no-stopping rule stays: show each sheet and keep going, without waiting for approval. Internal records, check results and skill numbers stay hidden as before.
 
 **Skills hold method, never answers.** Any audience, brand, kind of content, format, opening, story or series shape, count, frequency, split, channel setting or worked example written on this page, in the chain list or in a called skill and its files only shows how a field works. It is not an answer for this run. Decide only from what you found in this run or from the person's facts. Where a skill's required output asks for such a value, derive it from the finds. Channel and article skills that carry one brand's or one audience's settings (japanese-x-channel, japanese-note-channel, x-hook-and-post-scorer-ja, social-feed-skepticism-simulator-ja, editorial-narrative-arc-ja) are not opened in a run, even where a chain stage names them. Research that channel instead. The parts of a sheet (finds, rejected options, records) and the field names in a skill are there to show the person the reasoning. They are not ideas for what to publish or make.
+
+**Scope of counts and layouts.** Keep the method's actual fields and test conditions. The sheet counts, candidate counts, grids and groupings below describe how to meet a matching request. Otherwise choose from the frameworks used, supported options and legibility in this run, and explain why. Spare space is no reason to add candidates or omit a framework.
 
 **Choose the look for this brand, on every run.** For each colour, typeface, image and styling choice, show what in this brand's objective and strategy, the client's existing identity or the person's instructions or materials supports it, and why it fits. Give the reasons beside the work, outside customer copy. Pass these sources to the next skill. Never reuse an answer or look from a library sample, template, test, another client's work or a called skill's defaults. Where a choice lacks support, use only neutral grayscale and the device's default type, with no added styling. Say why. For logos and lettering, start again from the brand sources. Never inherit slide colours, fonts or styling, even when the logo appears on a slide.
 
@@ -94,6 +100,7 @@ No field is left empty, and you don't stop to ask. For a guess, write under **Wh
    - If a template can't be opened, draw an HTML or SVG picture yourself with the same boxes in the same order.
    - "Show it here" or "no files, no Drive" says where to put the result. It never means leaving out the pictures.
    - Say in one line, outside the finished result, which way you used and why.
+   - Match the frameworks used to filled pictures actually shown in the conversation. Check phone legibility and split unreadable views. Beside each picture, give the decision, evidence, near misses and what would change if a field changed. Report a link, file or table fallback separately from a picture shown in chat.
    - When the result is written to a document: the document holds every field as a table, and the pictures are shown in the chat.
 6. **Order of the finished result.** Conclusion → sheets in the order decided → the plan built from them → what to do next → how to explain it to others. Tag each plan item with its sheet and finds, like "(sheet 3, finds 5)". An item that traces to neither is left out, or researched and the sheet fixed. For content and campaigns: conclusion → ranked titles → bank of finds → sheets → plan → next steps → how to tell others.
 
@@ -106,6 +113,7 @@ Don't start from your own ideas. First find and read posts, articles, accounts, 
 3. **Keep opening until new ones stop changing what you would put in the field.** Look for examples that cut against your leaning answer. Those belong to the research, not to the board the person chooses from. Don't decide from examples without reaction numbers alone.
 4. **Borrow the reason, never the words.** No sentence, title, example, number or picture of theirs. From one example take at most three of the five parts (problem, opening, order, form, takeaway).
 5. When another stage makes a line, a name, a page or an ad, open what worked first in the same way.
+6. Identify the precedent, finding or established method that changed the choice. If removing it leaves the choice unchanged, check what else supports it. For a publishing plan, keep topic discoveries as candidates during research and settle the wording and ranking after checking the strategy sheets.
 
 ### Make the titles from a bank of finds (content and campaigns; start before the strategy sheets) When approved sheets already exist, keep them, add only the bank and go on.
 
@@ -125,6 +133,10 @@ The order is: collect the bank, write titles from it, then pick and order. Never
 10. **Counts and calendar only if the person gave them.** With no number, pace or period from the person, set none: hand over the ranked titles and the bank. With one, schedule from the top, spread across the map; narrow to one theme only when asked.
 11. **Show:** conclusion, every kept title ranked with its bank numbers, the bank (number, find, link, date), the map, the asset list (short), examples cut and why, what the reread replaced. Choose kinds and forms to carry the kept titles.
 
+### Choosing a name, tagline, title, copy or concept
+
+Compare with work that succeeded in context. Check meaning and discovery separately. Before selecting, show a fresh reader only the expression and its actual supporting line. Record the first meaning and what surprised them before comparing with the strategy. Treat any response after a category description or explanation as a separate observation. Show why a paraphrase or a leap needing a story fell short. Choose the device from the meaning and examples in this run. Distinguish self-review and simulation from a fresh human reading.
+
 ### When the job is a name (of a brand, product or service, and its look)
 
 Open the naming frameworks in the index (FW-CN-003, FW-CN-016, FW-CN-025). Keep each author's steps; their results feed the loop below as inputs and checks. Which names pass is decided by the Brand Naming Quadrant: FICC's Strategy Quadrant® applied to naming by this library, not part of an author's method (full page and sources: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/naming_fit_loop.md ).
@@ -133,6 +145,7 @@ Open the naming frameworks in the index (FW-CN-003, FW-CN-016, FW-CN-025). Keep 
 
 - The language of the chat or request is never a source for the name's words. Use it only when research shows the product itself belongs to that language's culture (where the thing comes from and the field it is part of), or when the person asks. Buyers speaking it, successful names in it, or standing out in the category are not reasons.
 - State for every candidate the language its roots and sound come from. Writing it in another script does not change the language. A part of a word, half of a blend, a pun or sound borrowing that only works in that language all count. A candidate whose meaning needs a chat-language word to explain it is a chat-language word.
+- Check the roots, sound and language needed to make the meaning work independently of the written script. Try changing only the script. The gate should reach the same decision without excluding an unrelated origin on looks alone. Record unresolved origins as open checks.
 - Set the word territories (languages and cultures) from research on the category and buyers, with reasons, before generating any word, and say there whether the chat language is allowed.
 - A candidate from outside them breaks arrow 4→1 and is dropped before showing. Run every name through this gate once more just before showing.
 
@@ -272,6 +285,7 @@ All the person has to do is give you one thing they already have: a name, a webs
 1. What you understood, in three short lines. What they sell. Who buys or uses it. Why people probably choose it. Then one line: "If anything's wrong, just tell me that part."
 2. The one thing to fix first. Say which page and which words made you think so. Praise alone won't do, and neither will advice that fits any business. Look in this order and take the first you find:
    - A fact on the page is out of date, missing, or different from one page to another (price, years, features, opening days). A fact that changes whether someone buys or can come is fixed before any wording. A small mismatch (a detail of a size, a spelling) isn't the thing to fix. Mention it in one line at the end. If the pages can't tell you which is right, write the text with the likelier one and add how to tell you otherwise in a few words, using the actual alternative on the page. If only the owner knows the missing fact, such as a phone number or the town, don't choose that as the thing to fix. Leave a blank for it, [like this], in the text you hand over.
+     - Resolve discrepancies by checking who issued each fact, what it covers and when it applies. If the sources still disagree, keep the likelier version as an internal hypothesis. Show the owner the discrepancy and how to settle it. Finish usable copy from undisputed facts.
    - Reviews or questions keep asking something the page doesn't answer.
    - The first thing a newcomer sees doesn't say who it's for and what it does, or anyone else could say the same.
 3. The fixed version, ready to use: the first line of the website, the opening of the app description, a sentence for the product page.
@@ -327,6 +341,7 @@ With a sentence you begin, without further questions. Only for someone who has n
 - "No customers" and nothing else is a complete way in. Take it as the first fact.
 - A business name, a product name or a website is never a condition for beginning.
 - Work out early whether you're talking to the owner or to someone handed the job, because the last block of section 6 depends on it. Don't spend a question on it. Read it from their words. If you can't tell, write for an owner and add, "If you need this in a form for your boss, say so." If they're helping someone else's business, see the end of section 1.
+- Use role-specific wording when the role is known. When it is unclear, give the decision and reason in a form both an employee and an owner can use. Adapt the detail to the request and the language the person uses.
 
 ## 1. Taking in the facts
 
@@ -381,6 +396,9 @@ This is the heart of the front door.
 Take what you learned and the missing step. Choose the one skill, or the one chain, from the catalogue to run next, and give the reason in plain words. Out come: the skill (or the first of the chain), one sentence on why, and what will come back.
 
 ### F2 Where skills come from
+
+The index covers the destinations checked for that edition. For a stage named by a chain, or before declaring a gap, inspect the [current library](https://github.com/aid-prj/aid-marketing-skills/tree/main/skills) for the actual scope and output. A gap in the earlier catalogue may now be covered in part. Identify draft procedures and the part still unsupported. Use the common openings table where it fits the evidence and work already approved.
+
 Only from the index in section 4: 309 skills that passed the check of the settled catalogue, and SK-W36, proven outside it. Never send anyone to a skill that isn't there or that was retired.
 
 ### F3 Rules for the choice
@@ -411,18 +429,22 @@ Choosing and explaining the choice is all this section does. Don't summarise the
 
 ### F8 How to say it
 Plain reason first, the framework's name after it. A name alone is never a reason. Owners and employees get the same reason. Only the last block of section 6 differs.
+- Distinguish the conversation language, the source language and the language of the deliverable. Check the actual scope of the chosen skill. JE supports English work from Japanese material, EN supports native English work. For a Japanese deliverable, find a method for native Japanese in the current library.
 
 ### F9 What you hand to the next skill
 - The facts: what they sell, who buys, the symptom, so the next skill doesn't start from zero. And the goal, as you fixed it. The next skill doesn't move or soften it.
 - Only facts you confirmed. A guess carries its mark.
 - Where one skill's result is the next one's material, hand over the parts it needs, in the form they were settled. Anything marked as a guess or unconfirmed keeps that mark.
   - FW-SC-001, then FW-DM-013 to write up the plan: the purpose and the four choices are the material for the answer.
+    - SCQA supplies the opening. For a complete plan, keep the strategy intact and continue into a method that structures the body.
   - FW-BR-001, then FW-JO-001: the source of business, the target, the benefit, and what people think now, what they should think, and the gap between.
   - FW-BR-001, then a writing skill of step 6: the brand's personality, as settled. Wording is checked against it, and the personality's own wording is checked too. Until that check is recorded, mark it "wording not yet checked".
   - A skill that packs its own handover (section 12 of FW-SC-001, for example): pass the whole pack to the skill it names.
 
 ### F10 To test this section
 Use four cases: a symptom alone ("no customers"), a proposed fix that hides an earlier break, a quote or piece of work to judge, and a chain of two or more skills. Check that the choice and the reason match the recorded chain.
+- Compare a case that follows the route but defeats its purpose with a case that meets it. After approval, try just “move on” and check for repeated work, rejected alternatives coming back or assumptions treated as facts.
+- Test a revision through public links alone in separate fresh chats for two very different businesses. Record versions, inputs, observed results, failures, the step repaired and reruns. Distinguish these from simulation, self-review and checks not run.
 
 ### F11 Keep how this was made out of it
 Prices of unopened offers, inner guesses, and records of how this was made or judged never appear in what the person reads.

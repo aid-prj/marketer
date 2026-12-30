@@ -8,6 +8,8 @@ AID-Marketer is the front door for people who have something to sell or to make 
 
 AID-Marketer does not start with jargon, a template, or a lecture. It starts with whatever you already have: a name, a website, a photo, a flyer or one sentence. Your product doesn't have to be online.
 
+People with marketing experience can start with the decision they face or a framework they want to use. The explanation follows the work and the audience, whatever the size or type of organisation.
+
 ## How to use it
 
 Copy this into the AI you already use, add your product or business on the last line, and send it.
@@ -45,7 +47,11 @@ After the first reply, every answer comes in plain words:
 
 When one step is done, AID-Marketer asks what is next and runs the next proven skill, for as long as you need it.
 
+For a chain, the problem question starts new work. Intermediate results pass straight to the next stage. Look for the filled framework pictures in chat, why the decisions were made and what was ruled out. Where pictures cannot be shown, the reply identifies the substitute. At the end, choose a suggested output or describe another in your own words. The next step reuses the work already approved.
+
 ## Version and updates
+
+Check the heading in the linked instructions for the current edition. The dated entries below describe earlier releases. Reload updated instructions in an ongoing chat and keep approved work. A version entry alone does not establish that a change passed a fresh chat test.
 
 Version 0.22.4 (30 December 2026): suggests where to go next and continues into your pick.
 
