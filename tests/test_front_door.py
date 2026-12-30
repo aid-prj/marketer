@@ -164,6 +164,23 @@ class FrontDoorTest(unittest.TestCase):
             self.assertIn("IPython.display.Image", prompt)
             self.assertTrue("利用者に結果が見える" in prompt or "visible to the user" in prompt)
 
+    def test_strategy_and_picture_steps_reach_the_actual_starts(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        starts = readme.split("## How to use it", 1)[1].split("```")[1:4:2]
+        for prompt in (*starts, FirstRun().text):
+            self.assertLess(prompt.index("strategic-syntax-model/"), prompt.index("ficc-strategy-quadrant/"))
+            self.assertLess(prompt.index("brand-holotype/"), prompt.index("perception-flow/"))
+            self.assertIn("display_sheet(path)", prompt)
+            self.assertIn("embed=True", prompt)
+            self.assertTrue("回答済みです" in prompt or "counts as answered" in prompt)
+        for name, order in (("SKILL.md", "市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れ"),
+                            ("SKILL.en.md", "market → target → benefit → Brand Holotype Model → Perception Flow Model")):
+            page = (ROOT / name).read_text(encoding="utf-8")
+            for term in ("音部大輔", "Ver.4.0", "perception-flow-three-stage-verification/", order):
+                self.assertIn(term, page)
+            self.assertNotIn("infer a working problem", page)
+            self.assertNotIn("最初の問いには、受け取った内容から自分で答えます", page)
+
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")

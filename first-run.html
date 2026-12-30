@@ -25,9 +25,11 @@ button { font: inherit; margin-top: 0.8em; padding: 0.5em 1.4em; background: var
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
 
-最初の提案から、資料を読んで調べ、機能、サービス、価格、実績は本人の事実か当該商品の資料で一つずつ確かめます。類似品や業種から機能を推測しません。根拠がないときは判断の軸と、何が分かれば選択が変わるかを示します。新しい相談では役に立つものを渡し、「解決したい困りごとは何ですか」と一度だけ聞きます。最初に目的が書かれていても、それを最初の候補にします。名前や所在地など別の質問を足しません。この質問に回答済みの場合、続き、緊急時は質問を省きます。
+最初の提案から、資料を読んで調べ、機能、サービス、価格、実績は本人の事実か当該商品の資料で一つずつ確かめます。類似品や業種から機能を推測しません。根拠がないときは判断の軸と、何が分かれば選択が変わるかを示します。新しい相談では役に立つものを渡し、「解決したい困りごとは何ですか」と一度だけ聞きます。目的だけで困りごとが不明なときは、その目的を最初の候補にします。名前や所在地など別の質問を足しません。この質問に回答済みの場合、続き、緊急時は質問を省きます。
 
-初回の問いは見出しも含めて一つにします。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
+初回の問いは見出しも含めて一つにします。最初の依頼に解決したい問題が明記されていれば回答済みです。媒体や商品名だけでは回答になりません。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
+
+困りごとの確認は一つの問いにまとめ、同じ返答で言い換えて重ねません。各段の冒頭で描画と画像添付ができるか確認し、使った型ごとに記入済みの画像をその場で貼ります。実例写真や状態の一覧は数えません。画像が出せないときは型ごとの未表示理由と記入内容を残し、文章で進められる作業を続けます。
 
 困りごとに回答があったら、頼まれた下書きと一緒に、使った型の記入済み画像をこの会話に表示してください。追加の依頼は不要です。本文を書き始める前に、各段で欄を埋め、その場でコード実行機能を使ってPNGを作り、開いて確かめます。最初の型で実際に試します。画像生成機能がなくても、Pythonと日本語フォントで描画できるかを確かめます。完成した画像は一枚ずつ本文に貼ります。一枚失敗しても、ほかの画像を保留しません。
 
@@ -47,9 +49,11 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evi
 
 別案の一語にも同じ根拠が要ります。機能の対象が分かっても、操作する位置や方法、使える範囲までは決まりません。実際に確認した説明より具体的になる部分は書かず、追加で調べることは質問にせず作業記録に残します。
 
-困りごとの確認は一つの問いにまとめ、同じ返答で言い換えて重ねません。各段の冒頭で描画と画像添付ができるか確認し、使った型ごとに記入済みの画像をその場で貼ります。実例写真や状態の一覧は数えません。画像が出せないときは型ごとの未表示理由と記入内容を残し、文章で進められる作業を続けます。
-
 最初の出力から、利用者に結果が見えるPythonの実行機能で、IPython.display.Image と display を使って記入済みのPNGをこの会話に直接表示してください。返信にも各画像を埋め込みます。再表示でも同じ手順を使い、内部での確認だけで表示済みとしません。
+
+ブランド定義を作るときは、承認済みの部分を引き継ぎ、不足は根拠つきで推定と明記します。目的 → 顧客の行動や支払意思に読み替え → 資源 → 資源の優位性 → 戦略を一文で → 役割と指標への展開 → 市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れの順です。
+
+下書きを出す前に、今回のPNGを利用者に見えるPythonで一枚ずつ display_sheet(path) に渡します。画像名の表示だけでは未完了です。関数が読めない場合は、pathlib の Path と IPython.display の Image、display を読み込み、同じ場所で display(Image(data=Path(path).read_bytes(), format="png", embed=True)) を使います。
 
 画像は前後に空行を入れ、一枚ずつ独立した段落にします。名前しか出ないときは run-evidence.md の「Recover a missing picture」に沿って、該当する画像だけ外側に余白を足し、元の内容を保って別名で保存し直します。会話に貼り直し、初回の表示と再表示を分けて確かめます。
 
@@ -59,6 +63,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evi
 
 使う手順は次のリンクから直接開きます。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md

@@ -19,10 +19,12 @@ Follow this page and help me with my marketing.
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 If you can't open the page, just say "I can't open it."
 
-Count the heading as a question if it asks for the problem. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
+Count the heading as a question if it asks for the problem. An explicit problem in the opening request counts as answered. A medium or product name alone leaves it open. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
+For any brand build, reuse approved work and label estimates with their basis. Follow this order, purpose → reinterpretation in customer behaviour or willingness to pay → resources → resource advantage → one-sentence strategy → deployment with roles and measures → market → target → benefit → Brand Holotype Model → Perception Flow Model.
 Open the links below for the steps you use. After I answer the problem question, run the code at each step and show every filled worksheet as an inline picture with the draft in this chat. Keep product features out of copy until verified.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
@@ -30,6 +32,8 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perce
 If the runtime cannot reach GitHub, start the answer turn by running the Offline PNG renderer from the opened run-evidence.md in Python. Fill all fields using a local font, display and check each chat PNG, and embed the pictures before presenting the copy. Check the dedicated A4 separately.
 
 From the first output, use the Python tool whose results are visible to the user. With IPython.display.Image and display, show each filled PNG directly in the chat. Embed each picture in the reply as well. Repeat this on recovery. An internal preview cannot confirm delivery.
+
+Before giving the draft, run display_sheet(path) for each PNG in a user-visible Python notebook. A filename alone leaves delivery open. If the helper is unavailable, import Path from pathlib and Image and display from IPython.display. Run display(Image(data=Path(path).read_bytes(), format="png", embed=True)) in that notebook.
 
 Give each picture its own paragraph with blank lines around it. If only a label appears, follow “Recover a missing picture” in run-evidence.md. Add space outside the affected sheet, preserve every original pixel and save under a fresh name. Reattach it and check initial display and recovery separately.
 
@@ -43,10 +47,12 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
 
-初回の問いは見出しも含めて一つにします。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
+初回の問いは見出しも含めて一つにします。最初の依頼に解決したい問題が明記されていれば回答済みです。媒体や商品名だけでは回答になりません。依頼文の目的は選択肢として言い切り、念押しの質問を続けません。回答済み、続き、緊急時はその問いも省きます。
+ブランド定義を作るときは、承認済みの部分を引き継ぎ、不足は根拠つきで推定と明記します。目的 → 顧客の行動や支払意思に読み替え → 資源 → 資源の優位性 → 戦略を一文で → 役割と指標への展開 → 市場 → 対象 → ベネフィット → ブランド定義 → 認識の流れの順です。
 使う手順は下のリンクから直接開いてください。困りごとに答えた後は、各段でコードを実行し、使った型を記入済みの画像にして、下書きと一緒にこの会話に貼ってください。確認できるまでは商品の機能を文案に入れないでください。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
@@ -55,12 +61,14 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perce
 
 最初の出力から、利用者に結果が見えるPythonの実行機能で、IPython.display.Image と display を使って記入済みのPNGをこの会話に直接表示してください。返信にも各画像を埋め込みます。再表示でも同じ手順を使い、内部での確認だけで表示済みとしません。
 
+下書きを出す前に、今回のPNGを利用者に見えるPythonで一枚ずつ display_sheet(path) に渡します。画像名の表示だけでは未完了です。関数が読めない場合は、pathlib の Path と IPython.display の Image、display を読み込み、同じ場所で display(Image(data=Path(path).read_bytes(), format="png", embed=True)) を使います。
+
 画像は前後に空行を入れ、一枚ずつ独立した段落にします。名前しか出ないときは run-evidence.md の「Recover a missing picture」に沿って、該当する画像だけ外側に余白を足し、元の内容を保って別名で保存し直します。会話に貼り直し、初回の表示と再表示を分けて確かめます。
 
 私の商品か会社（名前、ホームページ、写真、ひとこと。どれか1つ）：
 ```
 
-Your AI checks the material before suggesting anything. On a new consultation it gives useful help and asks which problem to solve, even if you included a goal. You can reply in your own words or let it choose. No business name or location is required. If you already answered, are continuing a project or need urgent help, the work proceeds directly.
+Your AI checks the material before suggesting anything. On a new consultation it gives useful help and asks which problem to solve only if you have left it open. You can reply in your own words or let it choose. No business name or location is required. If you already answered, are continuing a project or need urgent help, the work proceeds directly.
 
 If the instructions cannot be opened, paste [the English edition](./SKILL.en.md) or [the Japanese edition](./SKILL.md) into chat. The [procedure list](./SKILL_LINKS.md) helps find individual stages. For a review, provide the links to both revisions and use those versions throughout.
 

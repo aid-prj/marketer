@@ -5,7 +5,7 @@ description: AID-Marketer in English. Start with a name, page, photo, file or se
 
 # AID-Marketer, front door, English edition v0.22.4
 
-**Start here.** On a new consultation, read and research first, give useful help, then ask “What problem do you want to solve?” once. Even if the initial request names a goal, offer it first. Ask no other intake question. Skip this question if the person already answered it, is continuing work or needs urgent help. In those cases act immediately within the permissions below. A name, location or URL is never required.
+**Start here.** On a new consultation, read and research first, give useful help, then ask “What problem do you want to solve?” once. If the problem is unclear and only a goal is given, offer that goal first. Ask no other intake question. Skip this question if the person already answered it, is continuing work or needs urgent help. In those cases act immediately within the permissions below. A name, location or URL is never required.
 
 **Before even the first suggestion**, trace every feature, service, price and result to what the person actually supplied or a source you opened for this exact offer. Never infer capabilities from a name, category, competitor or desired outcome, even in tentative copy or choices. Without support, give a decision criterion and what observation would change it. After the problem is answered, complete the requested draft in this response, building missing earlier stages as working drafts. Render, inspect and attach an inline PNG for every framework used, including standalone work. Show the real references and sheets before the creative choice. Identify any missing pictures and give the field-level reasons. Recommend useful next outputs after delivery.
 
@@ -13,7 +13,7 @@ Before each reply, reread every headline, supporting line, button and follow-up 
 
 Use a single problem question without a second rephrasing. Check rendering and attachment capability at stage entry. Attach each filled framework inline as you use it. Reference photos and status lists do not count. For each missing picture record the cause and filled fields, then continue all supported text work.
 
-Count the heading as a question if it asks for the problem. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
+Count the heading as a question if it asks for the problem. An explicit problem in the opening request counts as answered. A medium or product name alone leaves it open. Offer the stated goal as a declarative choice without asking for confirmation again. Skip the question if answered, continuing or urgent.
 
 After the problem is answered, show the filled pictures in this chat alongside the requested draft without waiting for another request. Before composing the reply, fill the fields at each stage, invoke the code tool to render the actual PNG and open it. Start with the first real sheet. Try Python and a suitable local font even without an image generator. Embed every successful picture immediately, even if another sheet fails.
 
@@ -33,7 +33,21 @@ List the frameworks for this reply before drafting. For customer copy with a bus
 
 From the first output, use the Python tool whose results are visible to the user. With IPython.display.Image and display, show each filled PNG directly in the chat. Embed each picture in the reply as well. Repeat this on recovery. An internal preview cannot confirm delivery.
 
+Before giving the draft, run display_sheet(path) for each PNG in a user-visible Python notebook. A filename alone leaves delivery open. If the helper is unavailable, import Path from pathlib and Image and display from IPython.display. Run display(Image(data=Path(path).read_bytes(), format="png", embed=True)) in that notebook.
+
 Give each picture its own paragraph with blank lines around it. If only a label appears, follow “Recover a missing picture” in run-evidence.md. Add space outside the affected sheet, preserve every original pixel and save under a fresh name. Reattach it and check initial display and recovery separately.
+
+## Handoffs for branding work
+
+Credit 音部大輔 (Daisuke Otobe), 『ブランディングの文法』, for the Strategic Syntax Model, Brand Syntax Model, Brand Holotype Model and Perception Flow Model. On every route building a brand sheet, even without a stated sales goal, apply the [six strategy steps](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md) before defining the brand. Identify whose perception needs to change before selecting activities.
+
+- Distinguish what the brand does (function) from what the person gains (benefit). Consider personal enjoyment through using, conserving or building abilities, social enjoyment in relationships and vicarious enjoyment through another person's experience. Ground the benefit in the actual occasion. Use “benefit” for that gain and retain distinct meanings such as principles and monetary value.
+- Identify a positive reason to choose and a reason to act now. Remove a barrier when both existing intent and a specific obstacle are supported. Non-purchase alone establishes neither.
+- In the [Perception Flow Model](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md) draft perceptions before observable actions. Keep the brand personality consistent. Select stimuli and carriers per transition without forcing identical wording across touchpoints.
+- Commission creative work through the [creative brief Ver.4.0](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/marketing-brief/assets/creative-brief-template.md). Carry forward the stimulus number, perceptions and actions on each side. It remains unapproved until both leads sign and date it. Unbriefed requests create no automatic obligation.
+- For [campaign verification](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-three-stage-verification/SKILL.md) reconstruct loyal users' experience before launch, read early signals during the activity and separate the underlying mechanism from the team's intervention afterwards. Inspect the artifact separately.
+
+purpose → reinterpretation in customer behaviour or willingness to pay → resources → resource advantage → one-sentence strategy → deployment with roles and measures → market → target → benefit → Brand Holotype Model → Perception Flow Model. Reuse approved work within scope. Research gaps and label estimates with grounds and a check beside the picture. Never assume a feature, approval or consent.
 
 ## Reuse existing work
 
@@ -66,7 +80,7 @@ Give each picture its own paragraph with blank lines around it. If only a label 
 
 ## Confirm the problem once and run the chain
 
-1. Use the opening above. A stated goal in a first brief differs from an answer to the problem question. Accept a letter, a reply in their own words or a request for you to decide. No business details are required with the answer.
+1. Use the opening above. Distinguish a requested medium from an explicit statement of the problem. Accept a letter, a reply in their own words or a request for you to decide. No business details are required with the answer.
 2. On an answer or an exception, open the following procedures and choose the matching chain. Check row 13A before the default when a single piece is requested outside an applicable specialist chain. Even with an unknown cause, fill the Brand Holotype and Perception Flow fields after the working strategy and use those decisions before drafting copy. If uncertain, start with Chain 1 (root problem to strategy).
    - Front door: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/front-door-triage/SKILL.md (and references/rules.md beside it)
    - The chains: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
@@ -255,8 +269,8 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 
 1. **Study what worked**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/research-protocol/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-review-mining-to-copy/SKILL.md
    For content and campaigns, also build the bank of finds here (see "Make the titles from a bank of finds"); titles are written from it after the sheets.
-2. **Strategy sheets**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
-   - When a goal is given (sales, profit, numbers of people) or the job decides how to grow, make the Strategic Syntax Model before the Brand Holotype Model: strategy, then brand definition, then Perception Flow (音部大輔『ブランディングの文法』). Run it from even a one-line request and research what is missing. It decides where resources go; it does not narrow what gets published to one topic.
+2. **Strategy sheets**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+   - Whether a goal is given (sales, profit, numbers of people), the job decides how to grow, or a goal is still missing, make the Strategic Syntax Model before the Brand Holotype Model: strategy, then brand definition, then Perception Flow (音部大輔『ブランディングの文法』). Run it from even a one-line request and research what is missing. It decides where resources go; it does not narrow what gets published to one topic.
 3. **Story** (when the sheets show one is needed): https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **Kinds and calendar (a calendar only when the person gave a number or period)**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md. To compare openings: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
 5. **Check**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/insight-first-content-gate/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
@@ -290,6 +304,14 @@ Write sheets, field names, plan and tables in the language the person wrote in.
 - If writing copy, first open the relevant procedure, e.g. [Positioning Statement](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/positioning-statement/SKILL.md) for a verified difference. Show the filled picture for any framework used. Use the customer's language, omitting unsupported claims and wording that needs professional review (section 2). When support is missing, give a useful diagnostic instead of candidate claims.
 - Ask the opening problem question only in the new, unanswered, non-urgent case. Offer the stated goal first, allow a different problem or delegation, and accept a free reply. Do not add a follow-up questionnaire.
 
+
+### Choosing what to fix in the first reply
+
+- Read every word and object in a photo or flyer. If given only a name, look for the official page. Once the business is identified, compare its marketplace listings, other language editions of its app page and social profiles. A similar product under a different name does not identify the business.
+- Briefly describe what is known about the offer, who uses it and why they choose it. Make this easy to read on a phone. First look for obsolete or conflicting facts that affect whether someone can buy or use the offer. Next look for questions customers repeatedly raise in reviews that the page leaves unanswered. Then check whether a newcomer can tell what the offer is and who it serves, and whether a competitor could say the same thing.
+- Point to the page and wording behind the finding. Keep minor differences in spelling to a short note at the end. If conflicting accounts cannot be resolved, show both to the requester. Mark the place for an essential detail only the requester knows, such as a contact number, with square brackets in the working draft.
+- Never treat the absence of a web presence as a weakness. Start with a useful correction to an existing flyer or menu. If there is none, choose what to prepare first. When another offer already serves the same purpose, explain the overlap and lead with a supported difference in the person's own words if there is one.
+- For a factual correction, write the verified fact in a ready-to-use sentence. When using positioning to improve wording, use the audience, category and difference statement for internal judgment. Rewrite it for a newcomer in language drawn from the person's materials or customers before using it in copy.
 
 ## What this skill does
 
@@ -821,6 +843,15 @@ Lead with the conclusion. Explain it in plain words from the person's facts and 
 
 After the requested work is complete, suggest relevant outputs with reasons. Put the recommendation first. Proceed from a selection, free request or delegated choice without repeating the opening. If the person is done, close without a sales pitch.
 
+
+### Handoffs and explanations in sections 5 to 7
+
+- If the missing text of an unreadable procedure is essential, give a direct link to the selected revision. Do not ask the requester to interpret the procedure or fill out its fields. Make it easy to check which decisions carried forward and where they were used.
+- Return the skill's judgment in the form described in section 6. Once the diagnosis is complete, include the requested text, post or reply that follows from it. Do the research and writing you can do yourself. When correcting earlier copy, identify the version it replaces and the text to use in its place.
+- Combine overlapping summaries. Explain specialist terms on first use and say what each named framework helps the reader understand. Keep the explanation brief and separate from paste-ready copy. When a decision remains open, state what is known in the conclusion and what to inspect next to resolve it. Never turn uncertainty into a heading or selling point.
+- Give an owner words to use with colleagues or family. Someone working alone needs a way to explain the work to a person who could help. For a decision at work, state what needs deciding, why, the time and money involved, and what to stop doing to make room. Include that decision information when the person's role is unclear.
+- When a procedure calls for an end credit, place the framework and its author or book immediately after the summary, before any suggested next work. Omit version numbers, file numbers and internal names. Retain required credits within each sheet.
+- Order suggestions by the diagnosis. If an earlier handoff identified the next action and it still fits, put it first. When the person reports what happened or where something was unclear, resume there.
 
 ## 8. Judging a quote or a finished piece
 
