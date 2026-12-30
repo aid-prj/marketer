@@ -17,6 +17,8 @@ After the problem is answered, show the filled pictures in this chat alongside t
 
 If the code tool cannot fetch the public files, use the Offline PNG renderer included at the end of run evidence. Run that source with the actual fields and embed each filled chat PNG. Label chat views separately when the dedicated A4 is unavailable. Leave its validation open.
 
+Immediately before attachment, reopen each saved PNG. In a notebook display the actual file with IPython.display.Image and read the text. Use the exact saved path in the response and put blank lines around each image. If only its label appears, re-export just that sheet under a fresh name from the same data, and reattach it.
+
 Apply the evidence check to each variant. Knowing the object of an action does not establish its precise location, method or reach. Keep every qualifier within the observation. Put open research tasks in the record without turning them into more questions.
 
 When moving copy into a layout, reuse only lines checked against the offer. Leave spare space empty. Never widen a single verified service to a whole category. Read each line with all caveats hidden. Exclude anything that then promises more than the evidence supports.

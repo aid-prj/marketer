@@ -135,6 +135,21 @@ class FrontDoorTest(unittest.TestCase):
             for term in ("--claims-only", "--available", "--images", "--reply"):
                 self.assertIn(term, page)
 
+    def test_copyable_starts_include_direct_access_to_sheet_steps(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        starts = readme.split("## How to use it", 1)[1].split("```")[1:4:2]
+        self.assertEqual(len(starts), 2)
+        for prompt in (*starts, FirstRun().text):
+            for path in ("docs/run-evidence.md", "docs/Marketer_Problem_Spectrum_Chain_Router_v6.md",
+                         "skills/ficc-strategy-quadrant/SKILL.md", "skills/brand-holotype/SKILL.md",
+                         "skills/perception-flow/SKILL.md"):
+                self.assertIn(LIBRARY + "main/" + path, prompt)
+        self.assertIn("inline picture", starts[0])
+        self.assertIn("記入済みの画像", starts[1])
+        for page in (FirstRun().text, (ROOT / "SKILL.md").read_text(encoding="utf-8"),
+                     (ROOT / "SKILL.en.md").read_text(encoding="utf-8")):
+            self.assertIn("IPython.display.Image", page)
+
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")
