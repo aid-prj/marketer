@@ -20,3 +20,11 @@ class PreflightEntry(unittest.TestCase):
                 with self.subTest(language=language, start=page[:24]):
                     for term in (*terms, '--chat', '--mobile', LIBRARY + 'main/docs/preflight-rebuild.md'):
                         self.assertIn(term, page)
+
+    def test_review_only_entry_is_self_contained(self):
+        review = (ROOT / "README.md").read_text(encoding="utf-8").split(
+            "## 公開・送信前の原稿を点検するとき", 1)[1].split("```")[1]
+        for item in ("marketer/main/SKILL.md", "docs/run-evidence.md", "docs/preflight-rebuild.md",
+                     "IPython.display", "未確認", "全案不合格", "再採点", "数量・単位・形式",
+                     "27点", "公開・送信・外部変更は禁止", "生のURL"):
+            self.assertIn(item, review)

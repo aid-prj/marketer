@@ -11,6 +11,7 @@ In that review, run Python on the first actual filled sheet now, using already o
 Reference photos do not count as sheets. A missing picture triggers repair without an extra question.
 Before composing a review response, invoke the code tool now. Run render_and_display from the opening of run-evidence.md in this chat's Python environment on the first real filled sheet, then each in turn. Embed each PNG. Summary diagrams and inventories do not count.
 Separate release blockers from fixable writing. If the first set all fail and writing can improve, do the second rebuild and rescore now even when placement or an action route is unknown. Put a plain verdict and total beside each final text. Omit progress reports. On hold include one decisive missing fact in the reasons.
+Read every title and subject without its caveats. Replace unsupported quantities, units, formats and outcomes inside each option and rescore before showing it.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
 
 **Start here.** On a new consultation, read and research first, give useful help, then ask “What problem do you want to solve?” once. If the problem is unclear and only a goal is given, offer that goal first. Ask no other intake question. Skip this question if the person already answered it, is continuing work or needs urgent help. In those cases act immediately within the permissions below. A name, location or URL is never required.

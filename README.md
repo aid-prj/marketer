@@ -28,6 +28,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evi
 For any pre-release draft review, open the following rebuild procedure at the selected library revision first. Research comparable live work and verify audience response before scoring.
 Before composing a review response, invoke the code tool now. Run render_and_display from the opening of run-evidence.md in this chat's Python environment on the first real filled sheet, then each in turn. Embed each PNG. Summary diagrams and inventories do not count.
 Separate release blockers from fixable writing. If the first set all fail and writing can improve, do the second rebuild and rescore now even when placement or an action route is unknown. Put a plain verdict and total beside each final text. Omit progress reports. On hold include one decisive missing fact in the reasons.
+Read every title and subject without its caveats. Replace unsupported quantities, units, formats and outcomes inside each option and rescore before showing it.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
 For a draft review this order takes precedence across placements, including one-off requests.
 1. Choose one reason this reader would stop. Explain which observed response changed the choice using a named source. Keep unknown performance distinct. Never transfer wording, capabilities or results between businesses.
@@ -69,6 +70,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evi
 公開・配信・送信前の原稿点検は、媒体を問わず、まず下の再制作手順を同じ指定版で開きます。依頼に問題が書かれていれば再質問しません。採点前に、同じ読者に届いた実物と反応の根拠を調べます。
 点検では、最初の返信を書き始める前にコード実行機能を起動します。画像生成機能は不要です。run-evidence.md 冒頭の render_and_display をこの会話の Python で使い、最初の型から実際の欄を埋めた PNG を一枚ずつ出力し、本文にも貼ります。図の要約、型名や点数の一覧で代用しません。
 公開を止める条件と文章を直せる余地を分けます。初回の全案が不合格で文章に直せる点があれば、媒体や窓口が未確認でも、この返答の前に二回目の再制作と再採点を実行します。最後の各案のそばに点数と判定を普通の文字で置きます。途中経過の報告は省き、保留なら判断を変える事実を一つだけ理由に含めます。
+各案の見出しや件名も一行ずつ、注釈を隠して照合します。数量・単位・形式・成果を勝手に補いません。裏付けのない語はその場で置き換えて再採点し、未確認のまま案に残しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
 公開前の点検では次の順を優先します。短い依頼や単発の原稿も同じです。
 1. 読者が手を止める発見を一つ選び、どの実例のどの反応が判断を変えたかを理由に含めます。反応不明の実例で成功を主張しません。実例の言葉や他社の実績を借りません。
@@ -97,6 +99,22 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perce
 Your AI checks the material before suggesting anything. On a new consultation it gives useful help and asks which problem to solve only if you have left it open. You can reply in your own words or let it choose. No business name or location is required. If you already answered, are continuing a project or need urgent help, the work proceeds directly.
 
 If the instructions cannot be opened, paste [the English edition](./SKILL.en.md) or [the Japanese edition](./SKILL.md) into chat. The [procedure list](./SKILL_LINKS.md) helps find individual stages. For a review, provide the links to both revisions and use those versions throughout.
+
+## 公開・送信前の原稿を点検するとき
+
+原稿がすでにあるときは、次の文章の末尾に原稿と確認済みの事実を添えて使えます。検証中は各リンクの main を、それぞれ指定した版に置き換えてください。
+
+```
+AID-Marketerで公開・送信前の原稿を点検してください。次の手順を直接開き、参照先は同じ版を使います。過去の会話や記憶は使わず、公開・送信・外部変更は禁止です。
+https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+
+最初にコード実行機能を開き、本文を書く前に今回の全シートをPythonで実際に描画してください。戦略、ブランド定義、認識の流れを含め、使った型ごとに元の全欄を埋め、推定には理由を、未知の欄には未確認と記します。専用描画が使えなければ同じ欄を保つ会話用PNGに切り替えます。各PNGをIPython.displayで一枚ずつ開いて確かめ、最終返信にも一枚ずつ独立した画像として貼ります。型名だけ、要約図、ファイルのリンクだけでは未完了です。
+採点の前に、この読者に届いた実物と反応が分かる資料を調べます。原稿が弱ければ、読者が手を止める発見を一つ選び、裏付けのある具体的な内容で切り口も構成も違う約3案を全文で作ります。全案の件名や見出しも注釈を隠して読み、数量・単位・形式・効果・誘導を事実と照合します。根拠のないものは案から外します。
+原文と各案を同じ6軸30点で採点します。27点以上、全軸4点以上、4人中3人以上が肯定、否定なし、他の必須検査も満たすまで、規定の範囲で再制作・再採点します。初回で全案不合格なら、直せる弱点を今直して再採点します。保留なら判断を変える不足事実を一つ示します。
+返答は判定、理由、点数と判定を添えた改善案とおすすめ一つ、記入済み画像、次にそちらで作るものだけです。模擬評価と実測は区別し、版、連鎖、ログ、生のURL、空欄の表を出しません。本人しか持たないものだけ必要なら求めてください。
+```
 
 ## What you get back
 
