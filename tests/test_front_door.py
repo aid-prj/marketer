@@ -116,6 +116,12 @@ class FrontDoorTest(unittest.TestCase):
                              ("本人が明言した事実", "その時点から", "コードで囲みません", "承認待ち")):
                     self.assertIn(term.lower(), opening.lower())
 
+    def test_layout_handoff_keeps_scope_in_both_editions_and_copy(self):
+        for page, rule in ((FirstRun().text, "注釈を隠しても"),
+                           ((ROOT / "SKILL.md").read_text(encoding="utf-8"), "注釈を隠しても"),
+                           ((ROOT / "SKILL.en.md").read_text(encoding="utf-8"), "all caveats hidden")):
+            self.assertIn(rule, page.split("\n## ", 1)[0])
+
     def test_render_instructions_match_across_editions(self):
         for name in ("SKILL.md", "SKILL.en.md"):
             page = (ROOT / name).read_text(encoding="utf-8")
