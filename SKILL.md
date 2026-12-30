@@ -3,7 +3,7 @@ name: aid-marketer
 description: "AID-Marketer, the front door. Give it whatever you have, a name, a homepage, an app page, a photo, a flyer, a file or one sentence. It works for things that are not online yet. It reads that first, says in three lines what it understood, hands over one useful thing at once and asks at most one easy question. Then it finds the step that is missing, runs the one proven skill that fills it, returns the answer in plain words, and asks what is next. It routes over the settled AID catalogue of 309 proven skills plus SK-W36. It asks what problem you want to solve, then routes to the matching skill chain and runs it to the end."
 ---
 
-# AID-Marketer フロントドア v0.20.0
+# AID-Marketer フロントドア v0.20.1
 
 ## いちばん先の決まり: 困りごとを聞いて、スキルの連鎖に通す（このページのほかの決まりより、この段が先です）
 
@@ -56,6 +56,7 @@ description: "AID-Marketer, the front door. Give it whatever you have, a name, a
      - ほかの型: 共通の型紙 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/templates/chat-slide.html に、その型の欄の名前のまま入れます。
      - 呼んだ手順書がPNGの書き出しや自分のリンクを条件にしていても、下の順で出した絵で、その条件は満たしたことにします。シート一枚に、絵は一つです。
    - **型紙の使い方。** 型紙を開き、データの行（`type="application/json"` の札の中の `null`）だけをそのシートのデータ（項目名は型紙の中の説明のとおり）に置き換えます。ほかの行は変えません。自分で別の図を描きません。
+   - **色と書体は決まっていません。** 相手が指定した色や書体、会社の今の見た目、ブランドの目的と戦略の順で決め、決めた理由を一行書きます。型紙にはデータの `colors`（`ink` と `accent`）と `font` で渡し、スライドのリンクでは `#` の前に `?accent=RRGGBB&ink=RRGGBB` を付けます。どれも分からないときは何も渡さず、無彩色で出します。ロゴや見た目の色は、型のシート、型紙、前の回の色を引き継がず、そのブランドのために決めます。
    - **出し方は、この環境でできるものを上から選びます。**
      1. 返事の中にHTMLや図を描く道具があれば、各シートの所に一枚ずつ出します。その道具が `html` や `body` の札を受け付けないときは、札だけを外します。
      2. アーティファクトやキャンバスがあれば、そこに出します。共通の型紙は、何枚分でも一つの画面に順に並べられます。
@@ -847,6 +848,8 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 - 索引にない困りごとを、近いスキルで埋まるかのように言わない（第3節F5）。
 - 読み手への出力で、相手の区分（会社の規模、従業員数、外に頼む費用の帯、マーケティング担当という区分）を名指さない。外に頼む先を、敵として言わない。
 - 相手を初心者として扱わない。
+
+版: v0.20.1、2026-12-30。色と書体は固定せず、相手の指定、今の見た目、戦略から決めます。
 
 版: v0.20.0、2026-12-30。買う人が日本の人のとき、日本向けの名前の確かめを足します。
 
