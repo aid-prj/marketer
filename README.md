@@ -24,6 +24,15 @@ For any brand build, reuse approved work and label estimates with their basis. F
 Open the links below for the steps you use. After I answer the problem question, run the code at each step and show every filled worksheet as an inline picture with the draft in this chat. Keep product features out of copy until verified.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+
+For any pre-release draft review, open the following rebuild procedure at the selected library revision first. Research comparable live work and verify audience response before scoring.
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+For a draft review this order takes precedence across placements, including one-off requests.
+1. Choose one reason this reader would stop. Explain which observed response changed the choice using a named source. Keep unknown performance distinct. Never transfer wording, capabilities or results between businesses.
+2. Score the untouched original. On failure restore the purpose of each removed claim with a specific truth verified for this offer. Build about three complete alternatives differing in reader discovery and structure. Score every text on the same six axes out of 30, plus applicable channel checks separately. Rebuild and rescore until one clears every gate or the existing limit or evidence gap intervenes. Recommend one, naming any hold and the exact missing observation that would change it. Never publish or send.
+3. Execute rendering from the first real sheet. Show every filled sheet inline. Label estimates with grounds and mark unknowns. Use --chat on each dedicated renderer, then --mobile if needed. Uncertainty never blocks a chat PNG. Keep print validation separate.
+4. Deliver only verdict, reasons, scored better drafts, filled pictures and an offer to make the next useful artifact. Keep versions, chain names, bare URLs and logs private. Use literal verdict text and omit empty columns. Ask only for indispensable facts, originals or permission exclusive to the owner.
+
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md
@@ -54,6 +63,15 @@ https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 使う手順は下のリンクから直接開いてください。困りごとに答えた後は、各段でコードを実行し、使った型を記入済みの画像にして、下書きと一緒にこの会話に貼ってください。確認できるまでは商品の機能を文案に入れないでください。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/Marketer_Problem_Spectrum_Chain_Router_v6.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md
+
+公開・配信・送信前の原稿点検は、媒体を問わず、まず下の再制作手順を同じ指定版で開きます。依頼に問題が書かれていれば再質問しません。採点前に、同じ読者に届いた実物と反応の根拠を調べます。
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+公開前の点検では次の順を優先します。短い依頼や単発の原稿も同じです。
+1. 読者が手を止める発見を一つ選び、どの実例のどの反応が判断を変えたかを理由に含めます。反応不明の実例で成功を主張しません。実例の言葉や他社の実績を借りません。
+2. 原文をそのまま採点します。不合格なら、削った主張が果たすはずだった役割を、この商品で確かめた具体的な事実で補います。読者が気づくことと話の組み立てを変えた約3案を全文で作り、原文と各案を同じ6軸・30点満点で採点します。媒体別の検査も別に行います。全条件を満たすまで再制作と再採点を続け、規定の上限か根拠の限界に達したら判断を変える不足事実を一つ具体的に示します。おすすめを一案に絞り、保留ならその旨を明記します。公開・送信はしません。
+3. 最初の型から実際にコードを実行し、使った型の全欄を埋めて一枚ずつ画像で貼ります。推定には理由を添え、未知の欄は未確認と明記します。専用描画の --chat と、必要なら --mobile を使います。印刷用の検査とは別に扱い、未確認を理由に会話用PNGを省きません。
+4. 返答は判定、理由、点数を添えた改善案、記入済みの画像、次にこちらで作れるものに絞ります。実例は短い出典名から開けるようにします。版番号、連鎖名、URLの文字列、作業記録を出しません。判定は普通の文字で書き、空欄の表は使いません。次の制作はこちらで引き受け、本人しか持たない事実・素材・許可だけ必要に応じて求めます。
+
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md

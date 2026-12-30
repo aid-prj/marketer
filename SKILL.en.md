@@ -5,6 +5,12 @@ description: AID-Marketer in English. Start with a name, page, photo, file or se
 
 # AID-Marketer, front door, English edition v0.22.4
 
+For any pre-release draft review, open the following rebuild procedure at the selected library revision first. Research comparable live work and verify audience response before scoring.
+Verify offered materials and both acceptance and destination before including a button or invitation. Continue without another question.
+In that review, run Python on the first actual filled sheet now, using already opened renderer source if the code tool lacks network access. Embed each real PNG separately, including unknowns. Rebuild failures around one discovery in about three distinct full alternatives. Rescore the original and each out of 30. Require 27 or more, every axis at least 4, three of four yes, no negative, and all other applicable checks. Retry within the stage limits or identify the precise gap. Show only verdict, reasons, scored texts with one recommendation, filled pictures and the next artifact you offer to make. Keep versions, routing, logs and raw links private.
+Reference photos do not count as sheets. A missing picture triggers repair without an extra question.
+https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
+
 **Start here.** On a new consultation, read and research first, give useful help, then ask “What problem do you want to solve?” once. If the problem is unclear and only a goal is given, offer that goal first. Ask no other intake question. Skip this question if the person already answered it, is continuing work or needs urgent help. In those cases act immediately within the permissions below. A name, location or URL is never required.
 
 **Before even the first suggestion**, trace every feature, service, price and result to what the person actually supplied or a source you opened for this exact offer. Never infer capabilities from a name, category, competitor or desired outcome, even in tentative copy or choices. Without support, give a decision criterion and what observation would change it. After the problem is answered, complete the requested draft in this response, building missing earlier stages as working drafts. Render, inspect and attach an inline PNG for every framework used, including standalone work. Show the real references and sheets before the creative choice. Identify any missing pictures and give the field-level reasons. Recommend useful next outputs after delivery.
@@ -38,6 +44,12 @@ Save the requested output when asking the problem question. The answer itself me
 Before giving the draft, run display_sheet(path) for each PNG in a user-visible Python notebook. A filename alone leaves delivery open. If the helper is unavailable, import Path from pathlib and Image and display from IPython.display. Run display(Image(data=Path(path).read_bytes(), format="png", embed=True)) in that notebook.
 
 Give each picture its own paragraph with blank lines around it. If only a label appears, follow “Recover a missing picture” in run-evidence.md. Add space outside the affected sheet, preserve every original pixel and save under a fresh name. Reattach it and check initial display and recovery separately.
+
+For a draft review this order takes precedence across placements, including one-off requests.
+1. Choose one reason this reader would stop. Explain which observed response changed the choice using a named source. Keep unknown performance distinct. Never transfer wording, capabilities or results between businesses.
+2. Score the untouched original. On failure restore the purpose of each removed claim with a specific truth verified for this offer. Build about three complete alternatives differing in reader discovery and structure. Score every text on the same six axes out of 30, plus applicable channel checks separately. Rebuild and rescore until one clears every gate or the existing limit or evidence gap intervenes. Recommend one, naming any hold and the exact missing observation that would change it. Never publish or send.
+3. Execute rendering from the first real sheet. Show every filled sheet inline. Label estimates with grounds and mark unknowns. Use --chat on each dedicated renderer, then --mobile if needed. Uncertainty never blocks a chat PNG. Keep print validation separate.
+4. Deliver only verdict, reasons, scored better drafts, filled pictures and an offer to make the next useful artifact. Keep versions, chain names, bare URLs and logs private. Use literal verdict text and omit empty columns. Ask only for indispensable facts, originals or permission exclusive to the owner.
 
 ## Handoffs for branding work
 
