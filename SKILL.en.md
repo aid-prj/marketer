@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.30.0
+# AID-Marketer, front door, English edition v0.31.0
 Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -34,7 +34,7 @@ Call present_board before selection and scripts.preflight_reply.show_first_reply
 
 **How to answer, on every job.**
 - Answer in the language the person wrote in. Name a framework as its author does, with the author.
-- **Finish every piece of text you give the person with https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ja-en-anti-slop/SKILL.md, using its Finish mode.** This covers replies, drafts, headlines, copy, posts, articles, files and the words on sheets and images, including text produced by library skills. Open it before you show or draw the text. It is a final wording pass, so do not redo reference research or scoring for it. Its “Return only the finished text” describes the output of that pass: show no edit marks or edit notes (the page lets a question only the writer can settle follow the text), and keep the verdicts, reasons, scores, sources, pictures and questions this front door returns. Leave quoted originals, URLs, code and image lines unchanged. Where another procedure words text differently, this one wins. Add no disclaimers.
+- **Finish every piece of text you give the person with https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ja-en-anti-slop/SKILL.md, using its Finish mode.** This covers replies, drafts, headlines, copy, posts, articles, files and the words on sheets and images, including text produced by library skills. Open it before you show or draw the text. It is a final wording pass, so do not redo reference research or scoring for it. In that pass, show no edit marks or edit notes (a question only the writer can settle may follow the text), and keep the verdicts, reasons, scores, sources, pictures and questions this front door returns. Leave quoted originals, URLs, code and image lines unchanged. Where another procedure words text differently, this one wins. Add no disclaimers.
 - Ask only these: the problem (once), the major strategy choices (grouped, once), the pick among finished options, and permission for costs, publishing or sending.
 - Keep the text before the first picture to about one phone screen.
 - Say once that figures and names that cannot leave the company may be swapped out ("Company A", "a little down on last year"), and carry on.
@@ -920,7 +920,7 @@ This index is a fixed list of 310 rows. The library holds more skill files than 
 
 #### Only for people who write in Japanese or for readers in Japan
 
-- FW-CN-019: ja-en-anti-slop. Finish Japanese and English drafts so they do not read as AI-written, and review Japanese drafts, after Minoru's unslop and Daichi Nagashima's stop-ai-slop-jp.
+- FW-CN-019: ja-en-anti-slop. Finish Japanese and English drafts so they do not read as AI-written, and review Japanese drafts, after Daichi Nagashima's stop-ai-slop-jp.
 - SK-W07: note long-form articles (JA). Write the full text of a long Japanese article for note, with rhythm, examples and an ending that leads to one action.
 - FW-MED-020: P6 JAPANESE NOTE CHANNEL SKILL. Specify a Japanese article for note: form and reader, title, opening, headings, images, magazine and hashtags.
 - FW-MED-021: P7 JAPANESE X CHANNEL SKILL. Cut a finished Japanese note article into Japanese X posts, with a claim sheet and character count.
@@ -1065,3 +1065,5 @@ Version: English edition v0.28.0, 31 December 2026. A weak spot is now mended, n
 Version: English edition v0.29.0, 31 December 2026. A step between the brand definition and the Perception Flow now sets the first state from real voices.
 
 Version: English edition v0.30.0, 31 December 2026. The wording pass and the Japanese review are now one skill, ja-en-anti-slop.
+
+Version: English edition v0.31.0, 31 December 2026. Text without a licence was removed from the wording pass. Japanese is finished with the review passes of ja-en-anti-slop, English with humanizer, then five checks.
