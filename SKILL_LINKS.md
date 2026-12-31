@@ -672,3 +672,25 @@ AID-Marketerが案内するスキルの全文の住所です。番号の行の�
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/moderation-and-crisis/SKILL.md
 - SK-S22: Scheduling operations and queue QA
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/scheduled-queue-qa/SKILL.md
+- ST-01: Sway Audit
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/sway-audit/SKILL.md
+- ST-02: Narrative Transportation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/narrative-transportation/SKILL.md
+- ST-03: Story War and Virality
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-war-and-virality/SKILL.md
+- ST-04: Story Grammar Checker
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-grammar-checker/SKILL.md
+- ST-05: Villain Audit
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/villain-audit/SKILL.md
+- ST-06: Myth Mirror
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/myth-mirror/SKILL.md
+- ST-07: Heider-Simmel Self-test
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/heider-simmel-self-test/SKILL.md
+- ST-08: Storyverse and Polarisation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/storyverse-and-polarization/SKILL.md
+- ST-09: Infocalypse Evidence Check
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/infocalypse-evidence-check/SKILL.md
+- ST-10: Sniff Your Own Story
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/sniff-your-own-story/SKILL.md
+- ST-11: Bespoke Persuasion Threat Model
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/bespoke-persuasion-threat-model/SKILL.md
