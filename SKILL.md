@@ -3,7 +3,7 @@ name: aid-marketer
 description: AID-Marketerの入口。名前、ページ、写真、ファイル、ひとことから始め、根拠を調べ、新しい相談では困りごとを一度確認します。必要な手順を下書きまで続け、記入済みの型を会話内に画像で示します。続きは前の仕事を使います。
 ---
 
-# AID-Marketer フロントドア v0.28.0
+# AID-Marketer フロントドア v0.29.0
 最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
 広告生成はこの指定を最優先します。写真はMidjourney V9。文字入れは原画を保ち対象言語を正確に重ねられる最適な画像モデル。動画はMidjourneyの最新動画モデルかMetaのMuse Video。必要な接続がなければ接続をまとめて一度依頼し、調査と制作指示は続けます。接続は課金許可と別です。未接続のときは広告ファイルを作らず、試写の添付や最終承認の依頼も行いません。
 未接続なら冒頭で指定元への接続だけを一度依頼します。動画はどちらか一方で足ります。仲介サービスの指定や未検証の編集モデル名は避け、実際の生成権限と素材・出力の非公開を確認できるまでは調査と指示書まで進めます。
@@ -370,7 +370,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflig
 
 1. **成功例を調べる**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/research-protocol/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-review-mining-to-copy/SKILL.md
    記事や投稿の企画では、ここで「事実の束」も作ります（下の「出すものの題は、事実の束から作る」）。題は、戦略のシートの後、束から書きます。
-2. **戦略のシート**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+2. **戦略のシート**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/insight-definition/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
    - 目標（売上や利益、人数など）がある場合も、伸ばし方を決める場合も、目標がまだない場合も、ストラテジック・シンタックス・モデルを、ブランド・ホロタイプより先に作ります。順番は、戦略、ブランドの定義、パーセプションフローです（音部大輔『ブランディングの文法』）。一行の依頼からでも進め、足りない事実は自分で調べます。ここで決めるのは資源の向け先で、発信の題を一つに絞るものではありません。
 3. **物語**（シートで要ると分かったとき）: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **型と予定表（予定表は、相手が本数か期間を言ったときだけ）**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md。書き出しを比べるときは https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
@@ -1096,3 +1096,5 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 版: v0.27.0、2026-12-31。物語まわりの点検を、条件が合うときに自動で当てるようにしました。相手に渡す文章は、すべて unslop-ja-en（references/unslop-ja-en.md）で仕上げてから出します。
 
 版: v0.28.0、2026-12-31。弱い所は印を付けて終わりにせず直し、初めて読む人に伝わるまで繰り返す決まりを足しました。
+
+版: v0.29.0、2026-12-31。ブランドの定義とパーセプションフローの間に、実際の声から最初の状態を決める段を足しました。
