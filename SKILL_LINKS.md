@@ -206,6 +206,8 @@ AID-Marketerが案内するスキルの全文の住所です。番号の行の�
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/aid-personal-brand-architect/SKILL.md
 - Brand Architect（会社、商品、サービスの立ち位置と声を決める）
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/aid-brand-architect/SKILL.md
+- Tone of Voice（ポジショニングのあとで、ブランドの声を1枚に決めて、その声で書く）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/tone-of-voice/SKILL.md
 
 ## ステップ5 お客さんの道のり
 

@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.34.0
+# AID-Marketer, front door, English edition v0.35.0
 Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -605,7 +605,7 @@ These are starting points after intake. Use the actual diagnosis, chain and prio
 - Known buyers are satisfied but new buyers are hard to reach. Plan a small comparison of viable routes with FW-MED-006 Bullseye, using existing acquisition evidence.
 - It isn't clear who buys: FW-TI-001 Jobs to Be Done (step 3).
 - The brand and the customer's path, in the original form of both frameworks: FW-BR-001 Brand Holotype, then FW-JO-001 Perception Flow Model (steps 4 and 5).
-- They want a settled voice before writing (tagline, announcements, listings): FW-BR-001 Brand Holotype first (step 4). If there's no personality yet, it's decided here. If there is, it's checked. Then hand it to a writing skill of step 6 and check that the wording fits.
+- They want a settled voice before writing (tagline, announcements, listings): FW-BR-001 Brand Holotype first (step 4). If there's no personality yet, it's decided here. If there is, it's checked. Next FW-POS-003 Positioning Statement if the reason to be chosen isn't settled, then https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/tone-of-voice/SKILL.md: it makes the brand's voice on one page (voice phrase, three contrasts, good news, bad news, asking to act) and tests it with rivals' own lines. Then hand personality and page to a writing skill of step 6 and check that the wording fits.
 - They don't know how to set a price: FW-OP-016 Value-based pricing (step 8).
 - They need to explain it to a boss: FW-DM-013 SCQA (step 10). If the decision itself isn't made, run that step first.
 - They want presentation slides: stage 3 of "From research to refinement": one-page memo, then the slide plan, then the readability check.
@@ -1119,3 +1119,5 @@ Version: English edition v0.32.0, 31 December 2026. Requests to get a budget or 
 Version: English edition v0.33.0, 1 January 2027. Research, planning, presentation, measurement and refinement are one path: who decides and by what, a small test before asking, slides, sounding people out, practising questions, a schedule with interim reports, results against the promise, a review and the next one-page memo.
 
 Version: English edition v0.34.0, 1 January 2027. One progress log per business, in connected storage, memory or a block the person keeps. Connecting is asked once and the work never waits for it.
+
+Version: English edition v0.35.0, 1 January 2027. A request to settle the brand's voice first now goes through positioning and then the new skill tone-of-voice, which puts the voice on one page before any writing.
