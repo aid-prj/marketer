@@ -404,6 +404,8 @@ Every framework used should appear as a filled, readable image in the chat. A fi
 
 Check the heading in the linked instructions for the current edition. The dated entries below describe earlier releases. Reload updated instructions in an ongoing chat and keep approved work. A version entry alone does not establish that a change passed a fresh chat test.
 
+Version 0.25.0 (31 December 2026): before choosing frameworks, the front door sharpens the purpose and asks you to pick one.
+
 Version 0.24.0 (31 December 2026): the front door puts the order of work first and says how to answer: language, questions, length, confidential figures, requests outside marketing and a line to continue in a new chat.
 
 Version 0.23.0 (31 December 2026): the assistant picks the references and you choose among finished options, ads go through to a file, and it works for any product, service or company.
