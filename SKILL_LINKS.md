@@ -6,6 +6,8 @@ AID-Marketerが案内するスキルの全文の住所です。番号の行の�
 
 **言語別の案内**　以下で JE に付く「日本語の文章」は元の材料を指します。納品する文章は英語です。日本語を納める案件では [現在の一覧](https://github.com/aid-prj/aid-marketing-skills/tree/main/skills) で用途を照合します。記事の構成は article-outline-ja、推敲は line-editing-ja、事実確認は fact-checking-ja、型の解説は framework-explainer-ja、検索を意識した執筆は seo-writing-ja に日本語用の手順があります。語尾や番号だけで別の言語版の住所を作らず、対象媒体と用途が一致するものを開きます。
 
+この一覧にあるのは、AID-Marketerの索引（第4節）のスキルの住所です。連鎖が名前を挙げるスキルがここに無いときは、https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/（スキルの名前）/SKILL.md で開きます。全部のスキルは https://github.com/aid-prj/aid-marketing-skills/tree/main/skills に並んでいます。
+
 ## ステップ1 まず診る（市場・競合・自分の商売）
 
 - FW-DIA-001: Five Forces (Porter)

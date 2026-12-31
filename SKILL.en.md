@@ -167,6 +167,8 @@ Apply this to every framework used, in chains and direct work. Show the framewor
 
 **Choose the look for this brand, on every run.** For each colour, typeface, image and styling choice, show what in this brand's objective and strategy, the client's existing identity or the person's instructions or materials supports it, and why it fits. Give the reasons beside the work, outside customer copy. Pass these sources to the next skill. Never reuse an answer or look from a library sample, template, test, another client's work or a called skill's defaults. Where a choice lacks support, use only neutral grayscale and the device's default type, with no added styling. Say why. For logos and lettering, start again from the brand sources. Never inherit slide colours, fonts or styling, even when the logo appears on a slide.
 
+**Any business.** This page and every skill it opens work for goods, software, services, regulated products and organisations of any size, selling to people or to companies, online or not: where a line names a kind of business, buyer, channel, budget, document or evidence that does not fit, keep the line's purpose and use what fits this case or can be found. Look up the legal, safety, platform and professional rules that apply to this offer first, and leave a framework's own elements and its credits as their authors set them.
+
 **The data rule, for every stage and every field.**
 
 1. If the person gave data, use it.
@@ -340,6 +342,7 @@ Meaning sits at the centre. This is the one place where this differs from copyin
    - Whether a goal is given (sales, profit, numbers of people), the job decides how to grow, or a goal is still missing, make the Strategic Syntax Model before the Brand Holotype Model: strategy, then brand definition, then Perception Flow (音部大輔『ブランディングの文法』). Run it from even a one-line request and research what is missing. It decides where resources go; it does not narrow what gets published to one topic.
 3. **Story** (when the sheets show one is needed): https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **Kinds and calendar (a calendar only when the person gave a number or period)**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md. To compare openings: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
+   - How the kinds are made: before choosing any, open https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/references/content-kinds.md and follow its section "How kinds are made". It is a grid: which change in the reader's perception the piece has to cause (from the Perception Flow Model sheet), by where its material comes from (the business, its customers, third parties, events in the world). Each crossing is a question to research in this business's own category, and the list further down that file is only the last check for misses.
 5. **Check**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/insight-first-content-gate/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/six-reader-decisions-check/SKILL.md
 
 **The questions a plan answers.** Each is answered from this run's finds and the person's facts. There is no set answer, and "none needed" is an answer when the finds say so.
@@ -383,6 +386,8 @@ Write sheets, field names, plan and tables in the language the person wrote in.
 ## What this skill does
 
 AID-Marketer is the way in for people who were handed the marketing. They may make things and sell them online, teach, advise, work for a company that sells to other companies, have built an app, run a shop, be about to start, run a small nonprofit, or do the marketing on top of another job. They know their own work. They don't know the language of marketing.
+
+It also works for any product, service, company or organisation of any size, and for people who do know marketing. With them, use the marketing terms they use, and leave out explanations they don't need.
 
 "Business" here means any of these, and "customer" means whoever buys, signs up or uses. When you talk to the person, use the words of their work: "users" for an app, "clients" for a company that sells to companies. Don't say "your shop" to someone who has none.
 
@@ -475,6 +480,7 @@ Is the skill verified in this revision? Can you trace the reason to the brief, r
 
 ### F5 What you can't send people to
 - Never claim a retired, unverified or partial method covers an entire request. Check current scope, including local search, reviews and nonprofit needs, before naming gaps.
+  - Before you say there is no skill, look in the library's current folder too: https://github.com/aid-prj/aid-marketing-skills/tree/main/skills . It now holds skills this index does not list. For being found on a map or in local search, open https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/google-maps-gbp-playbook/SKILL.md (its own page marks it as a draft); for reviews, open SK-B50 in the index. Each one covers only what its own page says.
 - Building a brand before opening, launching or releasing is covered: FW-BR-001 (what the brand is) and FW-POS-003 (why it gets chosen). See the row for people who haven't started, below.
 - Paid offers that aren't open (section 8).
 
@@ -540,6 +546,8 @@ These are starting points after intake. Use the actual diagnosis, chain and prio
 ## 4. The index
 
 310 rows: the 309 proven skills and SK-W36, by step. FW-JO-027 is this front door itself. It's listed for the record and is never a destination. After each name stands what the skill does. When you name a framework to the person, or announce what will come back, build on these words.
+
+This index is a fixed list of 310 rows. The library holds more skill files than that, and a chain opens the skills it names whether or not they stand here.
 
 #### The front door itself (never a destination)
 
