@@ -25,7 +25,7 @@ Present finished alternatives and source pictures on one board and ask once for 
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-Decide the idea before words or frames: what the viewer notices, what happens, what the product makes possible and what they conclude. Ask readers with no brief what happened, what is offered, why it matters and which moment told them, and rank only concepts that pass. When all fail, change the premise or mechanism, build different concepts and retest; never promote the least weak one or end with a report. Check the exported file the same way. A writing score does not replace this.
+Decide the idea before words or frames: what the viewer notices, what happens, what the product makes possible and what they conclude. Ask readers with no brief what happened, what is offered, why it matters and which moment told them, and rank only concepts that pass. When all fail, change the premise or mechanism, build different concepts and retest; never promote the least weak one or end with a report. Check the exported file the same way. A writing score does not replace this. Run this test in the same reply before recommending, not as the person's homework; where no separate context exists, simulate target readers one at a time from the rough alone and label it simulated.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/idea-development.md
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.en.md
 If you can't open the page, just say "I can't open it."
@@ -123,7 +123,7 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。
+発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。このテストは勧める前に同じ返答の中で実行し、依頼者の宿題にしません。別の文脈が使えなければ、対象読者を一人ずつ想定して案だけを読み直し、模擬と明記します。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/idea-development.md
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
@@ -225,7 +225,7 @@ AID-Marketerで公開・送信前の原稿を点検してください。次の�
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。
+発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。このテストは勧める前に同じ返答の中で実行し、依頼者の宿題にしません。別の文脈が使えなければ、対象読者を一人ずつ想定して案だけを読み直し、模擬と明記します。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/idea-development.md
 
 実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
@@ -295,7 +295,7 @@ Pythonと検索が使えるチャットに下の文章を貼り、末尾に原�
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。
+発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。このテストは勧める前に同じ返答の中で実行し、依頼者の宿題にしません。別の文脈が使えなければ、対象読者を一人ずつ想定して案だけを読み直し、模擬と明記します。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/idea-development.md
 原文の判定と、使う実例とその理由を添え、今の返答で改善案まで作り切ってください。実例を自分で選びたいと伝えた場合だけ、まとめて一度だけ選択を聞きます。選択後は実例の仕組みを生かし、原文を写さず、切り口の違う3案を全文で作ります。根拠のない主張はこの商品の具体的な事実で置き換え、受付と窓口の裏付けがない誘導だけを外します。原文と全案を同じ6軸30点で採点し、各軸4以上、合計27以上、模擬読者4人のうち3人以上が肯定し否定なしで他の必須条件も通るまで、弱点から作り直して再採点します。上げられないときは判断を変える不足事実を一つ示します。
 手順は次の指定版に従います。取得や描画が失敗したら、その場で公開元の別の掲載先や直接のPython描画を試して作業を続けます。
@@ -340,7 +340,7 @@ Present finished alternatives and source pictures on one board and ask once for 
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-Decide the idea before words or frames: what the viewer notices, what happens, what the product makes possible and what they conclude. Ask readers with no brief what happened, what is offered, why it matters and which moment told them, and rank only concepts that pass. When all fail, change the premise or mechanism, build different concepts and retest; never promote the least weak one or end with a report. Check the exported file the same way. A writing score does not replace this.
+Decide the idea before words or frames: what the viewer notices, what happens, what the product makes possible and what they conclude. Ask readers with no brief what happened, what is offered, why it matters and which moment told them, and rank only concepts that pass. When all fail, change the premise or mechanism, build different concepts and retest; never promote the least weak one or end with a report. Check the exported file the same way. A writing score does not replace this. Run this test in the same reply before recommending, not as the person's homework; where no separate context exists, simulate target readers one at a time from the rough alone and label it simulated.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/idea-development.md
 Include the original verdict, say which references you chose and why, and finish the drafts in this reply. Only when the person has asked to choose the references, recommend one direction, ask once for the whole stage and wait. After selection, build three distinct full alternatives from the chosen mechanisms without copying the originals. Replace unsupported promises with specific verified facts about this offer. Omit any invitation lacking both confirmed availability and a destination. Apply the same six dimensions out of 30 to the original and all alternatives. Rebuild and rescore on the actual weaknesses until one reaches 27, all dimensions at least 4, three or more of four simulated readers positive, none negative and all other required checks clear. If further progress needs a fact, identify it.
 Ad generation overrides local defaults. Use Midjourney V9 for photos, the best image editor model for exact text overlays, and the latest Midjourney video model or Meta Muse Video for footage. Ask once for missing connections, continue research and prompts, and obtain separate cost approval. Without access, omit preview files and requests for final approval.
@@ -400,7 +400,7 @@ https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。
+発想を言葉や絵より先に決めます。見た人の考えがどこでどう変わるか、何が起き、商品が何を可能にするかを決め、説明なしの読者に何が起きたか・何の提供か・なぜ自分に関係するか・どの場面で分かったかを聞き、通った案だけを順位づけします。全案が通らなければ前提か仕掛けを変えて別の案を作り直して再テストし、一番ましな案を勧めたり、報告だけで終えたりしません。書き出したファイルも同じ問いで確かめます。文章の点はこの確認の代わりになりません。このテストは勧める前に同じ返答の中で実行し、依頼者の宿題にしません。別の文脈が使えなければ、対象読者を一人ずつ想定して案だけを読み直し、模擬と明記します。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/idea-development.md
 初回から、会話用の各PNGの外側に白い余白を64pxずつ加え、画像ごとにuuid4().hexを使った新しい名前で/mnt/data/直下に保存してください。IPython.display.Image(data=Path(path).read_bytes(),format="png",embed=True)を1枚ずつdisplayし、同じ実ファイルのパスからMarkdown画像行をPythonで作ってください。回答はその画像行を転記し、前後に空行を置いた独立した段落にしてください。元の検査用画像は保持します。表示に失敗した分だけ元データから別名で再出力します。
 送信前に、点検なら原文と全案の採点、各画像の独立した表示行を確認してください。広告で指定先が未接続なら、接続を依頼する一文と生成指示を入れ、動画の代用や試写は添付しません。
