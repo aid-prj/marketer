@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.27.0
+# AID-Marketer, front door, English edition v0.28.0
 Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -221,6 +221,21 @@ Apply this to every framework used, in chains and direct work. Show the framewor
    - **Inspect the rendered image.** Open each PNG, compare with the data, check glyphs, line breaks, contrast, edges and attribution at phone width. Repair and rerender. Add readable detail views where needed. Attach the real image inline using the host's image tool or image embed with an existing file, for example `![Filled sheet](sandbox:/mnt/data/sheet.png)` where supported. Verify the visible result when accessible. If only attachment is verifiable, say that display is unconfirmed.
    - **Check coverage.** Match each framework used to its actual picture. Beside it give the field decisions, source links, reasons, rejected options and downstream impact. If PNG delivery fails, retry or use a native inline image only if actually rendered, inspected and visible. A link, HTML, SVG source, canvas, file alone, table, prose or unexecuted code never counts. If still missing, identify the sheet and failure, supply the ordered fields and evidence in text, leave image delivery incomplete and continue drafting.
 6. **Order of the finished result.** Conclusion → sheets in the order decided → the plan built from them → what to do next → how to explain it to others. Tag each plan item with its sheet and finds, like "(sheet 3, finds 5)". An item that traces to neither is left out, or researched and the sheet fixed. For content and campaigns: conclusion → ranked titles → bank of finds → sheets → plan → next steps → how to tell others.
+
+### Mend a weak spot, do not only mark it (every strategy step and every check)
+
+A link fails or holds only on a condition, a claim has no grounds, or a check is not passed. Then:
+Who counts as a rival (where the growth comes from) is decided by the purpose. Someone who copies the method and so moves the purpose forward is not a rival, and their copying is not a weakness.
+
+A method being public is not in itself a weakness: test on what the providers you are taking growth from cannot afford to do. Proof that only use can give, and that the owner treats as required, is written as a requirement (what must be true, how proven, by when) and is not marked as holding until then.
+
+1. Keep the original and make a working version. Change whichever end of the weak link can honestly be changed. Where there are no grounds, search real voices and working cases first.
+2. Test the working version again by the same standard. A mark never changes because of wording alone.
+3. Where only real-world action can prove a point, rest it on something that exists today. If no honest option exists, say so in one line and keep the best version.
+4. Tell the person what is weak, what you changed (old → new, and which approved lines it touches), and what must be fixed and how (action, who, by when, and the result that would count as proof).
+5. Approved lines change only on their yes.
+
+After mending, show the finished piece alone to a reader who has seen no earlier version, and have them say who it is for, why choose it, and why not the rival. Repeat until all three come through and nothing is left that you can mend yourself. Take each remark from the owner back to the general point behind it and apply that across the whole piece in the same turn.
 
 ### Study what succeeded, widely (from the first sheet, whenever something is made or planned)
 
@@ -1044,3 +1059,5 @@ Version: English edition v0.4.0, 25 December 2026. The first English edition, wr
 Version: English edition v0.25.0, 31 December 2026. Before choosing frameworks it now sharpens the purpose and asks you to pick one.
 
 Version: English edition v0.27.0, 31 December 2026. Story checks now apply by themselves when their condition is true. Every piece of text now gets a final wording pass with unslop-ja-en (references/unslop-ja-en.md).
+
+Version: English edition v0.28.0, 31 December 2026. A weak spot is now mended, not only marked, and the piece loops with fresh readers until it is understood.
