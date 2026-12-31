@@ -296,6 +296,15 @@ The order is: collect the bank, write titles from it, then pick and order. Never
 10. **Counts and calendar only if the person gave them.** With no number, pace or period from the person, set none: hand over the ranked titles and the bank. With one, schedule from the top, spread across the map; narrow to one theme only when asked.
 11. **Show:** conclusion, every kept title ranked with its bank numbers, the bank (number, find, link, date), the map, the asset list (short), examples cut and why, what the reread replaced. Choose kinds and forms to carry the kept titles.
 
+### When someone wants to build a brand (their own, or a company's, product's or service's)
+
+- **A personal brand**: when a founder, practitioner, executive or creator wants to decide what they are known for under their own name, open https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/aid-personal-brand-architect/SKILL.md
+- **A company, product or service brand**: to set or rebuild its position and voice, or to get out of competing on price and specs, open https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/aid-brand-architect/SKILL.md
+- Do not ask which when the request already says. When both are needed, keep the person and the company apart and build them one at a time.
+- When it is unclear which, go by whose name the buyer chooses under. A tagline, logo, voice guide, recruiting brand or one-line positioning statement asked on its own goes to its own skill.
+- The index rows for a brand not yet launched, and for settling a voice before writing, still apply; use this when building or rebuilding the position is itself the job.
+- Chains that need the brand definition sheet still use the Brand Holotype Model, with the architecture chosen here as its input.
+
 ### Choosing a name, tagline, title, copy or concept
 
 Compare with work that succeeded in context. Check meaning and discovery separately. Before selecting, show a fresh reader only the expression and its actual supporting line. Record the first meaning and what surprised them before comparing with the strategy. Treat any response after a category description or explanation as a separate observation. Show why a paraphrase or a leap needing a story fell short. Choose the device from the meaning and examples in this run. Distinguish self-review and simulation from a fresh human reading.

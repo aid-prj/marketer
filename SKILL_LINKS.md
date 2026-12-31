@@ -202,6 +202,11 @@ AID-Marketerが案内するスキルの全文の住所です。番号の行の�
 - MT-012: Brand Holotype 8-element check
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype-check/SKILL.md
 
+- Personal Brand Architect（自分の名前で何者として知られるかを決める）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/aid-personal-brand-architect/SKILL.md
+- Brand Architect（会社、商品、サービスの立ち位置と声を決める）
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/aid-brand-architect/SKILL.md
+
 ## ステップ5 お客さんの道のり
 
 - FW-JO-001: Perception Flow Model (Daisuke Otobe)
