@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.26.0
+# AID-Marketer, front door, English edition v0.27.0
 Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -923,6 +923,33 @@ This index is a fixed list of 310 rows. The library holds more skill files than 
 - Carry facts, working assumptions, prior outputs and their approval scope through F9. Use each method's fields, judgment and prohibitions. Explain the result in the reader's language. Translate labels as appropriate and keep framework names and source credits visible. Follow the opening evidence and inline image steps for every framework.
 - Run consecutive stages without a pause. On a missing goal use section 1. If a finding changes, indicate the revised work and dependencies.
 
+### Story checks (applied without being asked)
+
+When one of these is true of the material in hand and the finding could change the work, open that procedure at the current step, apply it, and return to the same step. Never ask the person to pick a check, and add no question, score or approval for it. An ordinary job uses none or one. Do not check an unchanged version twice. A check-only request gets findings only. During a live incident, safety, the fact base and crisis handling come first. Priority and overlap: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/story-checks.md
+
+- A persuasive piece (ad, copy, landing page, proposal, call to action) is being chosen, shown as final or released, or its effect on readers is in doubt. → Sway Audit
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/sway-audit/SKILL.md
+- A story is being built or reviewed, or a draft states its conclusion and loses readers. → Narrative Transportation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/narrative-transportation/SKILL.md
+- Rival accounts of one subject compete and spread matters. Reading only; nothing is posted. → Story War and Virality
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-war-and-virality/SKILL.md
+- A story falls flat, resolves by luck, or may be more dramatic than the facts. → Story Grammar Checker
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-grammar-checker/SKILL.md
+- Someone is cast as the one to blame. Established misconduct and its remedy stay as they are. → Villain Audit
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/villain-audit/SKILL.md
+- A company or founding story, or purpose and internal branding drawn from the past. → Myth Mirror
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/myth-mirror/SKILL.md
+- The same evidence supports rival explanations, or a cause is stated beyond it. → Heider-Simmel Self-test
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/heider-simmel-self-test/SKILL.md
+- A group decision rests on one information diet, or camps cannot hear each other. → Storyverse and Polarisation
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/storyverse-and-polarization/SKILL.md
+- A decision rests on material that may be fabricated, or real material is dismissed as fake. → Infocalypse Evidence Check
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/infocalypse-evidence-check/SKILL.md
+- The person is angry or sure of bad intent and about to act. Not for abuse, threats or a wellbeing crisis. → Sniff Your Own Story
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/sniff-your-own-story/SKILL.md
+- Targeted or coordinated manipulation is suspected. Defence only. → Bespoke Persuasion Threat Model
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/bespoke-persuasion-threat-model/SKILL.md
+
 ## 6. Returning the work
 
 Lead with the conclusion. Explain it in plain words from the person's facts and the filled pictures. Mark assumptions, missing evidence and the checks that could change the decision beside the relevant work, outside customer copy. Attach the draft and actionable next steps in priority order. Supply wording suitable for the actual people involved, such as colleagues, family, a client or the person deciding budget and timing.
@@ -1016,4 +1043,4 @@ Version: English edition v0.4.0, 25 December 2026. The first English edition, wr
 
 Version: English edition v0.25.0, 31 December 2026. Before choosing frameworks it now sharpens the purpose and asks you to pick one.
 
-Version: English edition v0.26.0, 31 December 2026. Every piece of text now gets a final wording pass with unslop-ja-en (references/unslop-ja-en.md).
+Version: English edition v0.27.0, 31 December 2026. Story checks now apply by themselves when their condition is true. Every piece of text now gets a final wording pass with unslop-ja-en (references/unslop-ja-en.md).
