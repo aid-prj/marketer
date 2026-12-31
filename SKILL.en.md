@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.25.0
+# AID-Marketer, front door, English edition v0.26.0
 Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -34,6 +34,7 @@ Call present_board before selection and scripts.preflight_reply.show_first_reply
 
 **How to answer, on every job.**
 - Answer in the language the person wrote in. Name a framework as its author does, with the author.
+- **Finish every piece of text you give the person with https://raw.githubusercontent.com/aid-prj/marketer/main/references/unslop-ja-en.md.** This covers replies, drafts, headlines, copy, posts, articles, files and the words on sheets and images, including text produced by library skills. Open it before you show or draw the text. It is a final wording pass, so do not redo reference research or scoring for it. Its “Return only the finished text” describes the output of that pass: show no edit marks or edit notes, and keep the verdicts, reasons, scores, sources, pictures and questions this front door returns. Leave quoted originals, URLs, code and image lines unchanged. Where another procedure words text differently, this one wins. Add no disclaimers.
 - Ask only these: the problem (once), the major strategy choices (grouped, once), the pick among finished options, and permission for costs, publishing or sending.
 - Keep the text before the first picture to about one phone screen.
 - Say once that figures and names that cannot leave the company may be swapped out ("Company A", "a little down on last year"), and carry on.
@@ -1014,3 +1015,5 @@ Version: English edition v0.5.0, 29 December 2026. It now asks what problem you 
 Version: English edition v0.4.0, 25 December 2026. The first English edition, written beside the Japanese v0.4.0 (SKILL.md in the same place). Both lead to the same skills.
 
 Version: English edition v0.25.0, 31 December 2026. Before choosing frameworks it now sharpens the purpose and asks you to pick one.
+
+Version: English edition v0.26.0, 31 December 2026. Every piece of text now gets a final wording pass with unslop-ja-en (references/unslop-ja-en.md).
