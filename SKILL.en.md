@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.33.0
+# AID-Marketer, front door, English edition v0.34.0
 Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -139,6 +139,18 @@ purpose → reinterpretation in customer behaviour or willingness to pay → res
 - When a single fact is missing, look up that one point only.
 - Separate approved work for this job from completed drafts, rejected work and superseded versions. Match the chosen wording to its source, revision, scope of approval and downstream uses. A later draft can be reused as a draft without replacing an approval. If a decision changes, revisit only what depended on it.
 - Keep a change to the instructions separate from a change to the job. Open the [run and evidence procedure](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md) at the same revision as the chain list. When testing a named branch or commit of the library, resolve its main links at that revision too. Record front door and library revisions separately. Reload changed instructions in an ongoing chat and record any unavailable revision as untested. Explicitly supplied review links override main for their respective repositories, including nested pages, templates and scripts. Never silently switch revisions.
+
+## Keep a progress log (every stage)
+
+Keep one log per business, so a later chat starts where this one stopped. Details: "Keep a progress log" in the [run and evidence procedure](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/run-evidence.md).
+
+- **Read it first.** Look in connected storage (Google Drive or whatever else is connected), then in memory, then in what the person pasted, and check it against current facts.
+- **Where it goes.** One document per business in connected storage, updated. With none, memory that lasts between chats. With neither, end the reply with a short log block to paste next time.
+- **Ask to connect once.** Where a storage such as Google Drive can be connected and isn't, ask once in one line, say what would be kept, and carry on in the same reply. Never wait for it. After a no, don't ask again.
+- **What it holds.** Date, stage, decisions (approved or draft), sources, the measurement promise, results as reported, the next step. No passwords, card or account numbers, or anything about people the job doesn't need.
+- **When.** After each stage's output and when results arrive. Say in one line where it was saved, never claim a save that didn't happen, and don't share it.
+
+The log approves nothing: publishing, sending and spending wait for the person's yes.
 
 ## Samples stay inside the decided direction (this applies to every step that shows samples or options to choose from)
 
@@ -1096,3 +1108,5 @@ Version: English edition v0.31.0, 31 December 2026. Text without a licence was r
 Version: English edition v0.32.0, 31 December 2026. Requests to get a budget or plan approved now have their own row (the amount, the return, the one-page memo), and the purpose question no longer delays the memo. The strategy sheets now include the brand definition step (brand-syntax-model), which was missing.
 
 Version: English edition v0.33.0, 1 January 2027. Research, planning, presentation, measurement and refinement are one path: who decides and by what, a small test before asking, slides, sounding people out, practising questions, a schedule with interim reports, results against the promise, a review and the next one-page memo.
+
+Version: English edition v0.34.0, 1 January 2027. One progress log per business, in connected storage, memory or a block the person keeps. Connecting is asked once and the work never waits for it.
