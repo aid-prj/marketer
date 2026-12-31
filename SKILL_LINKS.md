@@ -57,7 +57,7 @@ AID-Marketerが案内するスキルの全文の住所です。番号の行の�
 
 - FW-DM-008: Rumelt's Kernel of Strategy
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/kernel-of-strategy/SKILL.md
-- FW-SC-001: FICC Strategy Quadrant
+- FW-SC-001: Strategy Loop
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md
 - FW-SC-002: Playing to Win
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/playing-to-win/SKILL.md
