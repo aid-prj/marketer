@@ -11,6 +11,8 @@ Read the source deck or brief. Reconstruct the strongest fair version of its pro
 Keep confirmed product features and constraints fixed in the first pass. They are the starting point for discovery, not proof of differentiation. Treat the proposed target, occasion, benefit, and source of business as hypotheses unless supported. If the fit breaks, first look for a better use for the existing features. Put product changes in a separate option, not a silent substitution.
 ## 2. Identify the actual switches
 Work from a specific occasion, venue or channel. Trace who can list or block the offer, who chooses or pays, and who uses it. Add or merge roles based on how the transaction really works. Don't assume that the enthusiastic user is the payer, or that a buyer can choose a product bundled into a contract or venue package.
+
+Words such as venue, listing, stocking and SKU stand for whatever plays that part in this offer: the place where the choice is made, the party that can allow or block it, and the unit that is bought. Take the real ones from this offer, and add any regulator or professional who has to approve or recommend it.
 For each consequential role, fill in:
 **Role → decision they control → real alternatives → benefit they value → feature or capability that delivers it → evidence they would switch.**
 - Begin with what people actually choose now: established products in the same category, alternatives from another category serving the same purpose, and staying with the default or buying nothing. Don't assume the founder's preferred rival is the source of business. Availability and the power to choose come before preference.
