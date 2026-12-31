@@ -309,8 +309,8 @@ AID-Marketerが案内するスキルの全文の住所です。番号の行の�
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/naming-scout/SKILL.md
 - FW-CN-018: Copy Editing
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/copy-editing/SKILL.md
-- FW-CN-019: stop-ai-slop-jp
-  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/stop-ai-slop-jp/SKILL.md
+- FW-CN-019: ja-en-anti-slop
+  https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ja-en-anti-slop/SKILL.md
 - FW-CN-020: Document Coauthoring
   https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/doc-coauthoring/SKILL.md
 - FW-CN-021: Five Levels of Awareness and Market Sophistication (Breakthrough Advertising)
