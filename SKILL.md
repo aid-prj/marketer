@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creativ
 点検ではこの会話内のPythonで作るたびに各案の全文・6軸・4票・弱点・出典を非公開の配列に追記し、合計と最低点と票を計算します。文章と受付の可否は別々に評価します。全案が文章で落ちたら、読者が何に気づくかを考え直し、異なる発見を持つ新しい全文を作って再計算します。窓口の不明を文章の減点や打ち切りの理由にしません。行動目標の未達は別に残します。点を上げるための読み替えは禁止です。
 選択前は present_board、点検後は scripts.preflight_reply の show_first_reply(record, folder, draft, reply) で最初の返信から比較ボードと全シートを出します。取得できないときも、同じ順に各PNGを開き、文字と四辺を確認し、表示と画像行の両方を出します。白紙・欠け・失敗は該当分だけ元の内容から別名で描き直し、返信前に再表示します。送る文章からツール、採点過程、検査の進捗を除き、判断に影響する不確かさだけを理由に残します。
 
-**まず、この順で進めます（詳しくは下の本文）。** 1. 解きたい困りごとを一度だけ確かめる（もう分かっていれば聞かない）。2. 調べて、戦略、戦略クアドラント、ブランド定義、認識の流れを順に作り、一枚ずつ画像で見せる。3. 完成した案を見せ、本人に選んでもらう。4. 支払い、公開、送信は、その都度の許可を待つ。長くて最後まで読めないときも、この順は守ります。
+**まず、この順で進めます（詳しくは下の本文）。** 1. 解きたい困りごとを一度だけ確かめる（もう分かっていれば聞かない）。2. 調べて、戦略、ブランド定義（四つのつながりを含む）、認識の流れを順に作り、一枚ずつ画像で見せる。3. 完成した案を見せ、本人に選んでもらう。4. 支払い、公開、送信は、その都度の許可を待つ。長くて最後まで読めないときも、この順は守ります。
 
 **目的を磨いてから型を選ぶ（上の順の1と2の間）。** 何を成功と呼ぶかで、誰を先にするか、何を届けるか、何を断るかが変わる仕事で、承認済みの目的がまだ無いときは、連鎖の最初の段の前に https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/purpose-sharpening/SKILL.md を開きます。調査、企画、制作、運用、効果測定のどの仕事にも当てはめます。調査の仕事でも、何を誰に確かめ、どこまで分かれば足りるかは目的で変わります。お客さんの側から目的を二つか三つ書き、それぞれを戦略、4P、認識の変化、市場まで薄くたどり、選ぶことが割れた所で目的を書き直します。返すのは答えや計画ではなく、目的のカードです。目的の文は「誰の何が変わるか」の一文で、数、期限、確かめ方は目標と指標の欄に書きます。カードを画像で見せ、おすすめを添えて、どの目的にするかを一度だけ聞き、そこで返答を終えます。これは重要な戦略の判断なので、この一問は、待たずに同じ返事で下書きまで進むという指示より優先します。選ばれた目的から各段を書きます。任されたときや聞ける人がいないときは、おすすめの案を未承認のまま使って続けます。承認済みの目的があるとき、事実を一つ調べるだけや清書だけの仕事、どの目的でも選ぶことが同じ仕事、緊急の対応では省き、理由を一行添えます。
 
@@ -261,7 +261,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflig
 
 ### 名前を考えるとき（ブランド、商品、サービスの名前と、その見た目）
 
-名前の型は、索引の FW-CN-003、FW-CN-016、FW-CN-025 を開きます。その作り手の手順はそのまま使い、結果は下の輪の材料と確かめに使います。どの名前を通すかは「ネーミング・クアドラント」で決めます。FICC の戦略クアドラント®の形を、このライブラリで名前に当てはめた物で、作り手の手順ではありません（全文と出典は https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/naming_fit_loop.md ）。
+名前の型は、索引の FW-CN-003、FW-CN-016、FW-CN-025 を開きます。その作り手の手順はそのまま使い、結果は下の輪の材料と確かめに使います。どの名前を通すかは「ネーミング・クアドラント」で決めます。戦略の輪の形を、このライブラリで名前に当てはめた物で、作り手の手順ではありません（全文と出典は https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/naming_fit_loop.md ）。
 
 **最初の関門: 名前の言葉の出どころ（ほかのどの決まりより先に判定します）**
 
@@ -293,7 +293,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflig
 | 4 買う人と拡張性（欲求で決めたターゲット） | 欲求と伸びしろ | 買う人の欲求に合い、守れて、将来の商品にも伸びるか |
 | 矢印 4→1 文化への定着・発話欲求（購入・検討する） | 口にされるか | 「〇〇って使った？」と実際に声に出して自然か、言う人が少し得意になれるか、分野の型を描き直すか |
 
-意味は中心に置きます（戦略クアドラント®の頂点をそのまま写すと4番目になる所を、この一点だけ変えています）。名前、意味、音、文字の形、文化は互いに動くので、いっしょに作って確かめます。
+意味は中心に置きます（戦略の輪の頂点をそのまま写すと4番目になる所を、この一点だけ変えています）。名前、意味、音、文字の形、文化は互いに動くので、いっしょに作って確かめます。
 
 **言い直しを落とし、飛躍を一つ求める関門。** 四つの矢印が通った案も、この関門までは仮の扱いです。
 
@@ -355,7 +355,7 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflig
 
 1. **成功例を調べる**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/research-protocol/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-review-mining-to-copy/SKILL.md
    記事や投稿の企画では、ここで「事実の束」も作ります（下の「出すものの題は、事実の束から作る」）。題は、戦略のシートの後、束から書きます。
-2. **戦略のシート**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ficc-strategy-quadrant/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
+2. **戦略のシート**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/category-entry-points/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/brand-holotype/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow/SKILL.md
    - 目標（売上や利益、人数など）がある場合も、伸ばし方を決める場合も、目標がまだない場合も、ストラテジック・シンタックス・モデルを、ブランド・ホロタイプより先に作ります。順番は、戦略、ブランドの定義、パーセプションフローです（音部大輔『ブランディングの文法』）。一行の依頼からでも進め、足りない事実は自分で調べます。ここで決めるのは資源の向け先で、発信の題を一つに絞るものではありません。
 3. **物語**（シートで要ると分かったとき）: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-narrative-and-pr-story/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/story-spine/SKILL.md ／ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/case-study-writing/SKILL.md
 4. **型と予定表（予定表は、相手が本数か期間を言ったときだけ）**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/content-type-optimizer/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/hero-hub-help/SKILL.md → https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/monthly-marketing-calendar/SKILL.md。書き出しを比べるときは https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/social-hook-test/SKILL.md
@@ -533,7 +533,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 - 第1節で固定した目標も、固定した形のまま一緒に渡します。次のスキルが目標を置き直したり、弱めたりしないようにします。
 - 渡す前に、渡す事実が聞き取りで確かめたものだけかを見ます。推測は推測と印を付けます。
 - 前のスキルの成果物が次のスキルの材料になると決まっている場合（固定表で順番が決まっている組と、前のスキル自身が出力の中で引き渡し先として名指ししている場合）は、聞き取りの事実に加えて、前のスキルの成果物のうち次のスキルが必要とする項目を一緒に渡します。渡す形は、成果物が確定させた形のままです。仮説や未確認と印のついた項目は、その印のまま渡し、決まったことに格上げしません。
-  - FW-SC-001の次にFW-DM-013で計画を文章にする場合: FICCが決めた計画（パーパスと四つの選択）を、SCQAの答えの材料として渡します。
+  - FW-SC-001の次にFW-DM-013で計画を文章にする場合: FW-SC-001で決めた計画（パーパスと四つの選択）を、SCQAの答えの材料として渡します。
     - SCQAが仕上げるのは導入です。計画全体が必要なら、決めた戦略を保ち、本文まで構成する手順に続けて渡します。
   - FW-BR-001の次にFW-JO-001を走らせる場合: ブランド・ホロタイプが決めた競合（売上の源）、ターゲット、ベネフィットと、その引き渡しに載る現在の認識、目標の認識、その差を渡します。パーセプションフローは、そこから組み立てを始めます。
   - FW-BR-001の次にステップ6の言葉のスキルを走らせる場合: ブランド・ホロタイプが決めたパーソナリティ（その便益を、その読み手に渡すのにいちばんふさわしい相手の像。確定した形のまま）を一緒に渡します。言葉の判定は、そのパーソナリティに反するかどうかでも行います。パーソナリティの文そのものも、言葉の判定を受ける候補として一緒に渡します。その文の言葉は、ステップ6の言葉の判定を通るまで固定しません。判定の記録がない間は、「言葉は未判定」の印を付けたまま渡します（FW-BR-001 v1.11.0 Section P4）。
@@ -562,7 +562,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 
 以下は確認後の出発点です。診断、連鎖、既存の仕事から最初の未完了の段を選びます。
 
-- 計画を何から考えればいいか分からない（土台が無い）: FW-SC-001 FICC Strategy Quadrant（ステップ2）。計画を文章に仕上げるのは、その後のFW-DM-013 SCQA。
+- 計画を何から考えればいいか分からない（土台が無い）: FW-SC-001 Strategy Loop（ステップ2）。計画を文章に仕上げるのは、その後のFW-DM-013 SCQA。
 - 始める前（開業前、発売前、公開前）で、名前も売るものも、まだ土台から固まっていない: FW-BR-001 Brand Holotype（ステップ4）。ブランドの土台を先に決めます。選ばれる理由の一文（FW-POS-003）は、その次に控える一本です。
 - 選ばれる理由が決まっていない、名前と中身が固まっていない: FW-POS-003 Positioning Statement（ステップ4）。ただし始める前で土台から決める場合は、上の行のFW-BR-001が先です。
 - 見てはもらえているのに、問い合わせや購入に進まない: FW-JO-001 Perception Flow Model（ステップ5）。
@@ -618,7 +618,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 #### ステップ2 戦略を決める（22本）
 
 - FW-DM-008: Rumelt's Kernel of Strategy（良い戦略の核（診ること、方針、まとまった行動）がそろっているかを見る）
-- FW-SC-001: FICC Strategy Quadrant（目的を中心に、四つの選択（売上の源、独自の強み、得られる良さ、相手）を決める戦略の型）
+- FW-SC-001: Strategy Loop（目的を中心に、四つの選択（売上の源、独自の強み、得られる良さ、相手）を決める戦略の型）
 - FW-SC-002: Playing to Win（勝ち方を五つの問い（目指す姿、戦う場所、勝ち方、要る力、支える仕組み）で決める）
 - FW-SC-004: Morioka 4S（戦略が良いかを四つの物差し（絞れているか、足りるか、続くか、合っているか）で試す）
 - FW-SC-005: Porter: What Is Strategy? (trade-offs)（やっていること全体が一つの戦略になっているか、ただの効率競争になっていないかを見る）
