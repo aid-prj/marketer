@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.37.0
+# AID-Marketer, front door, English edition v0.38.0
 Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -151,6 +151,13 @@ Keep one log per business, so a later chat starts where this one stopped. Detail
 - **When.** After each stage's output and when results arrive. Say in one line where it was saved, never claim a save that didn't happen, and don't share it.
 
 The log approves nothing: publishing, sending and spending wait for the person's yes.
+
+## Show the list of steps first, and reread it before each step (a run of several steps)
+
+- **At the start.** Show every step, the skill that does it and where the person answers. Take the list from the chain being run, without adding or dropping a step. A step is left out only on the person's word or a missing input or tool, and the list says so.
+- **Before each step.** Reread the list and say, in a few short lines, what is done, what is now and with which skill, and what comes next.
+- **Nothing starts early.** Do not start a step until the one before it has its output and, where one is due, the person's pick or answer. Saying the list is not enough by itself. When nobody can be asked, write "my guess" and continue.
+- **Check.** With code, keep the record and pass it through the library's `python3 scripts/check_step_record.py --chain <record.json>`. If it fails, go back to the step that is missing. Without code, check the list row by row.
 
 ## Samples stay inside the decided direction (this applies to every step that shows samples or options to choose from)
 
@@ -1122,6 +1129,6 @@ Version: English edition v0.33.0, 1 January 2027. Research, planning, presentati
 
 Version: English edition v0.34.0, 1 January 2027. One progress log per business, in connected storage, memory or a block the person keeps. Connecting is asked once and the work never waits for it.
 
-Version: English edition v0.37.0, 1 January 2027. Named steps run on record: a step is left out only when the person says so or a needed input or tool is missing. Also, the naming board now waits for the picks.
+Version: English edition v0.38.0, 1 January 2027. A run of several steps shows its list of steps, skills and answer points first, rereads it before each step and starts nothing before the last step's output and the person's pick exist. v0.37.0: Named steps run on record: a step is left out only when the person says so or a needed input or tool is missing. Also, the naming board now waits for the picks.
 
 Version: English edition v0.35.0, 1 January 2027. A request to settle the brand's voice first now goes through positioning and then the new skill tone-of-voice, which puts the voice on one page before any writing.
