@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.35.0
+# AID-Marketer, front door, English edition v0.37.0
 Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -328,7 +328,7 @@ Open the naming frameworks in the index (FW-CN-003, FW-CN-016, FW-CN-025). Keep 
 - Research real brand names and show them grouped by how each was built. Go beyond the tools of the product's own category, into things the buyers choose and enjoy and names that work elsewhere. Take the groups from what you find.
 - For each: what it names, how it was built, why it works, and the source. Enough in a group to compare; no preset number.
 - Ask which ones they like and dislike. Read from the picks the ways of building, sounds, length and feel they lean to, and steer the new names there. Never reuse a picked name or its distinctive part. The board does not change the first gate on where words come from.
-- Do not stall waiting for picks. Unless they asked to pick first, carry on in the same reply with a best guess of their taste, state the guess in one line, and offer to remake from their picks. If they asked to pick first, stop once after the board.
+- Wait for their picks: end the reply at the board. Only when nobody can be asked (a scheduled or unattended run, or they told you to choose) carry on with a best guess of their taste, mark it "my guess", and offer to remake from their picks.
 
 **The hub is the meaning the name must carry**, said in one plain sentence from the brand core tension, not a list of product words. Every arrow is read against it: sound, shape and culture must add to that meaning, not merely avoid clashing with it.
 
@@ -402,6 +402,8 @@ Meaning sits at the centre. This is the one place where this differs from copyin
 **Read** Sections 0S and 0T of the chain list, the routing table in Section 2 and the selected chain. Preserve evidence, image and release requirements throughout.
 
 **Skills to open, in order.** Each stage works from what the one before produced. Start at the first stage whose result is not already in hand.
+
+**Named steps run, on record.** When this page or an opened skill names a step, note it as you do it, with what it found. Do a before-drafting step before any draft; if one was missed, run it and draft again. Leave a step out only when the person said to, or when a named input or tool is missing and you say what you tried. Time, length or "it looks small" are not reasons. Say in the reply any step that did not run. A library skill with a "Skills this step runs" table has a check for this: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 
 1. **Study what worked**: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/research-protocol/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-ad-creative-research/SKILL.md , https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/competitor-review-mining-to-copy/SKILL.md
    For content and campaigns, also build the bank of finds here (see "Make the titles from a bank of finds"); titles are written from it after the sheets.
@@ -1119,5 +1121,7 @@ Version: English edition v0.32.0, 31 December 2026. Requests to get a budget or 
 Version: English edition v0.33.0, 1 January 2027. Research, planning, presentation, measurement and refinement are one path: who decides and by what, a small test before asking, slides, sounding people out, practising questions, a schedule with interim reports, results against the promise, a review and the next one-page memo.
 
 Version: English edition v0.34.0, 1 January 2027. One progress log per business, in connected storage, memory or a block the person keeps. Connecting is asked once and the work never waits for it.
+
+Version: English edition v0.37.0, 1 January 2027. Named steps run on record: a step is left out only when the person says so or a needed input or tool is missing. Also, the naming board now waits for the picks.
 
 Version: English edition v0.35.0, 1 January 2027. A request to settle the brand's voice first now goes through positioning and then the new skill tone-of-voice, which puts the voice on one page before any writing.
