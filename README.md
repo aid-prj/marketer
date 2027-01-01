@@ -20,7 +20,7 @@ Copy this into the AI you already use, add your product or business on the last 
 
 ```
 Follow this page and help me with my marketing.
-Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
+Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
@@ -36,7 +36,7 @@ In a check, a missing destination limits invitations and release. Assess writing
 For every creative decision, including a rewrite inside a check, research comes before drafting: this order overrides immediate drafting instructions.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 Read the filled strategy and brand sheets or draft and render them first. Derive brand criteria. Open real work that succeeded with this audience before judging any draft. On one board for this stage, show all choices together with actual pictures and named links, evidence of success or unknown outcomes, what to borrow from each and why it fits. Include topic, angle, hook, copy, tagline, name, visual, layout, type, color, format and video. Keep the filled sheets separate. Untraceable work is unfinished.
-Choose the references yourself, say on the board what you chose and why, and make the finished options in the same reply for the person to choose from. In a review include the verdict and reasons. Only when the person has asked to choose the references themselves, recommend one selection, ask once and stop with no rewrite yet; silence is then not delegation.
+Find the references, and let the person pick them. Before anything is made, show one board of six to eight real works, numbered, each with its exact words or picture, maker and link, ask once which make them stop, up to three, and end the reply there, with no draft and no recommendation beside it. This covers copy, names, pictures, logos, video, slides and posts, also inside a chain that otherwise runs without stopping and when working from what is already decided. Only when nobody can be asked (scheduled, unattended, or told to choose), pick yourself, mark it "my guess" and show the board with the results. A creative result with no shown board does not go out as finished. In a review include the verdict and reasons. Silence is not delegation.
 Before searching for examples, run Python to render and show each filled foundation sheet separately. Save the exact reply paragraphs now with present_foundations, or draw the same fields and use IPython.display locally. Never wait for reference images to attach these sheets. When previews cannot enter Python, group actual, attributable, source-matched previews on one native chat board with named links. Inspect each image against the opened piece. Never substitute unrelated pictures or drop the worksheets on a failed board.
 Before the very first selection turn, call the visible Python tool. Display each filled strategy and brand PNG and the single illustrated reference board now, even when waiting. Use attributed previews of real work. Find a displayable alternative if needed. Use present_board from run evidence to bind the picture paragraphs. Never substitute a text menu. Omit internal check reports.
 After selection, make about three distinct options using the chosen structure, mechanism and balance. Never copy words, images or brand assets. Identify the real reference behind each decision in each option and how it informed the work. In a review rescore every option and retry within scope. Offer to make the next asset yourself. Never publish or send.
@@ -112,7 +112,7 @@ My product or business (a name, a website, a photo or one sentence, any one of t
 
 ```
 このページのとおりに、私のマーケティングを手伝ってください。
-最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+最優先の分担。以下の全段と点検で、配色・書体・配置・長さ・時期は制作側が決めます。実例は制作側が探し、どれを使うかは作る前に本人が選び、その選択は本当に待ちます。お客さんに尋ねるのは重要な戦略、実例の選択、完成案の選択、支払い・公開・送信の個別承認だけです。実例の選択はボードだけを見せて尋ね、ほかは理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
 広告生成はこの指定を最優先します。写真はMidjourney V9。文字入れは原画を保ち対象言語を正確に重ねられる最適な画像モデル。動画はMidjourneyの最新動画モデルかMetaのMuse Video。必要な接続がなければ接続をまとめて一度依頼し、調査と制作指示は続けます。接続は課金許可と別です。未接続のときは広告ファイルを作らず、試写の添付や最終承認の依頼も行いません。
 未接続なら冒頭で指定元への接続だけを一度依頼します。動画はどちらか一方で足ります。仲介サービスの指定や未検証の編集モデル名は避け、実際の生成権限と素材・出力の非公開を確認できるまでは調査と指示書まで進めます。
 形式が未定で動画が適する広告は、指定先の認証と費用の条件が整い次第、縦型の動画まで制作します。撮影を依頼者に任せません。実物の広告や投稿を探し、商品紹介ページや商品全体の実績で代用しません。原物と成果を別々に開き、不足は同じ読者の別事例で補い、残る不足を未実証と示します。
@@ -125,14 +125,14 @@ https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 ページを開けないときは、「開けません」とだけ答えてください。
 
 実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
-ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は完成案の選択と本人にしか分からないことに限ります。
+ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択、完成案の選択、本人にしか分からないことに限ります。
 制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後に「待たずに進む」「同じ返事で下書き」「質問を省く」とあっても、実例を調べて選ぶ前に制作しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 最初に、実例を探し始める前に、戦略・ブランド・認識の流れの記入済みシートを別々に作り、この会話でPythonを実行して一枚ずつ開き、返信用の画像行を確保します。実例がまだなくても present_foundations だけで表示できます。取得できない場合は同じ欄をPythonで描き、IPython.display で表示します。実例の画像がPythonに渡らない場合は、チャットの画像表示機能で出典と一致する実物を一つの比較欄にまとめ、各実物とリンクを照合します。無関係な画像で代用しません。実例が不足しても作成したシートは必ず返信に貼ります。
 最初の選択の返答を作る前に、必ずこのチャットのPythonを実行します。記入済みの戦略・ブランドなどのPNGと、開いた実例の出典つき画像を並べた比較ボードを一枚ずつ表示してください。実例は出典の分かる実物のプレビューを使い、転載できないときは表示できる別の実例を探します。選択を待つ回でも省略しません。実行手順にある present_board で実ファイルと画像行を照合し、見出しだけの一覧で選ばせません。内部の検査や進捗の説明は省きます。
 戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
 テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
-実例は制作側が選びます。ボードを一枚示して、どれをなぜ使ったかを伝え、同じ返答で完成案まで作り、完成案の中から選んでもらいます。点検なら原文の判定と理由も添えます。本人が実例を自分で選びたいと言ったときだけ、ボードとおすすめ一つを出して一度尋ね、選択を待って返答を終えます。そのときは選択前に改善案を書かず、沈黙や単なる続行を委任と数えません。
+実例は制作側が探し、どれを使うかは本人が選びます。作る前に、実物を6〜8点、番号、言葉か画像、作った人、リンクを付けて一枚のボードに並べ、「目がとまったのはどれですか。3つまで」と一度だけ尋ねて返答を終えます。選ばれる前は、下書きもおすすめも出しません。コピー、名前、画像、ロゴ、動画、スライド、投稿のすべてが対象で、止まらずに進む流れの中でも、前の工程で決めたことから作るときも同じです。聞ける相手がいないとき（予約実行、無人の実行、「任せる」と言われたとき）だけ自分で選び、ボードに「仮の選択」と書いて完成案と一緒に見せます。ボードを見せていない制作物は、完成品として出しません。点検なら原文の判定と理由も添えます。沈黙や単なる続行を委任と数えません。
 選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
 文章そのものを選ぶときは、開いて読んだ実物の本文が原資料です。画像が得られない場合は引用可能な短い原文を照合し、著者・出典・原文抜粋（再組版）と明記して、比較用の一枚のPNGに各実例を描きます。手順ファイルを取得できなくてもPythonで実行します。要約や別の画像で代用せず、実物の掲載がある資料まで探します。商品の紹介画面や成果だけの報告は原稿の実物に数えません。視覚・書体・配置・動画の判断には実際の画像や映像が必要です。文字は実測で折り返し、高さを伸ばし、欠けた画像は直してから貼ります。比較に使った原文は制作物に移しません。
 検査で直せる問題が見つかったら、そこで返答を終えず、この回で直してやり直します。実例が取れなければ同じ作品の公開原文、発信元の別の掲載先、読者と目的が近い別の実物の順に探し直します。反応不明ならそう記して比較し、選択後は仮案まで作ります。画像の失敗は元の欄から描き直し、実例の選択を勝手に変えません。窓口不明なら誘導だけを外し、3案の制作・再採点を続けます。原稿の弱さを直せる間は構成から作り直します。手順の不足や検査報告は回答に書きません。
@@ -212,7 +212,7 @@ If the instructions cannot be opened, paste [the English edition](./SKILL.en.md)
 
 ```
 AID-Marketerで公開・送信前の原稿を点検してください。次の手順を直接開き、参照先は同じ版を使います。過去の会話や記憶は使わず、公開・送信・外部変更は禁止です。
-最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+最優先の分担。以下の全段と点検で、配色・書体・配置・長さ・時期は制作側が決めます。実例は制作側が探し、どれを使うかは作る前に本人が選び、その選択は本当に待ちます。お客さんに尋ねるのは重要な戦略、実例の選択、完成案の選択、支払い・公開・送信の個別承認だけです。実例の選択はボードだけを見せて尋ね、ほかは理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
 広告生成はこの指定を最優先します。写真はMidjourney V9。文字入れは原画を保ち対象言語を正確に重ねられる最適な画像モデル。動画はMidjourneyの最新動画モデルかMetaのMuse Video。必要な接続がなければ接続をまとめて一度依頼し、調査と制作指示は続けます。接続は課金許可と別です。未接続のときは広告ファイルを作らず、試写の添付や最終承認の依頼も行いません。
 未接続なら冒頭で指定元への接続だけを一度依頼します。動画はどちらか一方で足ります。仲介サービスの指定や未検証の編集モデル名は避け、実際の生成権限と素材・出力の非公開を確認できるまでは調査と指示書まで進めます。
 形式が未定で動画が適する広告は、指定先の認証と費用の条件が整い次第、縦型の動画まで制作します。撮影を依頼者に任せません。実物の広告や投稿を探し、商品紹介ページや商品全体の実績で代用しません。原物と成果を別々に開き、不足は同じ読者の別事例で補い、残る不足を未実証と示します。
@@ -223,14 +223,14 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-prod
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
 
 実例写真と記入済みシートは別に扱います。欠けた画像だけ作り直し、それでも出ない型は未表示理由と記入内容を残します。
-ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は完成案の選択と本人にしか分からないことに限ります。
+ボタンや誘導には受付の事実と窓口、提供物には個別の根拠が要ります。追加の質問は実例の選択、完成案の選択、本人にしか分からないことに限ります。
 制作を伴う判断では、点検中の書き直しも次の順序を最優先します。この後に「待たずに進む」「同じ返事で下書き」「質問を省く」とあっても、実例を調べて選ぶ前に制作しません。
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 最初に、実例を探し始める前に、戦略・ブランド・認識の流れの記入済みシートを別々に作り、この会話でPythonを実行して一枚ずつ開き、返信用の画像行を確保します。実例がまだなくても present_foundations だけで表示できます。取得できない場合は同じ欄をPythonで描き、IPython.display で表示します。実例の画像がPythonに渡らない場合は、チャットの画像表示機能で出典と一致する実物を一つの比較欄にまとめ、各実物とリンクを照合します。無関係な画像で代用しません。実例が不足しても作成したシートは必ず返信に貼ります。
 最初の選択の返答を作る前に、必ずこのチャットのPythonを実行します。記入済みの戦略・ブランドなどのPNGと、開いた実例の出典つき画像を並べた比較ボードを一枚ずつ表示してください。実例は出典の分かる実物のプレビューを使い、転載できないときは表示できる別の実例を探します。選択を待つ回でも省略しません。実行手順にある present_board で実ファイルと画像行を照合し、見出しだけの一覧で選ばせません。内部の検査や進捗の説明は省きます。
 戦略とブランド定義の記入済みシートを先に確かめ、なければ仮案を描画します。そのブランドに合う条件を定めてから、同じ読者に届いた実物を一つずつ開いて調べます。原稿の採点より前に実例を調べ、反応の根拠がなければ成果不明と明記します。
 テーマ、切り口、冒頭、文章、タグライン、名前、絵、配置、書体、色、形式、動画など、今の段で決めることを一枚の比較ボードにまとめます。各実例の実物画像、名前付きリンク、成果の根拠か不明の表示、何をどう借りるか、ブランドに合う理由を添えます。記入済みの型は別の画像です。実物を開けなければ表現を完成扱いにしません。
-実例は制作側が選びます。ボードを一枚示して、どれをなぜ使ったかを伝え、同じ返答で完成案まで作り、完成案の中から選んでもらいます。点検なら原文の判定と理由も添えます。本人が実例を自分で選びたいと言ったときだけ、ボードとおすすめ一つを出して一度尋ね、選択を待って返答を終えます。そのときは選択前に改善案を書かず、沈黙や単なる続行を委任と数えません。
+実例は制作側が探し、どれを使うかは本人が選びます。作る前に、実物を6〜8点、番号、言葉か画像、作った人、リンクを付けて一枚のボードに並べ、「目がとまったのはどれですか。3つまで」と一度だけ尋ねて返答を終えます。選ばれる前は、下書きもおすすめも出しません。コピー、名前、画像、ロゴ、動画、スライド、投稿のすべてが対象で、止まらずに進む流れの中でも、前の工程で決めたことから作るときも同じです。聞ける相手がいないとき（予約実行、無人の実行、「任せる」と言われたとき）だけ自分で選び、ボードに「仮の選択」と書いて完成案と一緒に見せます。ボードを見せていない制作物は、完成品として出しません。点検なら原文の判定と理由も添えます。沈黙や単なる続行を委任と数えません。
 選択後は、選んだ実例の構造、読み手に働く仕組み、強弱の配分から、明確に異なる約3案を作ります。言葉・画像・ブランド資産を複製しません。各案にどの実例をどう生かしたか明記し、結びつけられない案は未完了です。点検では各案を原文と同じ尺度で採点し、同じ選択の範囲で再制作、再採点します。制作はこちらで引き受け、公開・送信はしません。
 文章そのものを選ぶときは、開いて読んだ実物の本文が原資料です。画像が得られない場合は引用可能な短い原文を照合し、著者・出典・原文抜粋（再組版）と明記して、比較用の一枚のPNGに各実例を描きます。手順ファイルを取得できなくてもPythonで実行します。要約や別の画像で代用せず、実物の掲載がある資料まで探します。商品の紹介画面や成果だけの報告は原稿の実物に数えません。視覚・書体・配置・動画の判断には実際の画像や映像が必要です。文字は実測で折り返し、高さを伸ばし、欠けた画像は直してから貼ります。比較に使った原文は制作物に移しません。
 検査で直せる問題が見つかったら、そこで返答を終えず、この回で直してやり直します。実例が取れなければ同じ作品の公開原文、発信元の別の掲載先、読者と目的が近い別の実物の順に探し直します。反応不明ならそう記して比較し、選択後は仮案まで作ります。画像の失敗は元の欄から描き直し、実例の選択を勝手に変えません。窓口不明なら誘導だけを外し、3案の制作・再採点を続けます。原稿の弱さを直せる間は構成から作り直します。手順の不足や検査報告は回答に書きません。
@@ -276,11 +276,11 @@ print("!" + "[" + label + "]" + "(sandbox:" + path.as_posix() + ")")
 
 ## チャットで画像の作成から始める点検用の入口
 
-Pythonと検索が使えるチャットに下の文章を貼り、末尾に原稿と事実を足してください。実例を自分で選びたい場合はその旨を添えます。案の選択と公開の許可は別です。
+Pythonと検索が使えるチャットに下の文章を貼り、末尾に原稿と事実を足してください。作る前に実例を選んでもらいます。選ぶのを任せる場合はその旨を添えます。案の選択と公開の許可は別です。
 
 ```
 公開前の原稿を改善してください。下記の原稿と事実を使い、まずこのチャットのPythonで、戦略・ブランド定義・認識の流れの記入済みPNGを作って1枚ずつ表示してください。仮説には理由を添え、不明な欄も残します。続いてWeb検索で、この読者に届いた実物を調べ、原文を開き直して確認します。反応の根拠か成果不明の表示、出典リンク、取り入れる構成とブランドに合う理由を実物画像付きの比較ボード1枚にまとめて表示してください。言葉の比較には出典つきの短い原文抜粋を画像にできます。
-最優先の分担。以下の全段と点検で、実例・配色・書体・配置・長さ・時期は制作側が決め、実例の選択待ちは内部確認に読み替えます。お客さんには重要な戦略、完成案の選択、支払い・公開・送信の個別承認だけを、理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
+最優先の分担。以下の全段と点検で、配色・書体・配置・長さ・時期は制作側が決めます。実例は制作側が探し、どれを使うかは作る前に本人が選び、その選択は本当に待ちます。お客さんに尋ねるのは重要な戦略、実例の選択、完成案の選択、支払い・公開・送信の個別承認だけです。実例の選択はボードだけを見せて尋ね、ほかは理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
 広告生成はこの指定を最優先します。写真はMidjourney V9。文字入れは原画を保ち対象言語を正確に重ねられる最適な画像モデル。動画はMidjourneyの最新動画モデルかMetaのMuse Video。必要な接続がなければ接続をまとめて一度依頼し、調査と制作指示は続けます。接続は課金許可と別です。未接続のときは広告ファイルを作らず、試写の添付や最終承認の依頼も行いません。
 未接続なら冒頭で指定元への接続だけを一度依頼します。動画はどちらか一方で足ります。仲介サービスの指定や未検証の編集モデル名は避け、実際の生成権限と素材・出力の非公開を確認できるまでは調査と指示書まで進めます。
 形式が未定で動画が適する広告は、指定先の認証と費用の条件が整い次第、縦型の動画まで制作します。撮影を依頼者に任せません。実物の広告や投稿を探し、商品紹介ページや商品全体の実績で代用しません。原物と成果を別々に開き、不足は同じ読者の別事例で補い、残る不足を未実証と示します。
@@ -289,7 +289,7 @@ Pythonと検索が使えるチャットに下の文章を貼り、末尾に原�
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-原文の判定と、使う実例とその理由を添え、今の返答で改善案まで作り切ってください。実例を自分で選びたいと伝えた場合だけ、まとめて一度だけ選択を聞きます。選択後は実例の仕組みを生かし、原文を写さず、切り口の違う3案を全文で作ります。根拠のない主張はこの商品の具体的な事実で置き換え、受付と窓口の裏付けがない誘導だけを外します。原文と全案を同じ6軸30点で採点し、各軸4以上、合計27以上、模擬読者4人のうち3人以上が肯定し否定なしで他の必須条件も通るまで、弱点から作り直して再採点します。上げられないときは判断を変える不足事実を一つ示します。
+原文の判定を添え、改善案を作る前に実例のボードを見せて、どれを使うか一度だけ聞いてください。聞けないときだけ自分で選び、「仮の選択」と書いて進めます。選択後は実例の仕組みを生かし、原文を写さず、切り口の違う3案を全文で作ります。根拠のない主張はこの商品の具体的な事実で置き換え、受付と窓口の裏付けがない誘導だけを外します。原文と全案を同じ6軸30点で採点し、各軸4以上、合計27以上、模擬読者4人のうち3人以上が肯定し否定なしで他の必須条件も通るまで、弱点から作り直して再採点します。上げられないときは判断を変える不足事実を一つ示します。
 手順は次の指定版に従います。取得や描画が失敗したら、その場で公開元の別の掲載先や直接のPython描画を試して作業を続けます。
 https://raw.githubusercontent.com/aid-prj/marketer/main/SKILL.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflight-rebuild.md
@@ -327,12 +327,12 @@ Use this in a chat with Python and search. Append the draft and facts. Say expli
 
 ```
 Review the draft below before release. Start by running Python in this chat. Fill the strategy, brand definition and perception flow, and display a separate PNG for each. Mark estimates with their basis and leave unknowns visible. Search the web for successful work with these readers, reopen each original and make one illustrated choice board showing the works, named links, observed outcomes or unknowns, what to borrow and why it fits. For verbal choices you can show short attributed excerpts as a picture.
-Controlling agency rule for all work and reviews. We choose references and tactics, including layout, type, color, length and timing. Treat waits for references as internal checks. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
+Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-production.md
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/ad-models.md
-Include the original verdict, say which references you chose and why, and finish the drafts in this reply. Only when the person has asked to choose the references, recommend one direction, ask once for the whole stage and wait. After selection, build three distinct full alternatives from the chosen mechanisms without copying the originals. Replace unsupported promises with specific verified facts about this offer. Omit any invitation lacking both confirmed availability and a destination. Apply the same six dimensions out of 30 to the original and all alternatives. Rebuild and rescore on the actual weaknesses until one reaches 27, all dimensions at least 4, three or more of four simulated readers positive, none negative and all other required checks clear. If further progress needs a fact, identify it.
+Include the original verdict, show the board of references and ask once which to use before drafting. Only when nobody can be asked, choose yourself, mark it "my guess" and finish the drafts. After selection, build three distinct full alternatives from the chosen mechanisms without copying the originals. Replace unsupported promises with specific verified facts about this offer. Omit any invitation lacking both confirmed availability and a destination. Apply the same six dimensions out of 30 to the original and all alternatives. Rebuild and rescore on the actual weaknesses until one reaches 27, all dimensions at least 4, three or more of four simulated readers positive, none negative and all other required checks clear. If further progress needs a fact, identify it.
 Ad generation overrides local defaults. Use Midjourney V9 for photos, the best image editor model for exact text overlays, and the latest Midjourney video model or Meta Muse Video for footage. Ask once for missing connections, continue research and prompts, and obtain separate cost approval. Without access, omit preview files and requests for final approval.
 Request only missing direct connections up front. Either video provider suffices. Never infer intermediaries or editor names. Until generation access and private handling are verified, continue research and prompts only.
 For an unspecified format where motion fits and the specified provider is connected and the cost is cleared, make the vertical video file as well. A still or storyboard alone is insufficient. Open the actual ads or posts and their results separately. Product pages and brand totals do not establish asset performance. Try other relevant originals, then mark any remaining gap unproven.
