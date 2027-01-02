@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.40.0
+# AID-Marketer, front door, English edition v0.41.0
 Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -117,6 +117,8 @@ For a draft review this order takes precedence across placements, including one-
 3. Execute rendering from the first real sheet. Show every filled sheet inline. Label estimates with grounds and mark unknowns. Use --chat on each dedicated renderer, then --mobile if needed. Uncertainty never blocks a chat PNG. Keep print validation separate.
 4. Deliver only verdict, reasons, scored better drafts, filled pictures and an offer to make the next useful artifact. Keep versions, chain names, bare URLs and logs private. Use literal verdict text and omit empty columns. Ask only for indispensable facts, originals or permission exclusive to the owner.
 
+**Record the last pass before showing.** Record the exact final text that went through the Finish pass and, where code runs, pass the library's `python3 scripts/check_before_show.py` before showing it. Text edited after the pass goes through it again. Drafts, comparison pages and one-off pieces count too. Published content, brand lines and delivered sheets carry no disclaimer, caveat or "not yet" mark. The strength of the evidence stays in the record. A disclosure that law or a platform requires stays.
+
 ## Handoffs for branding work
 
 Credit 音部大輔 (Daisuke Otobe), 『ブランディングの文法』, for the Strategic Syntax Model, Brand Syntax Model, Brand Holotype Model and Perception Flow Model. On every route building a brand sheet, even without a stated sales goal, apply the [six strategy steps](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/strategic-syntax-model/SKILL.md) before defining the brand. Identify whose perception needs to change before selecting activities.
@@ -162,6 +164,12 @@ Copying a fixed chain brings in work this business does not need and misses work
 4. Look for holes: how will people find it, what proves it is better than what they do now, does it work where they will use it, and how does what they learn come back?
 5. If you are about to run a chain, compare and add what is missing. Give what is left in order, counted back from the date where there is one. Instead of a menu of next outputs, end with the next step and one question. The step list rule below applies once you start running steps.
 
+**Each line names its skills and what to reopen.**
+
+- **Name every skill.** List, in order, the skills needed to do the line as well as it can be done. A line that shows anyone writing ends with the Finish pass (ja-en-anti-slop). Use the skills that exist and write "none" where there is none.
+- **Name what to reopen.** The person's decisions and corrections that touch the line, in their words, and links to the earlier outputs it builds on. Keep the whole list in one document, so that someone who cannot see the conversation can pick it up.
+- **Each time a line is done,** reopen both first and check the new output against them. Do not call the line done until every named skill is on record. Where code runs, pass the library's `python3 scripts/check_before_show.py <record.json> <text files>... --plan <plan.json> --task <line name>`.
+
 ## Show only finished work (when a check on it fails)
 
 Run the checks a piece owes before the person sees it. What fails is fixed and checked again, and is shown only once it passes. Do not send a draft that has not passed, even one stamped as a draft, and do not ask the person to judge it in the check's place.
@@ -177,6 +185,17 @@ Run the checks a piece owes before the person sees it. What fails is fixed and c
 - **Before each step.** Reread the list and say, in a few short lines, what is done, what is now and with which skill, and what comes next.
 - **Nothing starts early.** Do not start a step until the one before it has its output and, where one is due, the person's pick or answer. Saying the list is not enough by itself. When nobody can be asked, write "my guess" and continue.
 - **Check.** With code, keep the record and pass it through the library's `python3 scripts/check_step_record.py --chain <record.json>`. If it fails, go back to the step that is missing. Without code, check the list row by row.
+
+## After every step, show the next step (every stage)
+
+When a step or a line is finished, end the reply with the next one, in these four parts.
+
+- **Next step:** what will be done
+- **To make:** what will exist at the end
+- **To decide:** what the person decides, or "nothing"
+- **Skills:** every one, in order
+
+Take it from the list where there is one. A reply that also suggests what comes next after delivery still carries these four.
 
 ## Samples stay inside the decided direction (this applies to every step that shows samples or options to choose from)
 
@@ -1155,3 +1174,5 @@ Version: English edition v0.39.0, 2 January 2027. Asked what there is to do, it 
 Version: English edition v0.40.0, 2 January 2027. Work that fails a check is fixed and checked again before the person sees it, and a memo lists every number placed in it in one table.
 
 Version: English edition v0.35.0, 1 January 2027. A request to settle the brand's voice first now goes through positioning and then the new skill tone-of-voice, which puts the voice on one page before any writing.
+
+Version: English edition v0.41.0, 2 January 2027. Each line of a plan names its skills and what to reopen and is not done until they are on record, every finished step ends with the next one in four parts, and the last pass is recorded and checked before anything is shown.
