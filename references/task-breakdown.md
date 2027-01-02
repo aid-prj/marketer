@@ -18,6 +18,15 @@ Each line is a plan, a template or a decision, and says:
 - what it depends on
 - who decides it: the person, or you as a choice they can change
 
+Each line also says:
+
+- every skill needed to do it to the highest quality, in order. A line that shows anyone writing ends with the Finish pass. Name a missing skill as missing.
+- what to reopen before doing it: the person's decisions and corrections that touch it, in their words, and links to the earlier outputs it builds on
+
+## Each time a line is done
+
+Reopen its part of the conversation and its earlier outputs first, and check the new output against them. The line is not done until every named skill has run on record. Others may not see the conversation, so the plan document carries what each line needs from it. When the line is finished, end with the next step: the step, what to make, what to decide, and which skills to use.
+
 ## What to set aside
 
 Set a line aside when the reason is true for this business, for example:
