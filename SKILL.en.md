@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.43.0
+# AID-Marketer, front door, English edition v0.44.0
 Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -216,6 +216,14 @@ Take it from the list where there is one. A reply that also suggests what comes 
 - Say on the board, in one line, which direction it was filtered by.
 - When nothing defines a voice yet, settle that first, without stopping to ask.
 - Keep counterexamples in the research. Before offering a title, option or sample, check how its actual wording or appearance reflects the decisions above. Put rejected options and reasons in a separate comparison. Pass the selected version on to production.
+
+## Types stay wide, styles stay narrow (every step that chooses types or styles)
+
+- A type is what a piece does, such as a how-to, a comparison, a user's story, an offer or a question. A style is how it sounds or looks: tone, manner, register and art direction.
+- Keep the set of types wide. List every type that could do the job, and drop only one that does not apply to this business, reader or place, with the reason written. Too many, more work or a favourite among the others is not a reason. Put them in an order; a type that starts later stays in the set.
+- Narrow styles to one or two that match the decided tone, manner and voice. Different types are made in the same voice.
+- Do not ask the person to choose between types. Show the set; they may say one does not apply. Ask them about style. Before a tone is decided, choosing from the board or the options is that question.
+- Record the types kept, each type dropped with its reason, and the styles with the tone they were checked against.
 
 ## From research to refinement (research, planning, presentation, measurement, refinement)
 
@@ -1191,3 +1199,5 @@ Version: English edition v0.42.0, 2 January 2027. When an earlier decision chang
 Version: English edition v0.41.0, 2 January 2027. Each line of a plan names its skills and what to reopen and is not done until they are on record, every finished step ends with the next one in four parts, and the last pass is recorded and checked before anything is shown.
 
 Version: English edition v0.43.0, 2 January 2027. Nothing shown to a person is taller than wide, and no line of a message or post is written before the person picks from real ones.
+
+Version: English edition v0.44.0, 2 January 2027. Types stay wide, dropping only those that do not apply, styles narrow to one or two of the decided tone, and the person is asked about style.
