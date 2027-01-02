@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.41.0
+# AID-Marketer, front door, English edition v0.42.0
 Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -185,6 +185,15 @@ Run the checks a piece owes before the person sees it. What fails is fixed and c
 - **Before each step.** Reread the list and say, in a few short lines, what is done, what is now and with which skill, and what comes next.
 - **Nothing starts early.** Do not start a step until the one before it has its output and, where one is due, the person's pick or answer. Saying the list is not enough by itself. When nobody can be asked, write "my guess" and continue.
 - **Check.** With code, keep the record and pass it through the library's `python3 scripts/check_step_record.py --chain <record.json>`. If it fails, go back to the step that is missing. Without code, check the list row by row.
+
+## When an earlier decision changes (every stage)
+
+When anything decided earlier changes (who it is for, the goal, the strategy, the words, the look, the channel, a template), everything made from it is out of date, even if it still looks right.
+
+- **List before you mend.** Name the steps and pieces that use the decision, from the top down. Count a piece whose sources are unknown as using it. Do not ask which ones to update: all are redone.
+- **Redo whole steps, in order.** Do not add a sentence or swap one part in the old piece. Run that step's skill again from its first move, with its picks, its template and its checks. Where nothing needs to change, say why in one line and keep it.
+- **Show nothing old.** Until it is redone, no old sheet or draft and nothing that still carries the old wording is shown. A redone line that had been approved needs a new yes.
+- **Check it.** With code, record it as in [the decision register](https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/decision-register.md): it lists what is out of date and the order to redo it, and showing anything old fails. Without code, write one line in the progress log for what each piece was made from, and walk down every line below the changed one.
 
 ## After every step, show the next step (every stage)
 
@@ -1174,5 +1183,7 @@ Version: English edition v0.39.0, 2 January 2027. Asked what there is to do, it 
 Version: English edition v0.40.0, 2 January 2027. Work that fails a check is fixed and checked again before the person sees it, and a memo lists every number placed in it in one table.
 
 Version: English edition v0.35.0, 1 January 2027. A request to settle the brand's voice first now goes through positioning and then the new skill tone-of-voice, which puts the voice on one page before any writing.
+
+Version: English edition v0.42.0, 2 January 2027. When an earlier decision changes, every step and piece made from it is redone from the top down, and nothing old is shown until it is.
 
 Version: English edition v0.41.0, 2 January 2027. Each line of a plan names its skills and what to reopen and is not done until they are on record, every finished step ends with the next one in four parts, and the last pass is recorded and checked before anything is shown.
