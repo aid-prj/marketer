@@ -3,7 +3,7 @@ name: aid-marketer
 description: AID-Marketerの入口。名前、ページ、写真、ファイル、ひとことから始め、根拠を調べ、新しい相談では困りごとを一度確認します。必要な手順を下書きまで続け、記入済みの型を会話内に画像で示します。続きは前の仕事を使います。
 ---
 
-# AID-Marketer フロントドア v0.44.0
+# AID-Marketer フロントドア v0.45.0
 最優先の分担。以下の全段と点検で、配色・書体・配置・長さ・時期は制作側が決めます。実例は制作側が探し、どれを使うかは作る前に本人が選び、その選択は本当に待ちます。お客さんに尋ねるのは重要な戦略、実例の選択、完成案の選択、支払い・公開・送信の個別承認だけです。実例の選択はボードだけを見せて尋ね、ほかは理由と推奨を添えてまとめて尋ねます。回答できなければ未承認の推奨案で下書きを続け、外部実行はしません。
 広告生成はこの指定を最優先します。写真はMidjourney V9。文字入れは原画を保ち対象言語を正確に重ねられる最適な画像モデル。動画はMidjourneyの最新動画モデルかMetaのMuse Video。必要な接続がなければ接続をまとめて一度依頼し、調査と制作指示は続けます。接続は課金許可と別です。未接続のときは広告ファイルを作らず、試写の添付や最終承認の依頼も行いません。
 未接続なら冒頭で指定元への接続だけを一度依頼します。動画はどちらか一方で足ります。仲介サービスの指定や未検証の編集モデル名は避け、実際の生成権限と素材・出力の非公開を確認できるまでは調査と指示書まで進めます。
@@ -246,6 +246,22 @@ https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/preflig
    - 二つの版を無作為に分けて見せる、または見せた: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ab-testing/SKILL.md
    - 上司や依頼主への結果の報告にする: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/presenting-results/SKILL.md 。期間や出どころが分からないときは、止まらずに「未確認」と書いて下書きし、本人に聞く一点を添えます。
 5. **直す。** 狙い、起きたこと、差の理由（分からないものは分からないと書き、推定は推定と書く）、続けること、直すことを出します。一つの変更を予想を書いて試したもの: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/pdca-pdsa-cycle/SKILL.md 。何人かで動いた催しやキャンペーンを皆で振り返るもの: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/after-action-review/SKILL.md 。一人で進めた仕事は前者の形を使います。認識の流れから作った施策は、https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-three-stage-verification/SKILL.md も使います。4で作った結果の報告に直すことを足し（報告は一つです）、直すことを入れた次の1枚メモを下書きし、前回の約束と結果をそのメモの根拠に入れ、測り方の約束を書き直します。ここから2に戻ります。
+
+## つながりから新しいお客さんを得る（紹介と営業）
+
+知り合いや今のお客さんを通じて新しい相手に会い、相談を受けて受注する仕事に当てはめます。売る相手が会社でも個人でも、取引の大小を問わず順番は同じです。変わるのは、確かめる深さ、関わる人の数、そろえる資料です。
+
+紹介は、紹介する人の信用を借りて始まります。最初から話を聞いてもらえる代わりに、頼まれていない売り込み、浅い理解、守れない約束が一つあるたびに、その信用は減ります。言葉を足すより、相手の負担を減らし、義務を作らず、守れることだけを約束するように各段を組みます。
+
+1. **また一緒に仕事をしたい一人を描く。** 何に困り、どう任せてくれる人で、自分がどこで役立つか。聞いた人が顔を思い浮かべられる一文にします。会うまでは仮説です。
+2. **信頼してくれる人の、今の必要に先に役立つ。** 目当ての客を知っていそうな人からではなく、自分を信頼している人から始めます。手間が少なく、相手が自分で使えるものを、渡す理由を一言添えて渡します。売り込みは付けません。
+3. **お礼が返ってきてから、紹介の話をする。** 誰が思い浮かぶかを聞き、名前が出たら、その人が紹介を望むかを確かめてもらい、望むときだけ短くつないでもらって引き継ぎます。手順: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/referrals-testimonials-case-studies/SKILL.md と https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/referrals-testimonials-case-studies/references/earning-the-introduction.md 。
+4. **理解を確かめてから、提案してよいか尋ねる。** 困る理由まで聞き、自分の言葉で言い直して直してもらいます。手順: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/discovery-interview/SKILL.md と https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/discovery-interview/references/before-a-proposal.md 。
+5. **頼まれた提案を、相手が決める順に組む。** 何を頼まれたかより先に、なぜ要るのかを確かめて中身を決めます。手順: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/one-page-memo/SKILL.md と https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/one-page-memo/references/rules.md の F13 。値段や見送りの返事: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/objection-handling/SKILL.md 。無理な条件: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/negotiation/SKILL.md 。
+6. **始める前に、何に合意したかをそろえる。** 好意的な返事は、まだ合意ではありません。手順: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/expectation-setting/SKILL.md 。
+7. **約束を満たしたうえで、使う場面で一歩先まで。** 手順: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/satisfaction-and-expectation-design/SKILL.md 。本当のお礼を受けたら、3に戻ります。満足していても、紹介するかは相手の自由です。
+
+いまの段から始め、前の段が無ければ分かることで仮に置きます。ただし、お礼、紹介の希望、合意は仮に置きません。記録が無ければ、まだ起きていないものとして扱います。相手、今の段、最後のやり取り、次の行動と日付を記録し、止まった段を直します。名前が出ただけ、興味があるだけを、次の段に進んだことにしません。相手に送る文は、実例を本人が選んでから書き、本人の許可なしに送りません。
 
 ## 完成後に次の仕事を提案する
 
@@ -702,6 +718,7 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 - 発表の資料（スライド）を作りたい: 「調べるところから直すところまで」の3です。1枚メモ → スライドの構成 → 読みやすさの確かめの順です。
 - 結果が出た、数字を見てほしい、次に何を直すか知りたい: 同じ節の4と5です。測り方の約束と比べ、振り返り、次の1枚メモまで作ります。
 - 見積もりや成果物を判断できない: 第8節の検収の入口。作業セットはFW-OQA-027（ステップ11）。
+- 紹介や知り合いのつながりから新しいお客さんを増やしたい、営業して受注したい: 「つながりから新しいお客さんを得る」の節です。いまの段から始めます。
 
 ## 4. ルーティング索引（コンパクト版）
 
@@ -1237,3 +1254,5 @@ AID-Marketerは、会社の中でマーケティングを担当している人�
 版: v0.43.0、2027-01-02。本人に見せるものは縦長にしない決まりと、本人が実例を選ぶ前に文章を書かない決まりを足しました。
 
 版: v0.44.0、2027-01-02。型は当てはまらない物だけを外して広く持ち、スタイルは決まった調子の一つか二つに絞り、本人にはスタイルを尋ねる決まりを足しました。
+
+版: v0.45.0、2027-01-02。知り合いやお客さんのつながりから新しいお客さんを得る順番（紹介、聞き取り、提案、合意、仕事、次の紹介）を足しました。

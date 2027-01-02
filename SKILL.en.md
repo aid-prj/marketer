@@ -3,7 +3,7 @@ name: aid-marketer-en
 description: AID-Marketer in English. Start with a name, page, photo, file or sentence. Check the evidence, confirm the problem once on a new consultation, then run the relevant marketing chain through a usable draft. Show the filled framework pictures in chat. Continue from existing work.
 ---
 
-# AID-Marketer, front door, English edition v0.44.0
+# AID-Marketer, front door, English edition v0.45.0
 Controlling agency rule for all work and reviews. We find references and choose tactics, including layout, type, color, length and timing. The person picks the references before anything creative is made, so wait at that pick. Group only major strategy, choice of finished alternatives and separate cost, publication or sending permissions with reasons and a recommendation. If nobody can answer, draft the recommendation unapproved without external action.
 Present finished alternatives and source pictures on one board and ask once for the choice. In an unattended run keep drafting. Untraceable work is unfinished. Route any ad directly to production even from zero. Render missing strategy, brand and perception sheets as drafts and continue. For every decision inspect real work and metrics before creating about three finished options (about sixteen name marks on one image). Show the source and number or evidence gap for each. After selection generate the actual file, inspect, repair and recheck it. Quote total cost and obtain approval once before spending. If generation is impossible provide the full ordered prompts and say no file exists.
 https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/docs/creative-decisions.md
@@ -242,6 +242,22 @@ The work has five stages. Start at whichever stage is asked for. Where an earlie
    - Two versions shown at random: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/ab-testing/SKILL.md
    - The results report to a boss or client: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/presenting-results/SKILL.md . Where the period or source is unknown, don't stop: draft it, write that it is unchecked and give the one thing to ask.
 5. **Refine.** Set out the intent, what happened, why they differ (write unknown where it is unknown, and mark estimates), what to keep and what to change. For one change tried against a written prediction, use https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/pdca-pdsa-cycle/SKILL.md ; for an event or campaign several people ran and review together, https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/after-action-review/SKILL.md . Work one person ran takes the first. For work built from a perception flow, also use https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/perception-flow-three-stage-verification/SKILL.md . Then add the changes to the results report from stage 4 (there is one report), draft the next one-page memo with the changes in it and the last promise and result among its evidence, rewrite the measurement promise, and go back to stage 2.
+
+## New customers through people who know you (referrals and sales)
+
+Use this when the work is to meet new buyers through acquaintances or current clients, be consulted and win the order. The order is the same whether the buyer is a company or a person and whatever the size of the deal; what changes is how far things are checked, how many people are involved and what documents they need.
+
+A referral starts on the referrer's trust. It gets you heard from the first meeting, and each unasked pitch, shallow understanding or broken promise takes some of it away. So each step is built less on adding words than on lowering the other person's effort, creating no duty and promising only what will be kept.
+
+1. **Describe one person you would gladly work with again:** what they are stuck on, how they trust a supplier, where you can help, in a sentence that lets a listener picture a face. It is a hypothesis until you meet them.
+2. **Be useful first to someone who trusts you, on their own present need.** Start from trust, not from who seems to know your target. Give something light to prepare that they can use on their own, with one line on why, and no pitch.
+3. **Raise introductions only after a thank-you.** Ask who comes to mind; if a name comes up, ask them to find out whether that person wants an introduction, and only then have them connect you briefly. Steps: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/referrals-testimonials-case-studies/SKILL.md and https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/referrals-testimonials-case-studies/references/earning-the-introduction.md.
+4. **Confirm understanding, then ask whether to propose.** Ask down to why it is a problem, say it back in your own words and let them correct it. Steps: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/discovery-interview/SKILL.md and https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/discovery-interview/references/before-a-proposal.md .
+5. **Build the proposal they asked for in the order they decide it,** settling why they need it before what they asked for. Steps: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/one-page-memo/SKILL.md and F13 in https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/one-page-memo/references/rules.md . Price and turned-down answers: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/objection-handling/SKILL.md . Terms that do not work: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/negotiation/SKILL.md .
+6. **Before starting, settle what was agreed.** A friendly reply is not yet agreement. Steps: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/expectation-setting/SKILL.md .
+7. **Meet the promise, then go one step further where they use the work.** Steps: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/satisfaction-and-expectation-design/SKILL.md . After a real thank-you, return to step 3. A satisfied client is still free not to refer.
+
+Start at the step the person is on, filling earlier ones provisionally. Never fill in a thank-you, a wish to be introduced or a yes: unrecorded means it has not happened. Record who, the step, the last exchange, the next action and its date, and fix the step that stops. A name raised or interest shown is not progress to the next step. Write messages only after the person has picked real examples, and send nothing without their permission.
 
 ## Suggest what comes next after delivery
 
@@ -676,6 +692,7 @@ These are starting points after intake. Use the actual diagnosis, chain and prio
 - They need to explain it to a boss: FW-DM-013 SCQA (step 10). If the decision itself isn't made, run that step first.
 - They want presentation slides: stage 3 of "From research to refinement": one-page memo, then the slide plan, then the readability check.
 - Results are in, or they ask what to change next: stages 4 and 5 there: compare with the measurement promise, review, then draft the next one-page memo.
+- They want new customers through referrals or their own contacts, or to turn a first talk into an order: the section "New customers through people who know you", starting at the step they are on.
 - They need a budget or a plan approved at a meeting and have no memo yet: what the amount is made of, then how the money comes back, then the one-page memo. This row comes before the SCQA row above.
   1. The amount: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/objective-and-task-budgeting/SKILL.md
   2. The return: https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/unit-economics-cac-roas-backwards/SKILL.md and the Budget payback sum in https://raw.githubusercontent.com/aid-prj/aid-marketing-skills/main/skills/unit-economics-cac-roas-backwards/references/rules.md. Estimate missing figures from the nearest evidence, mark them as estimates with their source, and carry the sum to the end. Never hand over a blank where the return should be.
@@ -1020,7 +1037,7 @@ This index is a fixed list of 310 rows. The library holds more skill files than 
 - SK-B28: Follow-up and nudging without nagging. Write one polite follow-up when a reply, decision, material or payment is awaited, after checking that it has not arrived.
 - SK-B29: Client health monitoring. Watch one existing client's records on delivery, replies, payment and agreed measures for signs of trouble.
 - SK-B30: Renewals and expansion. Prepare a talk about renewing or extending a contract from the results against what was agreed, with an honest price.
-- SK-B31: Referrals, testimonials and case studies. Ask one client for a referral, testimonial or case study and record exactly what they allow.
+- SK-B31: Referrals, testimonials and case studies. Ask a client for a referral, testimonial or case study and record what they allow, or earn an introduction from someone who trusts you.
 - SK-B35: Self-checking and verification of its own work. Check a finished output before handing it over: numbers recalculated, claims traced, promises and form checked.
 - SK-B36: Memory and context hygiene (remembering the client). Check what is remembered about a client for source, age, contradictions and sensitive details before using it again.
 - SK-B37: Error recovery and apology. Own up to a mistake with a specific apology, a checked fix and prevention.
@@ -1201,3 +1218,5 @@ Version: English edition v0.41.0, 2 January 2027. Each line of a plan names its 
 Version: English edition v0.43.0, 2 January 2027. Nothing shown to a person is taller than wide, and no line of a message or post is written before the person picks from real ones.
 
 Version: English edition v0.44.0, 2 January 2027. Types stay wide, dropping only those that do not apply, styles narrow to one or two of the decided tone, and the person is asked about style.
+
+Version: English edition v0.45.0, 2 January 2027. One path for new customers through people who know the business: referral, first talk, proposal, agreement, delivery and the next referral.
